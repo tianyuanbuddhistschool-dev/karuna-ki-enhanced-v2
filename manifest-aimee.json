@@ -1,7 +1,7 @@
 {
  "root": "audio-aimee",
- "count": 11723,
- "total_bytes": 858742649,
+ "count": 11739,
+ "total_bytes": 860072953,
  "files": [
   {
    "path": "aimee/assets/tts/eng/aimee_p001_b001.mp3",
@@ -54094,9 +54094,19 @@
    "sha256": "5ccb6520bd61e6dd5960222919d2c041c3171448fea99abaef10f935f42c3cb0"
   },
   {
+   "path": "aimee/assets/tts_pages/eng/aimee_p001.mp3",
+   "size": 69212,
+   "sha256": "3eff5e6874bd70714b4d4a75aba6364d503c59b5a5a3ee3dcdd7db8eb16d353c"
+  },
+  {
    "path": "aimee/assets/tts_pages/eng/aimee_p002.mp3",
    "size": 11468,
    "sha256": "a379ab93392f3bc9ba088f22787e631046a98c35b103c35e855a4971203113b6"
+  },
+  {
+   "path": "aimee/assets/tts_pages/eng/aimee_p003.mp3",
+   "size": 112556,
+   "sha256": "9217a2c88193c9598c528e803e0bf3c75a4eb9bdfbd1d7e9d949c665e1c1957f"
   },
   {
    "path": "aimee/assets/tts_pages/eng/aimee_p004.mp3",
@@ -54339,9 +54349,19 @@
    "sha256": "c63aabc54441b837eff0b17fe3a660cec296e99fe5065e27032fb81ea189963f"
   },
   {
+   "path": "aimee/assets/tts_pages/eng/p_aimee_p001.mp3",
+   "size": 69212,
+   "sha256": "3eff5e6874bd70714b4d4a75aba6364d503c59b5a5a3ee3dcdd7db8eb16d353c"
+  },
+  {
    "path": "aimee/assets/tts_pages/eng/p_aimee_p002.mp3",
    "size": 15212,
    "sha256": "4e3bda9ed95f07ffedf043d6567e5c29e4e772040278797f0c81b7dd40c28c77"
+  },
+  {
+   "path": "aimee/assets/tts_pages/eng/p_aimee_p003.mp3",
+   "size": 112556,
+   "sha256": "9217a2c88193c9598c528e803e0bf3c75a4eb9bdfbd1d7e9d949c665e1c1957f"
   },
   {
    "path": "aimee/assets/tts_pages/eng/p_aimee_p004.mp3",
@@ -54584,9 +54604,19 @@
    "sha256": "d039d4819b9d1a3285089b1ec6aaed593f23707da10283e0d1597a93915f1ad9"
   },
   {
+   "path": "aimee/assets/tts_pages/vie/aimee_p001.mp3",
+   "size": 73532,
+   "sha256": "104949acdb430eb7fe297771541f49ea5abbbcfa4d5556576dac8f33ce43ee07"
+  },
+  {
    "path": "aimee/assets/tts_pages/vie/aimee_p002.mp3",
    "size": 11468,
    "sha256": "68660f2452186bd1eb0112249486394d448bad8b263917a569642a507b7cc75d"
+  },
+  {
+   "path": "aimee/assets/tts_pages/vie/aimee_p003.mp3",
+   "size": 62300,
+   "sha256": "2fd04093c2533886833ca231a6f079b12d043aee3804a6b217181334d73620e2"
   },
   {
    "path": "aimee/assets/tts_pages/vie/aimee_p004.mp3",
@@ -54829,9 +54859,19 @@
    "sha256": "0c2ea195e16ba9bc2edefb450cd39a155f3f39e836ef1d07fce9c8071265ad60"
   },
   {
+   "path": "aimee/assets/tts_pages/vie/p_aimee_p001.mp3",
+   "size": 73532,
+   "sha256": "104949acdb430eb7fe297771541f49ea5abbbcfa4d5556576dac8f33ce43ee07"
+  },
+  {
    "path": "aimee/assets/tts_pages/vie/p_aimee_p002.mp3",
    "size": 14780,
    "sha256": "a0a4b5c6546d9701975ae134dc144ddec3967abb7e3851bc7c41ee504d35ed07"
+  },
+  {
+   "path": "aimee/assets/tts_pages/vie/p_aimee_p003.mp3",
+   "size": 62300,
+   "sha256": "2fd04093c2533886833ca231a6f079b12d043aee3804a6b217181334d73620e2"
   },
   {
    "path": "aimee/assets/tts_pages/vie/p_aimee_p004.mp3",
@@ -55074,9 +55114,19 @@
    "sha256": "583caa58ebda1136c5afd13b8c72170e5ee51df798c2a8e579f92d09162123b4"
   },
   {
+   "path": "aimee/assets/tts_pages/yue/aimee_p001.mp3",
+   "size": 63884,
+   "sha256": "1b1efa2bf551898fbe6b7306de4f265a5af9e93c10340e85d553abd5f5308520"
+  },
+  {
    "path": "aimee/assets/tts_pages/yue/aimee_p002.mp3",
    "size": 11468,
    "sha256": "f96d08eecea8d2ac71e8a64849a217d8bb6974dc60e9f9eba597fbbf79794d69"
+  },
+  {
+   "path": "aimee/assets/tts_pages/yue/aimee_p003.mp3",
+   "size": 102764,
+   "sha256": "d9ecab8d67a8f43a5df6dfc5bc48105562cb388d8e4bbf41b9d37a666e7f036d"
   },
   {
    "path": "aimee/assets/tts_pages/yue/aimee_p004.mp3",
@@ -55319,9 +55369,19 @@
    "sha256": "7fd043b4df05ea5aeb79baac82bf9cd08c1f5d5b98d27226b4cfb7b888ed2afb"
   },
   {
+   "path": "aimee/assets/tts_pages/yue/p_aimee_p001.mp3",
+   "size": 63884,
+   "sha256": "1b1efa2bf551898fbe6b7306de4f265a5af9e93c10340e85d553abd5f5308520"
+  },
+  {
    "path": "aimee/assets/tts_pages/yue/p_aimee_p002.mp3",
    "size": 17372,
    "sha256": "d6e68e751190437d045a4428e4b1e4a9ccf695d118c613e1debcc1d760007fa3"
+  },
+  {
+   "path": "aimee/assets/tts_pages/yue/p_aimee_p003.mp3",
+   "size": 102764,
+   "sha256": "d9ecab8d67a8f43a5df6dfc5bc48105562cb388d8e4bbf41b9d37a666e7f036d"
   },
   {
    "path": "aimee/assets/tts_pages/yue/p_aimee_p004.mp3",
@@ -55564,9 +55624,19 @@
    "sha256": "6b9d0f5f2ffda1409d8d39fffbd5dc5da4f6378c5e01b0a322226d722dc051d4"
   },
   {
+   "path": "aimee/assets/tts_pages/zho/aimee_p001.mp3",
+   "size": 70220,
+   "sha256": "505bec3e0f14fd4ea5d3cf39addd379ffbe69faa69d7bfe7ba135882b534c7a0"
+  },
+  {
    "path": "aimee/assets/tts_pages/zho/aimee_p002.mp3",
    "size": 11468,
    "sha256": "731460084f1ab22e36c2d445eb674ffffb328ee43fbefe9f982eb5b452dbea21"
+  },
+  {
+   "path": "aimee/assets/tts_pages/zho/aimee_p003.mp3",
+   "size": 110684,
+   "sha256": "6fea5dd7d679c24007c823b683bf0043bc526519f5ee12422c0a07cd60f148a5"
   },
   {
    "path": "aimee/assets/tts_pages/zho/aimee_p004.mp3",
@@ -55809,9 +55879,19 @@
    "sha256": "1bf478cefced6416d8de12eb8afa53b9dd9fcb8453d9414a86e774331966e30b"
   },
   {
+   "path": "aimee/assets/tts_pages/zho/p_aimee_p001.mp3",
+   "size": 70220,
+   "sha256": "505bec3e0f14fd4ea5d3cf39addd379ffbe69faa69d7bfe7ba135882b534c7a0"
+  },
+  {
    "path": "aimee/assets/tts_pages/zho/p_aimee_p002.mp3",
    "size": 17228,
    "sha256": "7abab6923d013b23edba35ccb8f0ca0dbe77dd217fbba577492ad3be1ec1319c"
+  },
+  {
+   "path": "aimee/assets/tts_pages/zho/p_aimee_p003.mp3",
+   "size": 110684,
+   "sha256": "6fea5dd7d679c24007c823b683bf0043bc526519f5ee12422c0a07cd60f148a5"
   },
   {
    "path": "aimee/assets/tts_pages/zho/p_aimee_p004.mp3",

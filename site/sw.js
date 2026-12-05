@@ -71,10 +71,22 @@ self.addEventListener('fetch', function (e) {
     e.respondWith(
       caches.open(AUDIO).then(function (c) {
         return c.match(req, { ignoreSearch: true }).then(function (hit) {
-          if (hit) return hit;
+          // 防污染：SPA 對唔存在嘅 MP3 會返 200 + HTML（index.html），
+          // 若曾被快取，media 會攞到 HTML → err=4 而且永遠唔會更新。
+          // 命中 cache 但 content-type 唔係 audio → 視為 miss，重新抓並覆蓋。
+          var badHit = hit && /text\/html/i.test(hit.headers.get('content-type') || '');
+          if (hit && !badHit) return hit;
           return fetch(req).then(function (res) {
+            var ct = res && res.headers ? (res.headers.get('content-type') || '') : '';
+            var typeOk = !/text\/html/i.test(ct);
             // opaque 回應（no-cors 跨域）status 係 0、ok 係 false，但一樣可以快取重播
-            var cacheable = res && (res.status === 200 || res.type === 'opaque');
+            var cacheable = res && (res.status === 200 || res.type === 'opaque') && typeOk;
+            if (badHit) {
+              // 清走舊嘅 HTML 假檔，避免下次再命中
+              c.keys().then(function (keys) {
+                keys.forEach(function (k) { if (k.url.indexOf(url.pathname) >= 0) c.delete(k).catch(function () {}); });
+              }).catch(function () {});
+            }
             if (cacheable) {
               var copy = res.clone();
               c.put(req, copy).catch(function () {});
