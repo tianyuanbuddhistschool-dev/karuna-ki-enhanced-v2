@@ -20,3 +20,4 @@ Thumbs.db
 
 # firebase/public 係指向 site/ 的 junction（避免重複存一份）
 firebase/public/
+.gh-cred

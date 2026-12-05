@@ -1,73 +1,22 @@
 rules_version = '2';
 
-// WIN神慈悲靈氣 — 書籤 / 學習進度 雲端同步
+// WIN神慈悲靈氣 — Firestore 已停用（2026-12-05）
 //
-// 設計說明：
-//  這個教學站是公開內容，登入對讀者係摩擦，所以採用「裝置識別碼（deviceId）」模式：
-//  首次使用時前端生成一個 UUID（存於 localStorage），作為該裝置的識別。
-//  資料放在 users/{deviceId}/ 之下。
+// 為何全部封鎖：
+//  1. Firebase Auth 喺呢個專案開唔到（Identity Platform 未 provision），
+//     規則無法用 request.auth.uid 做擁有權驗證。
+//  2. 若只靠 deviceId 格式判斷，實測「越界寫入他人路徑」回 200 —— 任何人都能
+//     寫入唔屬於自己嘅 deviceId 路徑（deviceId 只係 32-64 字元格式檢查）。
+//  3. 書籤 / 學習進度已改由 Cloudflare Worker（karuna-sync + D1）處理，
+//     認證用原系統嘅 session token，越權存取直接 401/403（已實測）。
 //
-//  安全邊界：
-//  1. deviceId 為 128-bit 隨機 UUID，實務上不可猜中 → 別人讀唔到你的資料
-//  2. 只允許讀寫自己 deviceId 路徑 → 不能越界覆蓋他人資料
-//  3. 禁止刪除他人路徑、禁止跨路徑寫入
-//  4. 限制欄位型別（字串/數值/布林），防止塞入任意大物件燒流量
-//
-// 註：如日後要加真實登入（Firebase Auth），可改為 request.auth.uid 判斷，
-//     前端只需把 deviceId 換成 uid，規則改動一行即可。
+// Firebase 專案保留用途：Hosting（靜態託管）＋ 未來 Functions。
+// 資料層 = Cloudflare D1，經 Worker API 存取。
 
 service cloud.firestore {
   match /databases/{database}/documents {
-
-    match /users/{deviceId} {
-
-      // 書籤集合：每個書籤一份文件
-      match /bookmarks/{bookmarkId} {
-        allow read: if isValidDevice(deviceId);
-        allow create, update: if isValidDevice(deviceId)
-          && validBookmark();
-        allow delete: if isValidDevice(deviceId);
-      }
-
-      // 學習進度：單一文件（bookmark 用 deviceId 分流）
-      match /progress/{docId} {
-        allow read: if isValidDevice(deviceId);
-        allow create, update: if isValidDevice(deviceId)
-          && validProgress(deviceId);
-        allow delete: if isValidDevice(deviceId);
-      }
-    }
-
     match /{document=**} {
       allow read, write: if false;
     }
-  }
-
-  // deviceId 必須似 UUID（8-4-4-4-12 十六進位），阻擋亂寫路徑
-  function isValidDevice(deviceId) {
-    return deviceId is string
-      && deviceId.size() >= 32
-      && deviceId.size() <= 64
-      && deviceId.matches('^[A-Za-z0-9_-]+$');
-  }
-
-  // 書籤欄位驗證：只准 key / id / p / text / ts
-  function validBookmark() {
-    let d = request.resource.data;
-    return d.keys().hasOnly(['key', 'id', 'p', 'text', 'ts'])
-      && d.key is string && d.key.size() > 0 && d.key.size() <= 160
-      && d.id is string && d.id.size() <= 120
-      && d.p is int && d.p >= 0 && d.p <= 999
-      && d.text is string && d.text.size() <= 500
-      && d.ts is number;
-  }
-
-  // 進度欄位驗證：deviceId 必須同路徑一致，防止越界寫入他人路徑
-  function validProgress(deviceId) {
-    let d = request.resource.data;
-    return d.keys().hasOnly(['deviceId', 'aimee', 'vincent', 'updatedAt'])
-      && d.deviceId is string && d.deviceId == deviceId
-      && d.aimee is map && d.vincent is map
-      && d.updatedAt is number;
   }
 }

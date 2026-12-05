@@ -25,7 +25,7 @@
 |---|---|
 | `kk-enhance.css` | 增強層樣式（搜尋面板、書籤、進度條、手機適配） |
 | `kk-enhance.js` | 全文搜尋、書籤、學習進度、閱讀進度條 |
-| `kk-sync-cloud.js` | 書籤／進度 雲端同步（Firebase Firestore REST） |
+| `kk-sync-cloud.js` | 書籤／進度 雲端同步（Cloudflare Worker + D1） |
 | `bgm.js` | 神聖頻率背景音樂（963Hz「Frequency of God」，sessionStorage 記憶開關與播放位置） |
 
 ### 增強層設計原則
@@ -36,15 +36,37 @@
 
 ## 雲端同步設計
 
-資料路徑：`users/{deviceId}/bookmarks/{key}`、`users/{deviceId}/progress/main`
+**資料層 = Cloudflare D1，經 `karuna-sync` Worker 存取；認證用原系統嘅 session token。**
 
-- `deviceId` = 首次使用時產生的 128-bit 隨機 UUID（存 `localStorage`），作為裝置識別
+Worker：`https://karuna-sync.tianyuanbuddhistschool.workers.dev`
+
+| 端點 | 方法 | 用途 |
+|---|---|---|
+| `/api/bookmarks` | GET | 取得書籤清單 |
+| `/api/bookmarks` | PUT | 寫入書籤（單筆或 `{bookmarks:[...]}` 批量，上限 500 條） |
+| `/api/bookmarks` | DELETE | 刪除書籤（`{keys:[...]}`） |
+| `/api/study` | GET / PUT | 增強層學習進度（visited / days / last） |
+
+### 為何唔直接用 Firestore（重要）
+
+初版曾用 Firestore REST 直接做同步，實測發現**越權寫入漏洞**：
+規則只檢查 `deviceId` 格式（32-64 字元），無法驗證擁有權 →
+任何人都能寫入唔屬於自己嘅 `deviceId` 路徑（實測回 HTTP 200）。
+
+Firebase Auth 喺呢個專案開唔到（Identity Platform 未 provision，
+`identityplatform.googleapis.com` 啟用被拒），所以無法用 `request.auth.uid` 判斷。
+
+最終方案：沿用原系統既有嘅 Worker + D1 帳號體系（email/密碼 + session token），
+越權存取直接 401/403。**Firestore 規則已改為完全封鎖**
+（`allow read, write: if false`，已實測讀/寫/列舉全部 403）。
+
+### 同步規則
+
+- 認證：沿用原系統 session token（`localStorage` 的 `kk_tk`）
+- **未登入 → 同步靜默跳過**，本地書籤／進度功能完全不受影響
 - 合併策略：union（本地 + 雲端），以 `ts` 新舊排序，不覆蓋本地較新資料
-- Firestore 規則（`firebase/firestore.rules`）：
-  - `deviceId` 須符合 `^[A-Za-z0-9_-]{32,64}$`
-  - 進度文件的 `deviceId` 欄位必須與路徑一致
-  - 書籤只准 `key/id/p/text/ts`；進度只准 `deviceId/aimee/vincent/updatedAt`
-  - 其餘路徑一律 `allow read, write: if false`
+- 書籤欄位驗證：`key` ≤160 字元、`manual` 必須 `aimee`/`vincent`、`page` 1-999、`text` ≤500 字元
+- 進度資料上限 64KB
 
 ## 部署
 
@@ -52,9 +74,12 @@
 
 | 平台 | 用途 | 帳號 |
 |---|---|---|
-| **Cloudflare** | Pages 靜態託管（主站 + 三個音頻專案） | tianyuanbuddhistschool@gmail.com |
-| **Firebase** | Firestore 資料庫 + Hosting（`karuna-ki-enhanced-v2`） | tianyuanbuddhistschool@gmail.com |
+| **Cloudflare** | Pages 靜態託管（主站 + 三個音頻專案）+ Worker/D1 資料層 | tianyuanbuddhistschool@gmail.com |
+| **Firebase** | Hosting（靜態託管）+ 未來 Functions；Firestore 已封鎖 | tianyuanbuddhistschool@gmail.com |
 | **GitHub** | 原始碼倉庫（本 repo） | tianyuanbuddhistschool-dev |
+
+> **帳號分工**：892 帳號（`chunkin892` / `chunkin892-creator`）淨係用嚟做小巴系統，
+> 唔好用嚟做靈氣／佛學系統。靈氣系統一律用 `tianyuanbuddhistschool`。
 
 ### 部署指令
 
@@ -64,9 +89,14 @@ npx wrangler pages deploy site --project-name=karuna-ki-enhanced-v2 --branch=mai
 npx wrangler pages deploy site --project-name=karuna-ki-enhanced-v2 --branch=staging
 npx wrangler pages deploy site --project-name=karuna-ki-enhanced-v2 --branch=jk
 
-# Firebase（Firestore 規則 + Hosting）
+# Worker（書籤／進度 API）
+cd worker
+npx wrangler d1 execute karuna-sync --file=./schema.sql --remote   # 首次或加表
+npx wrangler deploy
+
+# Firebase（Hosting + Firestore 規則）
 cd firebase
-firebase deploy --only firestore:rules,hosting --project=karuna-ki-enhanced-v2
+firebase deploy --only hosting,firestore:rules --project=karuna-ki-enhanced-v2
 ```
 
 ### 音頻 manifest
@@ -84,5 +114,6 @@ python make_manifest.py
 |---|---|
 | `test_new_site.js` | 主站頁面、資源載入、SW 註冊 |
 | `test_audio_cf.js` | 音頻 CDN 狀態碼、MIME、`readyState` |
-| `test_cloud_sync.js` | 同步層載入、書籤／進度上雲、清空後拉回、跨裝置隔離 |
-| `test_firestore_rules.js` | 合法寫入 200、非法欄位 403、越界寫入 403、無關路徑 403 |
+| `test_worker_api.js` | Worker 書籤／進度端點、欄位驗證、跨用戶隔離（14 項） |
+| `test_sync_e2e.js` | 真實瀏覽器端到端：登入→同步→清空→拉回、未登入不影響本地（9 項） |
+| `test_firestore_locked.js` | Firestore 完全封鎖驗證（讀/寫/列舉全部 403） |

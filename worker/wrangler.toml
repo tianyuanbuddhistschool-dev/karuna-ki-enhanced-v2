@@ -1,0 +1,14 @@
+name = "karuna-sync"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "karuna-sync"
+database_id = "272752e7-d166-4b78-b65f-0ecb111b2af9"
+
+[vars]
+# 版主電郵（逗號分隔，可留空）。留空時：第一個用 Google 登入嘅帳號自動成為版主。
+OWNER_EMAILS = ""
+# Google OAuth Client ID（建好後填入，例如 xxx.apps.googleusercontent.com）。留空則停用 Google 登入。
+GOOGLE_CLIENT_ID = ""

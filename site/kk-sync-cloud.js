@@ -1,4 +1,4 @@
-/* kk-sync-cloud.js — 書籤 / 學習進度 雲端同步（Firebase Firestore）
+/* kk-sync-cloud.js — 書籤 / 學習進度 雲端同步（Cloudflare Worker + D1）
  *
  * 設計原則：零侵入
  *  - 完全唔改 kk-enhance.js 任何一行
@@ -6,30 +6,35 @@
  *  - 啟動時拉一次雲端資料，與本地合併（union），唔會覆蓋本地較新資料
  *  - 任何錯誤一律 try/catch，絕不影響原有功能（離線照常用）
  *
- * 識別方式：deviceId（128-bit 隨機 UUID 存於 localStorage）
- *  - 首次使用自動產生，之後沿用
- *  - 路徑 users/{deviceId}/bookmarks/{key} 及 users/{deviceId}/progress/main
- *  - Firestore 安全規則已驗證：只准讀寫自己 deviceId 路徑、欄位型別受限
+ * 為何用 Worker 而唔係直接打 Firestore：
+ *  - Firebase Auth 喺呢個專案開唔到（Identity Platform 未 provision），無法用
+ *    request.auth.uid 做擁有權驗證
+ *  - 直接暴露 Firestore REST 只能靠 deviceId 格式判斷，任何人都能寫入他人路徑（實測越界寫入 200）
+ *  - 原系統已有 karuna-sync Worker + D1 帳號體系（email/密碼 + session token），
+ *    書籤/進度沿用同一個 token → 越權存取直接 401/403
+ *
+ * 端點（https://karuna-sync.tianyuanbuddhistschool.workers.dev）：
+ *   GET    /api/bookmarks
+ *   PUT    /api/bookmarks   { bookmarks: [...] }
+ *   DELETE /api/bookmarks   { keys: [...] }
+ *   GET    /api/study
+ *   PUT    /api/study       { study: {...} }
+ *
+ * 認證：沿用原系統嘅 session token（localStorage 'kk_tk'）。
+ *   未登入 → 全部同步靜默跳過，本地功能完全不受影響。
  *
  * 載入方式：<script src="kk-sync-cloud.js" defer></script>
  */
 (function () {
   'use strict';
 
-  // ---- Firebase 配置（karuna-ki-enhanced-v2 專案，tianyuanbuddhistschool@gmail.com）----
-  var FB = {
-    apiKey: 'AIzaSyDD9RH2d3SbRy12fiwhS5naZu63ZxMyc4Y',
-    projectId: 'karuna-ki-enhanced-v2',
-    base: 'https://firestore.googleapis.com/v1/projects/karuna-ki-enhanced-v2/databases/(default)/documents'
-  };
-
+  var API = 'https://karuna-sync.tianyuanbuddhistschool.workers.dev';
+  var TK_KEY = 'kk_tk';          // 原系統 session token
   var BM_KEY = 'kk_enhance_bookmarks_v1';
   var PROG_KEY = 'kk_enhance_progress_v1';
-  var DEV_KEY = 'kk_cloud_device_id';
   var LAST_PUSH = 'kk_cloud_last_push';
   var SYNC_FLAG = 'kk_cloud_synced';
 
-  var deviceId = null;
   var syncing = false;
   var pushTimer = null;
 
@@ -42,77 +47,21 @@
     try { localStorage.setItem(k, v); return true; } catch (e) { return false; }
   }
 
-  function getDeviceId() {
-    if (deviceId) return deviceId;
-    var v = lsGet(DEV_KEY, '');
-    if (!v || v.length < 32) {
-      v = uuid();
-      lsSet(DEV_KEY, v);
-    }
-    deviceId = v;
-    return v;
+  // ---------- 認證 ----------
+  function token() {
+    var t = lsGet(TK_KEY, '');
+    return t && t.length > 10 ? t : '';
   }
 
-  function uuid() {
-    if (window.crypto && window.crypto.randomUUID) {
-      try { return window.crypto.randomUUID().replace(/-/g, ''); } catch (e) { /* fallthrough */ }
-    }
-    var b = new Uint8Array(16);
-    if (window.crypto && window.crypto.getRandomValues) window.crypto.getRandomValues(b);
-    else for (var i = 0; i < 16; i++) b[i] = Math.floor(Math.random() * 256);
-    b[6] = (b[6] & 0x0f) | 0x40;
-    b[8] = (b[8] & 0x3f) | 0x80;
-    var hex = [];
-    for (var j = 0; j < 16; j++) hex.push(('0' + b[j].toString(16)).slice(-2));
-    return hex.join('');
-  }
-
-  // ---------- Firestore REST ----------
-  function firestoreUrl(path, docId) {
-    var u = FB.base + '/' + path;
-    if (docId) u += '/' + encodeURIComponent(docId);
-    return u + '?key=' + encodeURIComponent(FB.apiKey);
-  }
-
-  function req(method, url, body) {
-    var opt = { method: method, headers: { 'Content-Type': 'application/json' } };
-    if (body) opt.body = JSON.stringify(body);
-    return fetch(url, opt).then(function (r) {
+  function api(path, method, body) {
+    var opt = { method: method || 'GET', headers: { 'Content-Type': 'application/json' } };
+    var t = token();
+    if (t) opt.headers.Authorization = 'Bearer ' + t;
+    if (body !== undefined) opt.body = JSON.stringify(body);
+    return fetch(API + path, opt).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     });
-  }
-
-  function firestoreValue(v) {
-    if (v === null || v === undefined) return { nullValue: null };
-    if (typeof v === 'number') {
-      return Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v };
-    }
-    if (typeof v === 'boolean') return { booleanValue: v };
-    if (Array.isArray(v)) return { arrayValue: { values: v.map(firestoreValue) } };
-    if (typeof v === 'object') {
-      var out = { mapValue: { fields: {} } };
-      Object.keys(v).forEach(function (k) { out.mapValue.fields[k] = firestoreValue(v[k]); });
-      return out;
-    }
-    return { stringValue: String(v) };
-  }
-
-  function firestoreToJs(v) {
-    if (!v || typeof v !== 'object') return v;
-    if ('stringValue' in v) return v.stringValue;
-    if ('integerValue' in v) return parseInt(v.integerValue, 10);
-    if ('doubleValue' in v) return v.doubleValue;
-    if ('booleanValue' in v) return v.booleanValue;
-    if ('nullValue' in v) return null;
-    if ('arrayValue' in v) return (v.arrayValue.values || []).map(firestoreToJs);
-    if ('mapValue' in v) {
-      var out = {};
-      var f = (v.mapValue && v.mapValue.fields) || {};
-      Object.keys(f).forEach(function (k) { out[k] = firestoreToJs(f[k]); });
-      return out;
-    }
-    return v;
   }
 
   // ---------- 讀取本地 ----------
@@ -193,36 +142,34 @@
 
   // ---------- 拉取雲端 ----------
   function pull() {
-    var dev = getDeviceId();
-    var base = 'users/' + encodeURIComponent(dev);
+    if (!token()) return Promise.resolve(null);
 
-    var bmPromise = req('GET', firestoreUrl(base + '/bookmarks'))
+    var bmPromise = api('/api/bookmarks', 'GET')
       .then(function (j) {
-        var docs = j.documents || [];
+        var list = j.bookmarks || [];
         var out = { aimee: [], vincent: [] };
-        docs.forEach(function (d) {
-          var f = d.fields || {};
-          var it = {
-            key: firestoreToJs(f.key) || '',
-            id: firestoreToJs(f.id) || '',
-            p: parseInt(firestoreToJs(f.p), 10) || 1,
-            text: firestoreToJs(f.text) || '',
-            ts: parseInt(firestoreToJs(f.ts), 10) || 0
-          };
-          if (!it.key) return;
-          var manual = it.key.split('|')[0];
-          if (out[manual]) out[manual].push(it);
+        list.forEach(function (b) {
+          if (!b || !b.key) return;
+          var manual = String(b.manual || '').split('|')[0];
+          if (!out[manual]) return;
+          out[manual].push({
+            key: String(b.key),
+            id: String(b.id || ''),
+            p: parseInt(b.page, 10) || 1,
+            text: String(b.text || ''),
+            ts: parseInt(b.ts, 10) || 0
+          });
         });
         return out;
       })
       .catch(function () { return { aimee: [], vincent: [] }; });
 
-    var progPromise = req('GET', firestoreUrl(base + '/progress', 'main'))
+    var progPromise = api('/api/study', 'GET')
       .then(function (j) {
-        var f = j.fields || {};
+        var s = j.study || {};
         var out = { aimee: {}, vincent: {} };
         ['aimee', 'vincent'].forEach(function (m) {
-          var node = firestoreToJs(f[m]);
+          var node = s[m];
           if (node && typeof node === 'object') {
             out[m] = {
               visited: node.visited && typeof node.visited === 'object' ? node.visited : {},
@@ -252,45 +199,40 @@
   // ---------- 推送本地到雲端 ----------
   function push() {
     if (syncing) return Promise.resolve();
+    if (!token()) return Promise.resolve();
     syncing = true;
-    var dev = getDeviceId();
-    var base = 'users/' + encodeURIComponent(dev);
     var bm = readLocalBookmarks();
     var pr = readLocalProgress();
 
-    var tasks = [];
-
-    // 書籤：逐筆寫入（合併後統一寫，確保雲端有齊）
+    var items = [];
     ['aimee', 'vincent'].forEach(function (m) {
       (bm[m] || []).forEach(function (it) {
         if (!it || !it.key) return;
-        var body = {
-          fields: {
-            key: firestoreValue(String(it.key)),
-            id: firestoreValue(String(it.id || '')),
-            p: firestoreValue(parseInt(it.p, 10) || 1),
-            text: firestoreValue(String(it.text || '').slice(0, 160)),
-            ts: firestoreValue(parseInt(it.ts, 10) || Date.now())
-          }
-        };
-        tasks.push(
-          req('PATCH', firestoreUrl(base + '/bookmarks', it.key), body)
-            .catch(function () { /* 個別失敗唔影響其他 */ })
-        );
+        items.push({
+          key: String(it.key),
+          manual: m,
+          id: String(it.id || ''),
+          page: parseInt(it.p, 10) || 1,
+          text: String(it.text || '').slice(0, 400),
+          ts: parseInt(it.ts, 10) || Date.now()
+        });
       });
     });
 
-    // 進度：單一文件
-    var progBody = {
-      fields: {
-        deviceId: firestoreValue(dev),
-        aimee: firestoreValue(pr.aimee || {}),
-        vincent: firestoreValue(pr.vincent || {}),
-        updatedAt: firestoreValue(Date.now())
-      }
-    };
+    var tasks = [];
+    // 書籤：分批寫入（Worker 上限 500 條/次）
+    for (var i = 0; i < items.length; i += 200) {
+      var chunk = items.slice(i, i + 200);
+      if (!chunk.length) continue;
+      tasks.push(
+        api('/api/bookmarks', 'PUT', { bookmarks: chunk })
+          .catch(function () { /* 個別失敗唔影響其他 */ })
+      );
+    }
+
+    // 學習進度：單一文件
     tasks.push(
-      req('PATCH', firestoreUrl(base + '/progress', 'main'), progBody)
+      api('/api/study', 'PUT', { study: pr })
         .catch(function () { /* ignore */ })
     );
 
@@ -301,6 +243,12 @@
     }).catch(function () {
       syncing = false;
     });
+  }
+
+  // ---------- 刪除書籤（雲端）----------
+  function remove(key) {
+    if (!token() || !key) return Promise.resolve();
+    return api('/api/bookmarks', 'DELETE', { keys: [String(key)] }).catch(function () { /* ignore */ });
   }
 
   // ---------- 偵測本地變化（不侵入原有程式）----------
@@ -314,14 +262,23 @@
     window.addEventListener('storage', function (e) {
       if (!e) return;
       if (e.key === BM_KEY || e.key === PROG_KEY) schedulePush();
+      // 登入狀態改變 → 即時同步
+      if (e.key === TK_KEY) { pull().then(function () { push(); }); }
     }, false);
 
     // 輪詢偵測（同一分頁內 localStorage.setItem 不觸發 storage 事件）
     var lastBm = lsGet(BM_KEY, '');
     var lastPr = lsGet(PROG_KEY, '');
+    var lastTk = lsGet(TK_KEY, '');
     setInterval(function () {
       var b = lsGet(BM_KEY, '');
       var p = lsGet(PROG_KEY, '');
+      var t = lsGet(TK_KEY, '');
+      if (t !== lastTk) {
+        // 剛登入或登出 → 拉取/推送
+        lastTk = t;
+        if (t) { pull().then(function () { push(); }); }
+      }
       if (b !== lastBm || p !== lastPr) {
         lastBm = b; lastPr = p;
         schedulePush();
@@ -332,8 +289,8 @@
   // ---------- 啟動 ----------
   function boot() {
     try {
-      getDeviceId();
       watch();
+      if (!token()) return;
       // 先推（確保本地資料上雲），再拉（取得其他裝置資料合併）
       push().then(function () { return pull(); }).catch(function () { /* ignore */ });
     } catch (e) {
@@ -344,25 +301,22 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
-  // 離開頁面前盡量推送（用 navigator.sendBeacon 保證）
+  // 離開頁面前盡量推送
   window.addEventListener('pagehide', function () {
     try {
-      var dev = getDeviceId();
+      if (!token()) return;
       var pr = readLocalProgress();
-      var body = {
-        fields: {
-          deviceId: firestoreValue(dev),
-          aimee: firestoreValue(pr.aimee || {}),
-          vincent: firestoreValue(pr.vincent || {}),
-          updatedAt: firestoreValue(Date.now())
-        }
-      };
-      var blob = new Blob([JSON.stringify(body)], { type: 'application/json' });
+      var blob = new Blob([JSON.stringify({ study: pr })], { type: 'application/json' });
       if (navigator.sendBeacon) {
-        navigator.sendBeacon(firestoreUrl('users/' + encodeURIComponent(dev) + '/progress', 'main'), blob);
+        navigator.sendBeacon(API + '/api/study', blob);
       }
     } catch (e) { /* ignore */ }
   }, false);
 
-  window.KKCloudSync = { push: push, pull: pull, deviceId: getDeviceId };
+  window.KKCloudSync = {
+    push: push,
+    pull: pull,
+    remove: remove,
+    signedIn: function () { return !!token(); }
+  };
 })();
