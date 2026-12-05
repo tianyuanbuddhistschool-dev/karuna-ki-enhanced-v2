@@ -41,6 +41,8 @@ self.addEventListener('activate', function (e) {
 
 function isAudio(url) {
   return url.href.indexOf('https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3') >= 0 ||
+         url.href.indexOf('karuna-ki-aimee-audio-v2.pages.dev/aimee/guided/') >= 0 ||
+         url.href.indexOf('karuna-ki-vincent-audio-v2.pages.dev/vincent/guided/') >= 0 ||
          url.pathname.indexOf('/assets/bgm_963.mp3') >= 0 ||
          url.pathname.indexOf('/assets/tts/book/') >= 0 ||
          url.pathname.indexOf('/assets/tts/') >= 0 ||

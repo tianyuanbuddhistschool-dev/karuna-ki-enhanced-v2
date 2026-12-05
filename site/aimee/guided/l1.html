@@ -87,6 +87,9 @@ var au=document.getElementById('au'),play=document.getElementById('play'),
 var Q=new URLSearchParams(location.search),LESSON=(Q.get('l')||'L1').toUpperCase();
 var BASE=(LESSON==='L1'?'':'');
 var MF=(LESSON==='L1'?'l1':LESSON.toLowerCase())+'.json';
+/* 音頻全部托管喺今次新建嘅獨立專案（同舊站完全無共用） */
+var AUDIO_ORIGIN='https://karuna-ki-aimee-audio-v2.pages.dev';
+var BGM_SRC='https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3';
 var NEXT={L1:'L2 心源符號',L2:'L3 Zonar 解結',L3:'L4 Halu 破妄',L4:'L5 Rama 扎根',L5:'L6 掃描療癒',L6:'L7 二級四符',L7:'L8 遠距療癒',L8:'L9 調音唱誦',L9:'L10 大師級四符',L10:'L11 點化流程',L11:'L12 教與傳・倫理・個案',L12:null};
 var LESSON_NAMES={L1:'L1 · 立心與通道',L2:'L2 · 心源 Harth',L3:'L3 · 解結 Zonar',L4:'L4 · 破妄 Halu',L5:'L5 · 扎根 Rama',L6:'L6 · 掃描自我療癒',L7:'L7 · 二級四符',L8:'L8 · 遠距療癒',L9:'L9 · 調音與唱誦',L10:'L10 · 大師級四符',L11:'L11 · 點化流程',L12:'L12 · 教與傳・倫理・個案記錄'};
 document.title=LESSON+' · 慈悲靈氣引導';
@@ -154,7 +157,7 @@ function build(){
 function go(i,autoplay){
   if(i>=M.parts.length){finish();return;}
   idx=i;elapsedBase=M.parts[i].start;
-  au.src=BASE+M.parts[i].file;au.load();
+  au.src=AUDIO_ORIGIN+'/aimee/guided/'+M.parts[i].file;au.load();
   if(autoplay){var pr=au.play();if(pr&&pr.catch)pr.catch(function(){play.textContent='繼續'});bgmPlay();}
   paint();
   msSet(M.parts[i].name);
@@ -181,8 +184,8 @@ fetch(BASE+MF).then(function(r){return r.json()}).then(function(j){
   if(j.parts&&j.parts.length){
     timeEl.textContent=fmt(j.total);
     build();
-    au.src=BASE+j.parts[0].file;au.load();
-    bgm.src='/assets/bgm_source_3.mp3';bgm.load();
+    au.src=AUDIO_ORIGIN+'/aimee/guided/'+j.parts[0].file;au.load();
+    bgm.src=BGM_SRC;bgm.load();
   }
 });
 
@@ -193,7 +196,7 @@ play.onclick=function(){
 };
 document.getElementById('reset').onclick=function(){
   au.pause();elapsedBase=0;idx=0;endEl.classList.remove('show');play.textContent='開始引導';bgmStop();
-  if(M.parts.length){au.src=BASE+M.parts[0].file;au.load();}
+  if(M.parts.length){au.src=AUDIO_ORIGIN+'/aimee/guided/'+M.parts[0].file;au.load();}
   timeEl.textContent=fmt(M.total);paint();
 };
 document.getElementById('again').onclick=function(){
