@@ -1,0 +1,154 @@
+/* WIN神 慈悲靈氣 · Service Worker
+   職責：
+   1) 應用外殼快取（HTML / CSS / JS / 圖示）→ 離線都開得返
+   2) 語音 MP3 永久快取（kk-audio-v1）→ 一經下載，離線照播
+   注意：語音快取唔會隨版本更新被清除，唔會要你重複下載。 */
+'use strict';
+
+var VERSION = 'v8';
+var SHELL = 'kk-shell-' + VERSION;
+var AUDIO = 'kk-audio-v1';
+var CONTENT = 'kk-content-v1';   // 文字內容（chunk / manifest / 語音清單）永久快取，跟版本無關
+
+var SHELL_ASSETS = [
+  './',
+  './index.html',
+  './pwa.webmanifest',
+  './assets/logo.png',
+  './assets/icon-192.png',
+  './assets/icon-512.png',
+  './assets/icon-maskable-512.png',
+  './assets/apple-touch-icon.png'
+];
+
+self.addEventListener('install', function (e) {
+  // 唔喺 install 預抓大量檔案（gateway 個別請求可能卡住，會令 SW 永遠停在 installing）
+  // 外殼會喺第一次瀏覽時由 fetch handler 自動快取。
+  e.waitUntil(self.skipWaiting());
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.map(function (k) {
+        // 只清舊外殼，語音快取 kk-audio-* 永久保留
+        if (k.indexOf('kk-shell-') === 0 && k !== SHELL) return caches.delete(k);
+        return null;
+      }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+function isAudio(url) {
+  return url.href.indexOf('https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3') >= 0 ||
+         url.pathname.indexOf('/assets/bgm_963.mp3') >= 0 ||
+         url.pathname.indexOf('/assets/tts/book/') >= 0 ||
+         url.pathname.indexOf('/assets/tts/') >= 0 ||
+         url.pathname.indexOf('/assets/tts_pages/') >= 0;
+}
+
+/* 文字內容：翻頁用的 chunk JSON、manifest、語音清單
+   —— 下載語音時會一併預存，斷網都可以翻頁睇文字。 */
+function isContent(url) {
+  var p = url.pathname;
+  return /\/data\/p\d+-\d+\.json$/.test(p) ||
+         /\/data\/manifest\.json$/.test(p) ||
+         /\/manifest\.json$/.test(p) ||
+         /\/audio\/[a-z]{3}\.txt$/.test(p);
+}
+
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url;
+  try { url = new URL(req.url); } catch (err) { return; }
+  // 1) 語音（**包括跨域音頻站 karuna-ki-vincent-audio**）：快取優先，命中即播（離線可用）
+  //    ⚠️ 必須喺 origin 檢查之前處理 —— Vincent 音頻喺另一個 pages.dev 域名，
+  //       如果先 return，跨域音頻永遠入唔到離線快取，等於下載完都冇用。
+  if (isAudio(url)) {
+    // 頁面自己下載（帶 dl=1 標記）時，SW 只做轉發，避免重複佔空間
+    if (url.searchParams.get('dl') === '1') return;
+    e.respondWith(
+      caches.open(AUDIO).then(function (c) {
+        return c.match(req, { ignoreSearch: true }).then(function (hit) {
+          if (hit) return hit;
+          return fetch(req).then(function (res) {
+            // opaque 回應（no-cors 跨域）status 係 0、ok 係 false，但一樣可以快取重播
+            var cacheable = res && (res.status === 200 || res.type === 'opaque');
+            if (cacheable) {
+              var copy = res.clone();
+              c.put(req, copy).catch(function () {});
+            }
+            return res;
+          });
+        });
+      })
+    );
+    return;
+  }
+
+  if (url.origin !== self.location.origin) return;
+
+  // 1.5) 文字內容（chunk / manifest / 清單）：先給快取（離線即開），同時背景更新
+  if (isContent(url)) {
+    e.respondWith(
+      caches.open(CONTENT).then(function (c) {
+        return c.match(req, { ignoreSearch: true }).then(function (hit) {
+          var net = fetch(req).then(function (res) {
+            if (res && res.ok) c.put(req, res.clone()).catch(function () {});
+            return res;
+          }).catch(function () { return hit || Response.error(); });
+          return hit || net;
+        });
+      })
+    );
+    return;
+  }
+
+  // 2) 頁面導航：網絡優先（確保更新即時），斷網回落快取
+  if (req.mode === 'navigate') {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        var copy = res.clone();
+        caches.open(SHELL).then(function (c) { c.put(req, copy).catch(function () {}); });
+        return res;
+      }).catch(function () {
+        return caches.match(req).then(function (hit) {
+          return hit || caches.match('./index.html');
+        });
+      })
+    );
+    return;
+  }
+
+  // 3) 其他同源資源（JS / CSS / JSON / 圖片）：網絡優先
+  //    → 手機永遠拎到最新版，唔會因為舊快取見到舊介面；冇網絡時先用快取
+  e.respondWith(
+    fetch(req).then(function (res) {
+      if (res && res.ok && res.type === 'basic') {
+        var copy = res.clone();
+        caches.open(SHELL).then(function (c) { c.put(req, copy).catch(function () {}); });
+      }
+      return res;
+    }).catch(function () {
+      return caches.match(req).then(function (hit) {
+        return hit || Response.error();
+      });
+    })
+  );
+});
+
+self.addEventListener('message', function (e) {
+  var d = e.data || {};
+  if (d.type === 'SKIP_WAITING') self.skipWaiting();
+  if (d.type === 'AUDIO_STATS' && e.source) {
+    caches.open(AUDIO).then(function (c) { return c.keys(); }).then(function (keys) {
+      e.source.postMessage({ type: 'AUDIO_STATS_RESULT', count: keys.length, id: d.id });
+    });
+  }
+  if (d.type === 'CLEAR_AUDIO') {
+    caches.delete(AUDIO).then(function () {
+      if (e.source) e.source.postMessage({ type: 'AUDIO_CLEARED' });
+    });
+  }
+});

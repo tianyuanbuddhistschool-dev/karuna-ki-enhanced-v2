@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="sym.docTitle">Karuna Ki 符號圖鑑 · WIN神 慈悲靈氣</title>
+<meta name="description" data-i18n-content="sym.metaDesc" content="Karuna Ki 全部符號原版圖 + 手冊原文對照（粵語／白話／English）">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="pwa.webmanifest?sharecode=GYGKUIROG5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="aimee/styles_v6.css">
+<style>
+:root{--accent:#d4af37}
+body{background:#0a0a0b}
+.lang-switch{display:flex;justify-content:center;gap:6px;margin:16px auto 0;flex-wrap:wrap;position:relative;z-index:5}
+.lang-switch button{border:1px solid #2a2a30;background:#17171c;color:#b9b09c;border-radius:999px;padding:7px 15px;font-size:13px;cursor:pointer;font-family:inherit}
+.lang-switch button.on{background:linear-gradient(135deg,#d4af37,#f0d78c);color:#18150c;font-weight:700;border-color:transparent}
+.sym-wrap{max-width:1000px;margin:0 auto;padding:26px 16px 60px}
+.sym-head{text-align:center;margin-bottom:26px}
+.sym-head img{width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 1px rgba(212,175,55,.45),0 10px 28px rgba(0,0,0,.5)}
+.sym-head h1{font-family:"Noto Serif TC",serif;color:#f0d78c;font-size:26px;margin:14px 0 6px;letter-spacing:.05em}
+.sym-head p{color:#7d7668;font-size:13px;margin:0}
+.sym-group{margin:30px 0 12px;font-family:"Noto Serif TC",serif;color:#d4af37;font-size:17px;letter-spacing:.08em;border-left:3px solid var(--gold);padding-left:10px}
+.sym-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.sym-card{background:#17171c;border:1px solid #2a2a30;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.sym-img{background:#0e0e10;border-bottom:1px solid #2a2a30;padding:12px;display:flex;align-items:center;justify-content:center;min-height:180px}
+.sym-img img{max-width:100%;max-height:156px;object-fit:contain;filter:drop-shadow(0 0 12px rgba(212,175,55,.25))}
+.sym-img .noimg{color:#5d574a;font-size:12px;text-align:center;line-height:1.7}
+.poster-open{display:inline-block;margin-top:16px;border:1px solid rgba(212,175,55,.55);background:linear-gradient(135deg,rgba(212,175,55,.16),rgba(240,215,140,.06));color:#f0d78c;border-radius:999px;padding:10px 24px;font-size:13.5px;font-family:inherit;cursor:pointer;letter-spacing:.04em;-webkit-tap-highlight-color:transparent}
+.poster-open:active{transform:scale(.97);background:rgba(212,175,55,.24)}
+.poster-mask{position:fixed;inset:0;background:rgba(4,4,6,.96);z-index:999;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:56px 12px 24px;-webkit-overflow-scrolling:touch}
+.poster-mask.on{display:flex}
+.poster-mask img{width:100%;max-width:780px;border-radius:8px;box-shadow:0 0 0 1px rgba(212,175,55,.35),0 18px 50px rgba(0,0,0,.75)}
+.poster-close{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(212,175,55,.55);background:rgba(20,20,24,.92);color:#f0d78c;font-size:22px;cursor:pointer;z-index:1000;line-height:1;font-family:inherit}
+.sym-body{padding:14px 15px 15px;flex:1;display:flex;flex-direction:column;gap:8px}
+.sym-name{color:#f0d78c;font-family:"Noto Serif TC",serif;font-size:19px}
+.sym-en{color:#7ec8a0;font-size:13px;letter-spacing:.1em}
+.sym-lead{color:#b9b09c;font-size:13.5px;line-height:1.75}
+.sym-tabs{display:flex;gap:4px;margin-top:2px}
+.sym-tabs button{flex:1;border:1px solid #2a2a30;background:#1e1e24;color:#b9b09c;border-radius:8px;padding:6px 2px;font-size:12px;cursor:pointer;font-family:inherit}
+.sym-tabs button.on{background:linear-gradient(135deg,#d4af37,#f0d78c);color:#18150c;font-weight:700;border-color:transparent}
+.sym-text{background:#0e0e10;border:1px solid #2a2a30;border-radius:10px;padding:11px 12px;font-size:13.5px;line-height:1.85;color:#b9b09c;max-height:260px;overflow:auto;display:none}
+.sym-text.on{display:block}
+.sym-text.plain{color:#7ec8a0;border-left:3px solid #7ec8a0}
+.sym-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.sym-links a{font-size:12px;color:#d4af37;text-decoration:none;border:1px solid rgba(212,175,55,.45);border-radius:999px;padding:5px 11px}
+.sym-note{color:#6f685c;font-size:11.5px;line-height:1.9;margin-top:26px;border-top:1px solid #2a2a30;padding-top:16px}
+.sym-back{display:block;text-align:center;margin-top:24px;color:#d4af37;text-decoration:none;font-size:14px}
+html[data-theme="light"] body{background:#f7f4ec}
+</style>
+  <link rel="stylesheet" href="kk-enhance.css">
+</head>
+<body class="kk-home">
+<script src="aimee/i18n.js"></script>
+<div class="lang-switch" data-lang-switch>
+  <button data-l="yue">粵語</button>
+  <button data-l="zho">普通話</button>
+  <button data-l="eng">English</button>
+  <button data-l="vie">Tiếng Việt</button>
+</div>
+<div class="sym-wrap">
+  <div class="sym-head">
+    <img src="assets/logo.png" alt="WIN神 慈悲靈氣" data-i18n-alt="sym.logoAlt">
+    <h1 data-i18n="sym.title">Karuna Ki 符號圖鑑</h1>
+    <p data-i18n="sym.sub">原版符號圖</p>
+    <button class="poster-open" id="poster-open" data-i18n="sym.poster">📜 原裝 12 符號總覽圖</button>
+  </div>
+  <div id="sym-root" data-i18n="sym.loading">載入中…</div>
+  <p class="sym-note" data-i18n-html="sym.noteAll">
+    符號圖片來源：Karuna Reiki 公開網站 reiki.info（私人學習用途）。<br>
+    文字內容來自《Aimee Phlegar 導師手冊》與《Vincent Amador 慈悲靈氣手冊》繁體中文版 + 白話解釋。<br>
+    想聽每個符號嘅示範說明，請入入手冊對應頁按「▶ 播放本頁」。
+  </p>
+  <a class="sym-back" href="index.html?sharecode=GYGKUIROG5" data-i18n="sym.back">← 返回手冊列表</a>
+</div>
+<div class="poster-mask" id="poster-mask">
+  <button class="poster-close" id="poster-close" aria-label="關閉" data-i18n-aria="sym.close">✕</button>
+  <img src="assets/symbols/overview-12.png" alt="原裝 12 符號總覽圖" data-i18n-alt="sym.posterAlt">
+</div>
+<script>
+var GROUPS = [["sym.g1", ["zonar", "halu", "harth", "rama"]], ["sym.g2", ["gnosa", "kriya", "iava", "shanti"]], ["sym.g3", ["om", "dumo", "daikomyo", "fserpent", "raku", "karuna"]], ["sym.g4", ["daishinrei", "sonten", "mana", "ningizida"]], ["sym.g5", ["hosanna", "hosanna_reversed", "usui_daikomyo", "tibetan_daikomyo"]]];
+function T(k,v){ return window.KK_I18N ? window.KK_I18N.t(k,v) : k; }
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function lead(d){
+  var a = d.aimee || d.vincent;
+  if(!a) return T('sym.advNote');
+  var lg = window.KK_I18N ? window.KK_I18N.get() : 'yue';
+  var field = (lg==='eng') ? 'en' : lg;
+  var src = a[field] || a.yue || a.en || '';
+  var m = src.match(/^[^。.]{0,60}[。.]/);
+  return m ? m[0] : src.slice(0,70);
+}
+function render(data){
+  window.__symData = data;
+  var lg = window.KK_I18N ? window.KK_I18N.get() : 'yue';
+  var root=document.getElementById('sym-root');
+  var h='';
+  GROUPS.forEach(function(g){
+    h+='<h2 class="sym-group">'+T(g[0])+'</h2><div class="sym-grid">';
+    g[1].forEach(function(k){
+      var d=data[k]; if(!d) return;
+      var f = d.file || d.key;
+      var img = d.img
+        ? '<img src="assets/symbols/'+f+'.png" alt="'+esc(d.name)+'" loading="lazy">'
+        : '<div class="noimg">' + T('sym.noimg') + '</div>';
+      var a=d.aimee, v=d.vincent;
+      var links='';
+      if(a) links+='<a href="aimee/index.html?sharecode=GYGKUIROG5&page='+a.page+'">' + T('sym.aimeeLink',{n:a.page}) + '</a>';
+      if(v) links+='<a href="vincent/index.html?sharecode=GYGKUIROG5&page='+v.page+'">' + T('sym.vincentLink',{n:v.page}) + '</a>';
+      // 主文跟當前語言（vie/yue/zho/en），冇就回退粵語→英文
+      // 注意：i18n 語言碼係 eng，但資料欄位係 en
+      var field = (lg==='eng') ? 'en' : lg;
+      var main=(a&&a[field])||(v&&v[field])||(a&&a.yue)||(v&&v.yue)||(a&&a.en)||(v&&v.en)||'';
+      if(!main) main = T('sym.advNote');  // 進階符號（手冊未收錄專章）顯示提示，唔好空白
+      var plain=(a&&a.plain)||(v&&v.plain)||'';
+      var en=(a&&a.en)||(v&&v.en)||'';
+      var yue=(a&&a.yue)||(v&&v.yue)||'';
+      // 第三個 tab：英文；如果當前語言已經係英文，改顯示粵語原文作對照
+      var thirdKey = (lg==='eng') ? 'yue' : 'en';
+      var thirdLabel = (lg==='eng') ? T('sym.tabYue') : T('sym.tabEn');
+      var thirdContent = (lg==='eng') ? yue : en;
+      // 符號名：英文原名為主（國際專名），中文譯名為副
+      h+='<div class="sym-card">'
+        +'<div class="sym-img">'+img+'</div>'
+        +'<div class="sym-body">'
+        +'<div><div class="sym-name">'+esc(d.name)+'</div>'+(d.cn?'<div class="sym-en">'+esc(d.cn)+'</div>':'')+'</div>'
+        +'<div class="sym-lead">'+esc(lead(d))+'</div>'
+        +'<div class="sym-tabs" data-k="'+k+'">'
+        +'<button class="on" data-t="main">' + T('sym.tabMain') + '</button>'
+        +'<button data-t="plain">' + T('sym.tabPlain') + '</button>'
+        +'<button data-t="'+thirdKey+'">' + thirdLabel + '</button>'
+        +'</div>'
+        +'<div class="sym-text on" id="t-'+k+'-main">'+esc(main)+'</div>'
+        +'<div class="sym-text plain" id="t-'+k+'-plain">'+esc(plain)+'</div>'
+        +'<div class="sym-text" id="t-'+k+'-'+thirdKey+'">'+esc(thirdContent)+'</div>'
+        +'<div class="sym-links">'+links+'</div>'
+        +'</div></div>';
+    });
+    h+='</div>';
+  });
+  root.innerHTML=h;
+  document.querySelectorAll('.sym-tabs').forEach(function(tabs){
+    tabs.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      var k=tabs.getAttribute('data-k'), t=b.getAttribute('data-t');
+      tabs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+      var card=tabs.parentElement;
+      card.querySelectorAll('.sym-text').forEach(function(el){ el.classList.remove('on'); });
+      var active=document.getElementById('t-'+k+'-'+t);
+      if(active) active.classList.add('on');
+    });
+  });
+}
+if ('serviceWorker' in navigator) {
+  var swUrl = 'sw.js?sharecode=GYGKUIROG5';
+  function reg(){ return navigator.serviceWorker.register(swUrl, { scope: './' }); }
+  reg().catch(function(){ setTimeout(function(){ reg().catch(function(){}); }, 4000); });
+}
+fetch('assets/symbols/symbols_data.json').then(function(r){return r.json();}).then(render).catch(function(e){
+  document.getElementById('sym-root').innerHTML='<p style="color:#b9b09c">'+esc(T('sym.fail',{msg:e.message}))+'</p>';
+});
+</script>
+<script>
+(function(){
+  var I=window.KK_I18N;
+  function setLang(l){ if(!I) return; I.apply(l); if(window.__symData) setTimeout(function(){render(window.__symData);},0); try{localStorage.setItem('kk_lang',l);}catch(e){}
+    document.querySelectorAll('[data-lang-switch] button').forEach(function(b){b.classList.toggle('on', b.getAttribute('data-l')===l);}); }
+  var cur='yue'; try{cur=localStorage.getItem('kk_lang')||'yue';}catch(e){}
+  document.addEventListener('click',function(e){ var b=e.target.closest && e.target.closest('[data-lang-switch] button'); if(b) setLang(b.getAttribute('data-l')); });
+  window.addEventListener('load',function(){ setLang(cur); });
+})();
+</script>
+<script>
+(function(){
+  var open=document.getElementById('poster-open');
+  var mask=document.getElementById('poster-mask');
+  var close=document.getElementById('poster-close');
+  if(!open||!mask) return;
+  open.addEventListener('click',function(){ mask.classList.add('on'); document.body.style.overflow='hidden'; });
+  function hide(){ mask.classList.remove('on'); document.body.style.overflow=''; }
+  if(close) close.addEventListener('click',hide);
+  mask.addEventListener('click',function(e){ if(e.target===mask) hide(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
+})();
+</script>
+  <script src="kk-enhance.js"></script>
+  <script src="kk-sync-cloud.js" defer></script>
+</body>
+</html>

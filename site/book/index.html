@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>慈悲靈氣 · 整合修習｜教材</title>
+<link rel="manifest" href="/pwa.webmanifest">
+<meta name="theme-color" content="#0d0d0d">
+<style>
+:root{--bg:#0d0d0d;--card:#161616;--line:#3a3527;--gold:#e0b84c;--gold2:#f2d77a;--txt:#e8e0c8;--dim:#a89f86;--green:#b8cf8a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.9;-webkit-tap-highlight-color:transparent}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(#101010,#0d0d0d);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;gap:10px}
+.top .ttl{font-size:15px;color:var(--gold);font-weight:700;letter-spacing:.04em;flex:1}
+.top a{color:var(--dim);text-decoration:none;font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:8px}
+.wrap{display:flex;min-height:calc(100vh - 60px)}
+.side{width:190px;flex:0 0 190px;border-right:1px solid var(--line);background:#101010;overflow-y:auto;max-height:calc(100vh - 60px);position:sticky;top:60px}
+.part{color:var(--dim);font-size:11px;letter-spacing:.18em;padding:14px 14px 6px}
+.side a{display:block;color:var(--txt);text-decoration:none;font-size:12.5px;padding:8px 14px;border-left:2px solid transparent}
+.side a.on{color:var(--gold2);background:#1c1a12;border-left-color:var(--gold)}
+.main{flex:1;padding:24px 20px 90px;max-width:800px;margin:0 auto;width:100%}
+h1{color:var(--gold);font-size:24px;line-height:1.5;margin:0 0 14px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.meta{color:var(--dim);font-size:12px;margin-bottom:20px}
+.points{background:#12170f;border:1px solid #354027;border-radius:12px;padding:14px 18px;margin:22px 0}
+/* 語言切換 */
+.mselect{display:none;width:100%;background:var(--card);color:var(--gold);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:14px;font-family:inherit;margin-bottom:14px}
+@media(max-width:620px){.mselect{display:block}}
+.langs{display:flex;gap:6px;margin:10px 0 18px;flex-wrap:wrap}
+.langs button{background:var(--card);color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;cursor:pointer;font-family:inherit}
+.langs button.on{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#18150c;font-weight:700;border-color:transparent}
+.points h3{color:var(--green);font-size:14px;margin:0 0 8px}
+.points ol{margin:0;padding-left:20px;font-size:13.5px}
+.points li{margin:6px 0}
+.audio{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:16px 0}
+.audio button{background:var(--gold);color:#14120a;border:0;border-radius:9px;padding:9px 14px;font-size:13px;font-weight:700}
+.audio .lab{font-size:12px;color:var(--dim);flex:1}
+.audio audio{max-width:100%;width:190px;height:34px}
+.body{font-size:15.5px;color:var(--txt)}
+.body p{margin:14px 0}
+.body h2{color:var(--gold2);font-size:17px;margin:28px 0 10px;border-left:3px solid var(--gold);padding-left:10px}
+.body h3{color:var(--green);font-size:15px;margin:22px 0 8px}
+.body blockquote{border-left:3px solid #7a8f5a;background:#151a12;margin:14px 0;padding:8px 14px;color:#d8e8c0;font-size:14px}
+.body table{border-collapse:collapse;width:100%;margin:16px 0;font-size:13px}
+.body th,.body td{border:1px solid var(--line);padding:7px 9px;text-align:left}
+.body th{background:#242012;color:var(--gold)}
+.body li{margin:5px 0}
+.body strong,.points strong{color:var(--gold2)}
+.load{text-align:center;color:var(--dim);padding:40px;font-size:13px}
+@media(max-width:620px){.side{display:none}.main{padding:18px 15px 100px}.audio{flex-wrap:wrap}.audio audio{width:100%}h1{font-size:20px}}
+</style>
+  <link rel="stylesheet" href="../kk-enhance.css">
+</head>
+<body>
+<div class="top"><span class="ttl">慈悲靈氣 · 整合修習</span><a href="glossary.html">術語</a><a href="../index.html">手冊</a></div>
+<div class="wrap">
+<nav class="side" id="side"></nav>
+<main class="main">
+  <h1 id="ttl">載入中…</h1>
+  <select class="mselect" id="mselect" aria-label="選擇章節"></select>
+  <div class="meta" id="meta"></div>
+  <div class="langs" id="langs">
+    <button data-l="yue" class="on">粵語</button><button data-l="zho">普通話</button><button data-l="eng">English</button><button data-l="vie">Tiếng Việt</button>
+  </div>
+  <div class="audio" id="audiobox">
+    <button id="play">▶ 聽這一章</button>
+    <span class="lab">粵語男聲 · WanLung</span>
+    <audio id="au" preload="none" controls></audio>
+  </div>
+  <div class="points" id="points"></div>
+  <article class="body" id="body"><div class="load">正在載入章節…</div></article>
+</main>
+</div>
+<script src="/bgm.js" defer></script>
+<script>
+var IDS=["00_序與導讀","ch01_導論_慈悲不是可憐","ch02_Karuna_Ki_的意義","ch03_源流_從臼井到慈悲","ch04_商標與法務","ch05_符號總覽_次序就是功夫","ch06_一級四符_解結與扎根","ch07_二級四符_智慧與行動","ch08_大師級四符_合一與傳承","ch09_輔助符與_CHO-KOO-RAY","ch10_療癒前的功課_場同意界線","ch11_手位與全身流程","ch12_掃描與調音","ch13_遠距療癒","ch14_第一式_開通道","ch15_第二式_慈悲能量","ch16_第三式_符號冥想","ch17_第四式_調音冥想","ch18_點化是什麼_原理與準備","ch19_一級點化_全文與手勢","ch20_二級點化_全文與手勢","ch21_大師級點化_Fire_Dragon與傳承","ch22_兩日課怎麼排","ch23_常見錯誤Top10與糾正","ch24_考核實習與倫理","ch25_附錄"];
+var PARTS={"00":"序","01":"部一 立心","05":"部二 識符","10":"部三 行氣","14":"部四 入定","18":"部五 承傳","22":"部六 為師","25":"部七 附錄"};
+var cache={},cur=null,lang='yue',i18n={};
+function partOf(id){var n=parseInt((id.match(/ch(\d+)/)||[])[1]||'0');var p='序';for(var k in PARTS){if(n>=parseInt(k))p=PARTS[k];}return p;}
+function buildSide(){var h='',opts='',last='';IDS.forEach(function(id,i){var p=partOf(id);if(p!==last){h+='<div class="part">'+p+'</div>';last=p;}var nm=id.replace(/^\d+_/,'');h+='<a href="#'+i+'" id="s'+i+'">'+nm+'</a>';opts+='<option value="'+i+'">'+p+' · '+nm+'</option>';});document.getElementById('side').innerHTML=h;var sel=document.getElementById('mselect');sel.innerHTML=opts;sel.onchange=function(){location.hash='#'+this.value;};}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});}
+function rich(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');}
+function md(s){
+ var lines=s.split('\n'),out=[],i=0;
+ while(i<lines.length){var l=lines[i];
+  if(/^\|/.test(l)&&i+1<lines.length&&/^\|[\s:\-|]+\|$/.test(lines[i+1].trim())){
+   var rows=[];while(i<lines.length&&/^\|/.test(lines[i].trim())){rows.push(lines[i].trim().strip?lines[i]:lines[i].trim().replace(/^\||\|$/g,'').split('|').map(function(x){return x.trim()}));i++;}
+   if(rows.length>=2){out.push('<table><thead><tr>'+rows[0].map(function(c){return '<th>'+esc(c)+'</th>'}).join('')+'</tr></thead><tbody>');for(var r=2;r<rows.length;r++)out.push('<tr>'+rows[r].map(function(c){return '<td>'+esc(c)+'</td>'}).join('')+'</tr>');out.push('</tbody></table>');}continue;}
+  var m=l.match(/^(#{1,4})\s+(.*)/);
+  if(m){var lv=Math.min(m[1].length+1,4);out.push('<h'+lv+'>'+esc(m[2])+'</h'+lv+'>');}
+  else if(/^>\s?/.test(l))out.push('<blockquote>'+esc(l.replace(/^>\s?/,''))+'</blockquote>');
+  else if(/^\s*\d+\.\s/.test(l))out.push('<li>'+esc(l.replace(/^\s*\d+\.\s+/,''))+'</li>');
+  else if(/^\s*[-*]\s/.test(l))out.push('<li>'+esc(l.replace(/^\s*[-*]\s+/,''))+'</li>');
+  else if(l.trim()==='')out.push('</p><p>');
+  else out.push(rich(l));
+  i++;}
+ return '<p>'+out.join('')+'</p>';
+}
+function load(i){
+ var id=IDS[i];if(cur===id)return;cur=id;
+ document.getElementById('ttl').textContent='載入中…';document.getElementById('body').innerHTML='<div class="load">正在載入…</div>';
+ document.querySelectorAll('.side a').forEach(function(a){a.classList.remove('on')});var s=document.getElementById('s'+i);if(s)s.classList.add('on');document.getElementById('mselect').value=String(i);
+ if(cache[id])return paint(cache[id]);
+ i18n={};
+ fetch('i18n/'+encodeURIComponent(id)+'.json').then(function(r){return r.ok?r.json():{}}).then(function(j){i18n=j;if(cur===id)paint(cache[id])}).catch(function(){});
+ fetch('data/'+encodeURIComponent(id)+'.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(j){cache[id]=j;if(cur===id)paint(j)}).catch(function(e){document.getElementById('body').innerHTML='<div class="load">載入失敗：'+esc(e.message)+'</div>'});
+}
+function paint(j){
+ var t=i18n.title&&i18n.title[lang];
+ document.getElementById('ttl').textContent=t||j.title;
+ document.getElementById('meta').textContent=j.chars+' 字 · 脈絡源自 Usui–Seichim–Karuna 傳承';
+ var p=document.getElementById('points');
+ var pts=i18n.points;
+ if(pts&&pts.length){p.innerHTML='<h3>本章要點 · '+(lang==='yue'?'粵語':lang==='zho'?'普通話':lang==='eng'?'English':'Tiếng Việt')+'</h3><ol>'+pts.map(function(x){return '<li>'+rich(typeof x==='string'?x:(x[lang]||x.yue||''))+'</li>'}).join('')+'</ol>';p.style.display='';}
+ else if(j.points&&j.points.length&&lang==='yue'){p.innerHTML='<h3>本章要點</h3><ol>'+j.points.map(function(x){return '<li>'+rich(x)+'</li>'}).join('')+'</ol>';p.style.display='';}else p.style.display='none';
+ document.getElementById('body').innerHTML=md(j.text);
+ document.getElementById('au').src='/assets/tts/book/'+encodeURIComponent(j.id)+'.mp3';
+ document.getElementById('play').textContent='▶ 聽這一章';
+ window.scrollTo(0,0);
+}
+document.getElementById('play').onclick=function(){var a=document.getElementById('au');if(a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){alert('語音尚未生成，稍後再試')});this.textContent='⏸ 播放中';}else{a.pause();this.textContent='▶ 繼續';}};
+document.querySelectorAll('#langs button').forEach(function(btn){btn.onclick=function(){
+ lang=btn.getAttribute('data-l');
+ document.querySelectorAll('#langs button').forEach(function(x){x.classList.remove('on')});btn.classList.add('on');
+ if(cache[cur])paint(cache[cur]);
+ try{localStorage.setItem('kk-book-lang',lang)}catch(e){}
+}});
+try{var sl=localStorage.getItem('kk-book-lang');if(sl&&['yue','zho','eng','vie'].indexOf(sl)>=0){lang=sl;document.querySelector('#langs button[data-l="'+sl+'"]').classList.add('on');document.querySelector('#langs button[data-l="yue"]').classList.remove('on')}}catch(e){}
+buildSide();
+var h=parseInt((location.hash||'#0').slice(1));load(isNaN(h)?0:h);
+window.addEventListener('hashchange',function(){var i=parseInt(location.hash.slice(1));if(!isNaN(i))load(i)});
+</script>
+  <script src="../kk-enhance.js"></script>
+  <script src="../kk-sync-cloud.js" defer></script>
+</body>
+</html>

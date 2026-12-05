@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>慈悲靈氣 · 語音引導</title>
+<style>
+:root{--bg:#0b0b0d;--card:#141417;--line:rgba(212,175,55,.22);--gold:#d4af37;--gold2:#f0d67a;--ink:#ececef;--dim:#9a9aa2}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1a1a20,#0b0b0d 60%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Microsoft JhengHei",sans-serif;display:flex;flex-direction:column;min-height:100%;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
+a{color:var(--dim);text-decoration:none;font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:center;opacity:.85}
+.courses{display:flex;gap:6px;overflow-x:auto;padding:8px 0 12px;-webkit-overflow-scrolling:touch}
+.courses a{flex:0 0 auto;padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--dim);background:var(--card)}
+.courses a.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00;border-color:transparent;font-weight:700}
+h1{font-size:17px;font-weight:500;margin:14px 0 2px;letter-spacing:.02em}
+.sub{font-size:12.5px;color:var(--dim);margin:0 0 18px}
+.ring{position:relative;width:min(78vw,300px);aspect-ratio:1;margin:4px auto 10px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .bg{fill:none;stroke:rgba(255,255,255,.07);stroke-width:6}
+.ring .fg{fill:none;stroke:var(--gold);stroke-width:6;stroke-linecap:round;transition:stroke-dashoffset .5s linear}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#time{font-size:44px;font-weight:300;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+#stage{font-size:13px;color:var(--gold2);margin-top:6px;letter-spacing:.06em}
+#hint{font-size:11.5px;color:var(--dim);margin-top:10px;padding:0 24px;line-height:1.5}
+.btns{display:flex;gap:10px;margin:8px 0 16px}
+button{flex:1;border:0;border-radius:14px;padding:15px 10px;font-size:15px;font-family:inherit;font-weight:500;letter-spacing:.04em}
+#play{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00;box-shadow:0 8px 24px rgba(212,175,55,.22)}
+#reset{flex:0 0 78px;background:var(--card);color:var(--dim);border:1px solid var(--line)}
+#bgmBtn{flex:0 0 auto;min-width:74px;padding:0 10px;background:var(--card);color:var(--dim);border:1px solid var(--line);font-size:13px}
+#bgmBtn.on{color:#231c00;background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:transparent}
+.stages{display:flex;flex-direction:column;gap:6px;overflow:auto;padding-bottom:8px}
+.st{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:11px;background:var(--card);border:1px solid transparent;font-size:13px;color:var(--dim);transition:.25s}
+.st .t{font-variant-numeric:tabular-nums;font-size:11.5px;opacity:.7;min-width:42px}
+.st.on{border-color:var(--line);color:var(--ink);background:#1b1b20}
+.st.on .d{background:var(--gold)}
+.st.done{opacity:.5}
+.st .d{width:6px;height:6px;border-radius:50%;background:#3a3a42;flex:0 0 auto}
+.end{position:fixed;inset:0;background:rgba(8,8,10,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:30px;text-align:center;z-index:20}
+.end.show{display:flex}
+.end .big{font-size:19px;color:var(--gold2);margin-bottom:10px}
+.end p{font-size:13.5px;color:var(--dim);line-height:1.7;max-width:320px}
+.end button{width:100%;max-width:300px;margin-top:18px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00}
+.note{font-size:11px;color:#6a6a72;text-align:center;line-height:1.6;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="top"><a href="../index.html">← 返回</a><a href="../index.html">手冊目錄</a></div>
+<div class="courses" id="courses">
+  <a href="l1.html" data-l="L1">L1 立心</a><a href="?l=L2" data-l="L2">L2 心源</a><a href="?l=L3" data-l="L3">L3 解結</a><a href="?l=L4" data-l="L4">L4 破妄</a><a href="?l=L5" data-l="L5">L5 扎根</a><a href="?l=L6" data-l="L6">L6 掃描</a><a href="?l=L7" data-l="L7">L7 二級四符</a><a href="?l=L8" data-l="L8">L8 遠距</a><a href="?l=L9" data-l="L9">L9 調音</a><a href="?l=L10" data-l="L10">L10 大師四符</a><a href="?l=L11" data-l="L11">L11 點化</a><a href="?l=L12" data-l="L12">L12 教與傳</a>
+</div>
+<h1 id="lessonTitle">L1 · 立心與通道</h1>
+<p class="sub" id="lessonSub">粵語男聲引導 · 建議戴耳機</p>
+
+<div class="ring">
+  <svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="94"/><circle class="fg" id="arc" cx="100" cy="100" r="94"/></svg>
+  <div class="center">
+    <div id="time">17:11</div>
+    <div id="stage">準備</div>
+    <div id="hint">撳下面開始，坐好，閉眼</div>
+  </div>
+</div>
+
+<div class="btns">
+  <button id="play">開始引導</button>
+  <button id="reset">重來</button>
+  <button id="bgmBtn" class="on">神聖本源</button>
+</div>
+
+<div class="stages" id="stages"></div>
+<p class="note">背景音樂：神聖本源（963Hz）· 連結源頭 · 療癒 · 歸於一體<br>靈氣為輔助練習，不取代醫療診治</p>
+
+<div class="end" id="end">
+  <div class="big">練習完成</div>
+  <p>飲杯水，慢慢起身。<br>記住感受：邊個位鬆咗？邊個位仍然實？<br>下次我哋做 Harth 心源符號，打開心輪。</p>
+  <button id="again">再練一次</button>
+</div>
+
+<audio id="au" preload="auto"></audio>
+<audio id="bgm" loop preload="auto"></audio>
+<script>
+var au=document.getElementById('au'),play=document.getElementById('play'),
+    timeEl=document.getElementById('time'),stageEl=document.getElementById('stage'),
+    hintEl=document.getElementById('hint'),arc=document.getElementById('arc'),
+    stagesEl=document.getElementById('stages'),endEl=document.getElementById('end');
+var Q=new URLSearchParams(location.search),LESSON=(Q.get('l')||'L1').toUpperCase();
+var BASE=(LESSON==='L1'?'':'');
+var MF=(LESSON==='L1'?'l1':LESSON.toLowerCase())+'.json';
+var NEXT={L1:'L2 心源符號',L2:'L3 Zonar 解結',L3:'L4 Halu 破妄',L4:'L5 Rama 扎根',L5:'L6 掃描療癒',L6:'L7 二級四符',L7:'L8 遠距療癒',L8:'L9 調音唱誦',L9:'L10 大師級四符',L10:'L11 點化流程',L11:'L12 教與傳・倫理・個案',L12:null};
+var LESSON_NAMES={L1:'L1 · 立心與通道',L2:'L2 · 心源 Harth',L3:'L3 · 解結 Zonar',L4:'L4 · 破妄 Halu',L5:'L5 · 扎根 Rama',L6:'L6 · 掃描自我療癒',L7:'L7 · 二級四符',L8:'L8 · 遠距療癒',L9:'L9 · 調音與唱誦',L10:'L10 · 大師級四符',L11:'L11 · 點化流程',L12:'L12 · 教與傳・倫理・個案記錄'};
+document.title=LESSON+' · 慈悲靈氣引導';
+document.querySelectorAll('#courses a').forEach(function(a){if(a.getAttribute('data-l')===LESSON)a.classList.add('on');});
+
+var M={parts:[],total:1031},C=2*Math.PI*94,idx=0,elapsedBase=0,wake=null;
+var bgm=document.getElementById('bgm'),bgmBtn=document.getElementById('bgmBtn'),bgmOn=true;
+bgm.volume=1.0;
+function bgmPlay(){if(!bgmOn)return;var p=bgm.play();if(p&&p.catch)p.catch(function(){});}
+function bgmPause(){try{bgm.pause()}catch(e){}}
+function bgmStop(){bgmPause();try{bgm.currentTime=0}catch(e){}}
+/* 手指一觸畫面即起音樂（避免被自動播放政策阻擋） */
+function bgmFirst(){if(bgmOn&&bgm.paused)bgmPlay();document.removeEventListener('pointerdown',bgmFirst);document.removeEventListener('touchstart',bgmFirst);}
+document.addEventListener('pointerdown',bgmFirst,{passive:true});
+document.addEventListener('touchstart',bgmFirst,{passive:true});
+bgmBtn.onclick=function(){
+  bgmOn=!bgmOn;
+  bgmBtn.classList.toggle('on',bgmOn);
+  bgmBtn.textContent=bgmOn?'神聖本源':'靜音';
+  if(bgmOn){bgmPlay();}else{bgmPause();}
+};
+arc.style.strokeDasharray=C;arc.style.strokeDashoffset=C;
+
+/* ---- Media Session：鎖屏顯示階段、可暫停／繼續 ---- */
+function msState(s){try{if('mediaSession' in navigator)navigator.mediaSession.playbackState=s}catch(e){}}
+function msSet(t){
+  if(!('mediaSession' in navigator))return;
+  try{
+    navigator.mediaSession.metadata=new MediaMetadata({
+      title:LESSON+' · '+(t||''),
+      artist:'慈悲靈氣引導',
+      album:'Karuna Ki · 輝哥修習',
+      artwork:[{src:'/assets/icon-192.png',sizes:'192x192',type:'image/png'},
+               {src:'/assets/icon-512.png',sizes:'512x512',type:'image/png'}]
+    });
+    navigator.mediaSession.setActionHandler('play',function(){au.play();play.textContent='暫停';keepAwake();bgmPlay();});
+    navigator.mediaSession.setActionHandler('pause',function(){au.pause();play.textContent='繼續';bgmPause();});
+    navigator.mediaSession.setActionHandler('stop',function(){au.pause();play.textContent='繼續';bgmPause();});
+  }catch(e){}
+}
+function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function elapsed(){return elapsedBase+(au.currentTime||0)}
+function paint(){
+  var t=elapsed(),d=M.total||1;
+  timeEl.textContent=fmt(d-t);
+  arc.style.strokeDashoffset=C*(1-Math.min(1,t/d));
+  var cur=null;
+  for(var i=0;i<M.parts.length;i++){
+    var el=document.getElementById('st'+i);
+    if(el){el.classList.toggle('on',i===idx);el.classList.toggle('done',i<idx)}
+  }
+  if(idx<M.parts.length)cur=M.parts[idx];
+  stageEl.textContent=cur?cur.name:(idx>=M.parts.length&&M.parts.length?'完成':'準備');
+  hintEl.textContent=cur?('第 '+(idx+1)+' / '+M.parts.length+' 階段'):'';
+}
+function build(){
+  stagesEl.innerHTML='';
+  M.parts.forEach(function(p,i){
+    var el=document.createElement('div');el.className='st';el.id='st'+i;
+    el.innerHTML='<span class="d"></span><span class="t">'+fmt(p.start)+'</span><span>'+p.name+'</span>';
+    el.onclick=function(){go(i,true)};
+    stagesEl.appendChild(el);
+  });
+}
+function go(i,autoplay){
+  if(i>=M.parts.length){finish();return;}
+  idx=i;elapsedBase=M.parts[i].start;
+  au.src=BASE+M.parts[i].file;au.load();
+  if(autoplay){var pr=au.play();if(pr&&pr.catch)pr.catch(function(){play.textContent='繼續'});bgmPlay();}
+  paint();
+  msSet(M.parts[i].name);
+}
+function finish(){
+  idx=M.parts.length;timeEl.textContent='0:00';paint();
+  play.textContent='開始引導';endEl.classList.add('show');bgmStop();
+  if(navigator.vibrate)navigator.vibrate([200,120,200,120,400]);
+  try{localStorage.setItem('kk_'+LESSON.toLowerCase()+'_done',new Date().toISOString())}catch(e){}
+  if(window.Notification&&Notification.permission==='granted'){new Notification('慈悲靈氣 · '+LESSON+' 完成',{body:'引導已完成，飲杯水，慢慢起身。'});}
+}
+fetch(BASE+MF).then(function(r){return r.json()}).then(function(j){
+  M=j;
+  document.getElementById('lessonTitle').textContent=(j.title&&j.title.replace(/^L\d+\s*/,''))?LESSON+' · '+j.title.replace(/^L\d+\s*/,''):(LESSON_NAMES[LESSON]||LESSON);
+  document.getElementById('lessonSub').textContent=Math.round(j.total/60)+' 分鐘 · 粵語男聲引導 · 建議戴耳機';
+  var ep=document.querySelector('#end p'),eb=document.querySelector('#end .big');
+  if(LESSON==='L12'){
+    if(eb)eb.textContent='十二課 · 圓滿';
+    if(ep)ep.innerHTML='輝哥，你已完成 L1 到 L12 全部十二課。<br>往後唔係結束，係開始——去用、去教、去傳。<br>記得飲杯水；有唔舒服，照樣去睇醫生。';
+  }else{
+    if(eb)eb.textContent='練習完成';
+    if(ep)ep.innerHTML='飲杯水，慢慢起身。<br>記住感受：邊個位鬆咗？邊個位仍然實？<br>下次我哋做 '+(NEXT[LESSON]||'下一課')+'。';
+  }
+  if(j.parts&&j.parts.length){
+    timeEl.textContent=fmt(j.total);
+    build();
+    au.src=BASE+j.parts[0].file;au.load();
+    bgm.src='/assets/bgm_source_3.mp3';bgm.load();
+  }
+});
+
+play.onclick=function(){
+  if(idx>=M.parts.length&&M.parts.length){endEl.classList.remove('show');go(0,true);play.textContent='暫停';keepAwake();return;}
+  if(au.paused){au.play();play.textContent='暫停';keepAwake();bgmPlay();}
+  else{au.pause();play.textContent='繼續';bgmPause();}
+};
+document.getElementById('reset').onclick=function(){
+  au.pause();elapsedBase=0;idx=0;endEl.classList.remove('show');play.textContent='開始引導';bgmStop();
+  if(M.parts.length){au.src=BASE+M.parts[0].file;au.load();}
+  timeEl.textContent=fmt(M.total);paint();
+};
+document.getElementById('again').onclick=function(){
+  endEl.classList.remove('show');go(0,true);play.textContent='暫停';bgmPlay();
+};
+au.addEventListener('timeupdate',paint);
+au.addEventListener('play',function(){msState('playing');msSet(M.parts[idx]&&M.parts[idx].name);});
+au.addEventListener('pause',function(){msState('paused');});
+au.addEventListener('ended',function(){
+  if(idx+1<M.parts.length){go(idx+1,true);}
+  else{finish();}
+});
+function keepAwake(){try{if('wakeLock' in navigator){navigator.wakeLock.request('screen').then(function(l){wake=l})}}catch(e){}}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&!au.paused)keepAwake();});
+paint();
+</script>
+</body>
+</html>

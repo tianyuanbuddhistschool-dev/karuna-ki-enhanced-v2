@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="page.docTitleA">WIN神 慈悲靈氣導師手冊 · Aimee Phlegar 版</title>
+<meta name="description" data-i18n-content="page.metaDescA" content="原裝手冊四語教學系統 · 51 頁 — 四語對照、原裝講解與白話解釋、逐頁語音導引、離線收聽">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="color-scheme" content="dark light">
+<link rel="manifest" href="../pwa.webmanifest?sharecode=GYGKUIROG5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="慈悲靈氣">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)">
+<link rel="apple-touch-startup-image" href="assets/splash/splash-750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="stylesheet" href="styles_v8.css">
+<style>:root{--accent:#d4af37}</style>
+  <link rel="stylesheet" href="../kk-enhance.css">
+</head>
+<body>
+
+<div id="kk-boot">
+  <img class="boot-logo" src="assets/logo.png" alt="WIN神 慈悲靈氣" data-i18n-alt="home.brand">
+  <div class="boot-name" data-i18n="home.brand">WIN神 慈悲靈氣</div>
+  <div class="boot-sub" data-i18n="home.brandSub">KARUNA KI · 四語教學</div>
+</div>
+
+<header class="app-header">
+  <div class="brand">
+    <img class="brand-logo" src="assets/logo.png" alt="WIN神 慈悲靈氣" data-i18n-alt="home.brand">
+    <span class="brand-text">
+      <span class="brand-mark">WIN神 慈悲靈氣</span>
+      <span class="brand-sub" id="brand-sub">KARUNA KI · 原裝手冊四語教學系統 · 51 頁</span>
+    </span>
+  </div>
+  <div class="header-spacer"></div>
+  <div class="lang-tabs" id="lang-tabs">
+    <button data-lang="yue" class="active">粵語</button>
+    <button data-lang="zho">普通話</button>
+    <button data-lang="eng">English</button>
+    <button data-lang="vie">Tiếng Việt</button>
+  </div>
+  <a class="icon-btn guided-btn" href="guided/l1.html" title="語音引導 · L1" style="width:auto;padding:0 11px;font-size:12.5px;text-decoration:none;letter-spacing:.03em">引導</a>
+  <a class="icon-btn guided-btn book-btn" href="/book/index.html" title="整合教材 · 25 章" style="width:auto;padding:0 11px;font-size:12.5px;text-decoration:none;letter-spacing:.03em">教材</a>
+<button class="icon-btn" id="theme-toggle" title="切換深/淺色主題" data-i18n-title="nav.theme">◐</button>
+  <button class="icon-btn" id="notes-toggle" title="教學說明" data-i18n-title="nav.notes">?</button>
+</header>
+
+<div id="main-layout" class="layout">
+  <aside class="sidebar">
+    <h3 data-i18n="nav.pages">頁次導覽</h3>
+    <div class="page-list" id="page-list"></div>
+  </aside>
+  <main class="main">
+    <div class="page-head">
+      <h1 id="page-num">第 1 頁</h1>
+      <div class="seg" id="mode-seg">
+        <button data-mode="both" class="active" data-i18n="nav.modeBoth">原裝＋白話</button>
+        <button data-mode="orig" data-i18n="nav.modeOrig">只看原裝</button>
+        <button data-mode="plain" data-i18n="nav.modePlain">只看白話</button>
+      </div>
+      <button class="btn" id="prev-page" data-i18n="nav.prev">← 上一頁</button>
+      <button class="btn btn-primary" id="next-page" data-i18n="nav.next">下一頁 →</button>
+    </div>
+
+    <section class="audio-card" id="player" aria-label="語音控制" data-i18n-aria="audio.cardAria">
+      <div class="ac-top">
+        <span class="ac-title" data-i18n="audio.title">🎧 語音導聽</span>
+        <span class="ac-state" id="p-meta">粵語 · 原裝</span>
+      </div>
+      <div class="ac-controls">
+        <button id="p-prev" title="上一段" aria-label="上一段" data-i18n-title="audio.prevSeg" data-i18n-aria="audio.prevSeg">⏮</button>
+        <button id="p-play" data-i18n="audio.play">▶ 播放本頁</button>
+        <button id="p-stop" title="停止" aria-label="停止" data-i18n="audio.stop" data-i18n-title="audio.stop" data-i18n-aria="audio.stop">⏹ 停止</button>
+        <button id="p-next" title="下一段" aria-label="下一段" data-i18n-title="audio.nextSeg" data-i18n-aria="audio.nextSeg">⏭</button>
+        <select id="p-speed" title="語速" aria-label="語速" data-i18n-title="audio.speed" data-i18n-aria="audio.speed">
+          <option value="0.85">0.85×</option>
+          <option value="1" selected>1.0×</option>
+          <option value="1.15">1.15×</option>
+          <option value="1.3">1.3×</option>
+        </select>
+        <button id="p-wakelock" title="打坐時保持螢幕唔熄" data-i18n="audio.wake" data-i18n-title="audio.wakeTip">📱 屏幕常亮</button>
+        <button id="p-dl" title="離線語音" data-i18n="audio.dl">⬇ 離線語音</button>
+      </div>
+      <div class="ac-now idle" id="p-now" data-i18n="audio.idle">未播放 — 按「播放本頁」由第一段開始；每段左上角 ▶ 可單獨播</div>
+      <div class="ac-bar"><i id="p-prog"></i></div>
+      <div class="ac-foot">
+        <label class="ac-auto"><input type="checkbox" id="p-autonext" checked> <span data-i18n="audio.autoNext">播完本頁自動接下一頁</span></label>
+      </div>
+      <div class="ac-hint hidden" id="p-hint"></div>
+      <div class="ver-badge" id="ver-badge">v8.0</div>
+      <div class="ac-hint ios-hint hidden" id="ios-hint" data-i18n="audio.hintIos">iPhone 鎖屏時系統會暫停網頁音頻。撳「📱 屏幕常亮」用打坐就唔會熄；想要真正鎖屏連播，就要打包成原生 App。</div>
+    </section>
+
+    <div id="paras"></div>
+  </main>
+</div>
+
+<section id="notes" class="notes hidden">
+<div class="notes-card">
+  <h2 data-i18n="notes.h1">使用說明</h2>
+  <p data-i18n="notes.p1">本系統以原裝手冊為底本。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h2">一、四語切換</h2>
+  <p data-i18n="notes.p2">頁首四個語言鍵。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h3">二、原裝講解 vs 白話解釋</h2>
+  <p data-i18n="notes.p3">原裝講解。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h4">三、語音播放</h2>
+  <p data-i18n="notes.p4">全頁播放。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h5">四、離線語音</h2>
+  <p data-i18n="notes.p5">首次使用下載一次。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h6">五、打坐／靜坐建議用法</h2>
+  <p data-i18n="notes.p6">先揀只看白話。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h7">六、符號圖鑑</h2>
+  <p data-i18n="notes.p7">全部 Karuna Ki 符號的原版畫法圖。</p>
+</div>
+<div class="notes-card">
+  <h2 data-i18n="notes.h8">七、版面</h2>
+  <p data-i18n="notes.p8">深色同淺色主題。</p>
+</div>
+<div class="notes-card">
+  <p><a href="../index.html" data-i18n="notes.back">← 返回手冊列表</a></p>
+</div>
+</section>
+
+
+<div class="mini-player hidden" id="mini" aria-label="浮動播放控制" data-i18n-aria="audio.miniAria">
+  <button id="m-prev" title="上一段" aria-label="上一段" data-i18n-title="audio.prevSeg" data-i18n-aria="audio.prevSeg">⏮</button>
+  <button id="m-play" title="播放/暫停" aria-label="播放或暫停" data-i18n-title="audio.pause" data-i18n-aria="audio.pause">⏸</button>
+  <div class="m-info">
+    <div class="m-now" id="m-now">—</div>
+    <div class="m-bar"><i id="m-prog"></i></div>
+  </div>
+  <button id="m-stop" title="停止" aria-label="停止" data-i18n-title="audio.stop" data-i18n-aria="audio.stop">⏹</button>
+</div>
+
+<script>window.MANUAL_ID = "aimee";</script>
+<script src="i18n.js"></script>
+<script>window.KK_AUDIO_MAP = { aimee: "https://karuna-ki-aimee-audio-v2.pages.dev", vincent: "https://karuna-ki-vincent-audio-v2.pages.dev" };</script>
+<script src="player_v8.js"></script>
+<script src="offline.js"></script>
+<script src="app_v8.js"></script>
+<script src="sync.js"></script>
+<script>
+(function () {
+  var b = document.getElementById('kk-boot');
+  var done = false;
+  function hideBoot() {
+    if (done || !b) return;
+    done = true;
+    b.classList.add('hide');
+    setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 600);
+  }
+  window.KKReady = function () { setTimeout(hideBoot, 350); };
+  if (document.readyState === 'complete') setTimeout(hideBoot, 500);
+  else window.addEventListener('load', function () { setTimeout(hideBoot, 900); });
+  setTimeout(hideBoot, 5000);
+})();
+</script>
+<script src="/bgm.js" defer></script>
+  <script src="../kk-enhance.js"></script>
+  <script src="../kk-sync-cloud.js" defer></script>
+</body>
+</html>

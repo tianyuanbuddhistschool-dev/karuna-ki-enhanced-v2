@@ -1,0 +1,271 @@
+/* ============================================================
+   KK Enhance · 視覺與手機體驗增強層 v1.0
+   只做加法，唔修改任何原有 class 嘅核心行為
+   金字主題、玻璃質感、可讀性、浮動工具列、三大功能面板
+   ============================================================ */
+
+/* ---------- 1. 全域字體與可讀性 ---------- */
+:root{
+  --kk-gold:#d4af37;
+  --kk-gold2:#f0d78c;
+  --kk-glass:rgba(20,20,24,.86);
+  --kk-glass-line:rgba(212,175,55,.28);
+  --kk-radius:16px;
+  --kk-shadow:0 18px 60px rgba(0,0,0,.55);
+}
+html[data-theme="light"]{
+  --kk-glass:rgba(255,253,248,.94);
+  --kk-glass-line:rgba(154,123,28,.32);
+}
+html{-webkit-text-size-adjust:100%}
+body{letter-spacing:.01em}
+
+/* 頂部閱讀進度條 */
+#kk-readbar{
+  position:fixed;top:0;left:0;height:3px;width:0;z-index:9997;
+  background:linear-gradient(90deg,var(--kk-gold),var(--kk-gold2));
+  box-shadow:0 0 12px rgba(212,175,55,.7);
+  transition:width .3s ease;
+}
+html[data-theme="light"] #kk-readbar{
+  background:linear-gradient(90deg,#9a7a1f,#c9a53c);
+  box-shadow:0 0 10px rgba(154,123,28,.5);
+}
+
+/* ---------- 2. 段落卡片升級（手冊頁） ---------- */
+.para{
+  position:relative;
+  padding:14px 16px 14px 18px !important;
+  border-radius:12px;
+  border:1px solid transparent;
+  transition:background .22s ease,border-color .22s ease,transform .22s ease;
+}
+.para:hover{
+  background:rgba(212,175,55,.045);
+  border-color:rgba(212,175,55,.14);
+}
+html[data-theme="light"] .para:hover{background:rgba(154,123,28,.05)}
+.para.speaking{
+  background:rgba(212,175,55,.10) !important;
+  border-color:rgba(212,175,55,.42) !important;
+  box-shadow:inset 3px 0 0 var(--kk-gold);
+}
+.para .label{
+  font-size:12px !important;
+  letter-spacing:.10em;
+  color:var(--kk-gold);
+}
+.para .text{
+  font-size:16.5px !important;
+  line-height:1.95 !important;
+}
+.para .text.en{font-size:15.5px !important;line-height:1.85 !important}
+.para .plain{
+  margin-top:10px;
+  padding:10px 14px;
+  border-left:2px solid rgba(126,200,160,.55);
+  background:rgba(126,200,160,.055);
+  border-radius:0 10px 10px 0;
+}
+html[data-theme="light"] .para .plain{background:rgba(47,125,86,.06)}
+.para .play{
+  width:38px !important;height:38px !important;
+  border-radius:10px !important;
+  font-size:14px !important;
+  transition:.2s !important;
+}
+.para .play:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 16px rgba(212,175,55,.45);
+}
+
+/* 書籤小掣（增強層動態注入） */
+.kk-bm-btn{
+  position:absolute;top:10px;right:10px;
+  width:32px;height:32px;
+  border-radius:9px;
+  border:1px solid rgba(212,175,55,.25);
+  background:rgba(20,20,24,.55);
+  color:rgba(212,175,55,.55);
+  font-size:15px;line-height:1;
+  cursor:pointer;
+  opacity:.35;
+  transition:.2s;
+  z-index:3;
+}
+html[data-theme="light"] .kk-bm-btn{background:rgba(255,253,248,.7)}
+.para:hover .kk-bm-btn,.kk-bm-btn.saved{opacity:1}
+.kk-bm-btn:hover{border-color:var(--kk-gold);transform:translateY(-1px)}
+.kk-bm-btn.saved{color:#ffd76a;text-shadow:0 0 10px rgba(255,215,106,.7);border-color:rgba(212,175,55,.55)}
+
+/* ---------- 3. 浮動工具列 ---------- */
+#kk-dock{
+  position:fixed;right:18px;bottom:18px;z-index:9990;
+  display:flex;flex-direction:column;gap:10px;
+}
+#kk-dock .kk-fab{
+  width:52px;height:52px;border-radius:50%;
+  border:1px solid var(--kk-glass-line);
+  background:var(--kk-glass);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  color:var(--kk-gold2);
+  font-size:21px;
+  cursor:pointer;
+  display:grid;place-items:center;
+  box-shadow:var(--kk-shadow);
+  transition:transform .18s ease,border-color .18s ease,background .18s ease;
+}
+#kk-dock .kk-fab:hover{transform:translateY(-3px) scale(1.05);border-color:var(--kk-gold)}
+#kk-dock .kk-fab:active{transform:scale(.94)}
+#kk-dock .kk-fab.on{
+  background:linear-gradient(135deg,var(--kk-gold),var(--kk-gold2));
+  color:#18150c;font-weight:800;
+  border-color:transparent;
+}
+#kk-dock .kk-fab .kk-dot{
+  position:absolute;top:2px;right:2px;
+  min-width:18px;height:18px;padding:0 4px;
+  border-radius:9px;background:#c65b8c;color:#fff;
+  font-size:10px;font-weight:700;
+  display:none;place-items:center;
+}
+#kk-dock .kk-fab.has-dot .kk-dot{display:grid}
+
+/* ---------- 4. 功能面板 ---------- */
+#kk-panel{
+  position:fixed;right:80px;bottom:18px;z-index:9991;
+  width:min(420px,calc(100vw - 110px));
+  max-height:min(72vh,620px);
+  display:flex;flex-direction:column;
+  background:var(--kk-glass);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border:1px solid var(--kk-glass-line);
+  border-radius:var(--kk-radius);
+  box-shadow:var(--kk-shadow);
+  overflow:hidden;
+  transform:translateY(14px);opacity:0;pointer-events:none;
+  transition:transform .25s ease,opacity .25s ease;
+}
+#kk-panel.open{transform:translateY(0);opacity:1;pointer-events:auto}
+.kk-panel-head{
+  display:flex;align-items:center;gap:10px;
+  padding:14px 16px;border-bottom:1px solid var(--kk-glass-line);
+}
+.kk-panel-head h3{
+  margin:0;font-size:15px;color:var(--kk-gold2);
+  font-family:"Noto Serif TC","Songti TC",serif;
+  letter-spacing:.06em;
+}
+.kk-panel-head kk-x,.kk-panel-head .kk-x{
+  margin-left:auto;cursor:pointer;
+  border:none;background:transparent;
+  color:var(--kk-gold);font-size:20px;line-height:1;padding:2px 6px;border-radius:8px;
+}
+.kk-panel-head .kk-x:hover{background:rgba(212,175,55,.12)}
+.kk-panel-body{padding:14px 16px;overflow-y:auto;flex:1}
+.kk-panel-body::-webkit-scrollbar{width:6px}
+.kk-panel-body::-webkit-scrollbar-thumb{background:rgba(212,175,55,.3);border-radius:3px}
+
+/* 搜尋框 */
+.kk-search-row{display:flex;gap:8px;margin-bottom:12px}
+.kk-search-row input{
+  flex:1;min-width:0;
+  padding:10px 13px;font-size:14px;
+  border-radius:10px;
+  border:1px solid var(--kk-glass-line);
+  background:rgba(0,0,0,.22);color:var(--kk-gold2);
+  font-family:inherit;
+}
+html[data-theme="light"] .kk-search-row input{background:rgba(255,255,255,.7);color:#5c4810}
+.kk-search-row input:focus{outline:none;border-color:var(--kk-gold)}
+.kk-search-row button{
+  padding:0 14px;border-radius:10px;cursor:pointer;
+  border:1px solid var(--kk-gold);background:var(--kk-gold);color:#18150c;
+  font-weight:700;font-family:inherit;font-size:13px;
+}
+.kk-hint{font-size:12px;color:var(--kk-gold);opacity:.7;line-height:1.7;margin:2px 0 10px}
+
+/* 結果項目 */
+.kk-item{
+  display:block;width:100%;text-align:left;
+  padding:11px 13px;margin-bottom:9px;
+  border:1px solid var(--kk-glass-line);border-radius:11px;
+  background:rgba(0,0,0,.14);
+  color:var(--kk-gold2);font-size:13px;
+  font-family:inherit;cursor:pointer;
+  transition:.18s;
+}
+html[data-theme="light"] .kk-item{background:rgba(255,255,255,.55);color:#5c4810}
+.kk-item:hover{border-color:var(--kk-gold);transform:translateX(3px)}
+.kk-item .kk-meta{
+  display:inline-block;font-size:11px;
+  color:var(--kk-gold);border:1px solid var(--kk-glass-line);
+  border-radius:999px;padding:1px 8px;margin-right:8px;
+}
+.kk-item .kk-snip{display:block;margin-top:6px;color:inherit;opacity:.82;line-height:1.65}
+.kk-item mark{background:rgba(212,175,55,.32);color:inherit;border-radius:3px;padding:0 2px}
+.kk-item .kk-del{
+  float:right;border:none;background:transparent;color:#c65b8c;
+  font-size:15px;cursor:pointer;padding:0 4px;
+}
+
+/* 進度統計 */
+.kk-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.kk-stat{
+  padding:12px;border-radius:11px;
+  border:1px solid var(--kk-glass-line);
+  background:rgba(0,0,0,.14);
+  text-align:center;
+}
+html[data-theme="light"] .kk-stat{background:rgba(255,255,255,.55)}
+.kk-stat b{display:block;font-size:20px;color:var(--kk-gold2)}
+.kk-stat span{font-size:11px;color:var(--kk-gold);opacity:.8}
+.kk-bar{height:8px;border-radius:4px;background:rgba(212,175,55,.14);overflow:hidden;margin:8px 0 14px}
+.kk-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--kk-gold),var(--kk-gold2));border-radius:4px;transition:width .4s}
+.kk-manual-title{font-size:13px;color:var(--kk-gold2);margin:14px 0 4px;font-weight:700}
+.kk-empty{text-align:center;padding:24px 10px;color:var(--kk-gold);opacity:.6;font-size:13px;line-height:1.8}
+
+/* Toast */
+#kk-toast{
+  position:fixed;left:50%;bottom:88px;transform:translateX(-50%) translateY(10px);
+  z-index:9999;padding:11px 20px;border-radius:999px;
+  background:var(--kk-glass);backdrop-filter:blur(14px);
+  border:1px solid var(--kk-glass-line);color:var(--kk-gold2);
+  font-size:13px;box-shadow:var(--kk-shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#kk-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- 5. 手機端優化 ---------- */
+@media(max-width:640px){
+  #kk-dock{right:12px;bottom:12px;gap:8px}
+  #kk-dock .kk-fab{width:46px;height:46px;font-size:19px}
+  #kk-panel{
+    right:8px;left:8px;bottom:66px;width:auto;
+    max-height:66vh;
+  }
+  .para{padding:12px 12px 12px 14px !important}
+  .para .text{font-size:16px !important;line-height:1.9 !important}
+  .para .play{width:36px !important;height:36px !important}
+  .kk-bm-btn{width:30px;height:30px;top:8px;right:8px}
+  .kk-stats{grid-template-columns:1fr 1fr}
+  #kk-toast{bottom:74px;font-size:12px;max-width:88vw;text-align:center}
+}
+
+/* ---------- 6. 首頁卡片微調（不影響原有 grid） ---------- */
+.card{
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease !important;
+}
+.card:hover{
+  box-shadow:0 16px 40px rgba(0,0,0,.34),0 0 0 1px rgba(212,175,55,.18) !important;
+}
+.card .enter{transition:transform .2s ease;display:inline-block}
+.card:hover .enter{transform:translateX(4px)}
+
+/* 減少動態偏好 */
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto !important}
+  #kk-dock .kk-fab,.card,.para{transition:none !important}
+}

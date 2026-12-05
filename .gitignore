@@ -1,0 +1,22 @@
+# 排除音頻（1.6GB，超過 GitHub 單檔/倉庫建議體積）
+# 音頻檔案用 manifest 記錄清單 + SHA256，部署時由 Cloudflare Pages 專案提供
+*.mp3
+*.wav
+*.m4a
+
+# 音頻部署暫存目錄（由 manifest 重建）
+audio-aimee/
+audio-vincent/
+audio-assets/
+
+# 本地暫存
+node_modules/
+.wrangler/
+.firebase/
+cprofile*/
+*.log
+.DS_Store
+Thumbs.db
+
+# firebase/public 係指向 site/ 的 junction（避免重複存一份）
+firebase/public/

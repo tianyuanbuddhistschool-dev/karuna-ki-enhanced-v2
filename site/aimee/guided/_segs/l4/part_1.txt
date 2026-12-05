@@ -1,0 +1,4 @@
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/l4/s02.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/l4/sil_25.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/l4/s03.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/l4/sil_30.mp3'

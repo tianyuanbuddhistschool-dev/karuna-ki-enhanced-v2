@@ -1,0 +1,147 @@
+{
+ "root": "audio-assets",
+ "count": 28,
+ "total_bytes": 128514983,
+ "files": [
+  {
+   "path": "assets/bgm_963.mp3",
+   "size": 2400569,
+   "sha256": "44b3982435b0e34ecb4ef712dc98fed6793e49cb56c49a39f63259e42e67fc55"
+  },
+  {
+   "path": "assets/bgm_source_2.mp3",
+   "size": 2880617,
+   "sha256": "d7c5d29a49de626b39950d5930a95923b2fd034b8ab8b7686c3d543280101290"
+  },
+  {
+   "path": "assets/bgm_source_3.mp3",
+   "size": 2880617,
+   "sha256": "2c365e59ffbc10ccd3922593d12a1ebbd31373919d469663c7d0e56d11e8fe3c"
+  },
+  {
+   "path": "assets/tts/book/00_序與導讀.mp3",
+   "size": 2425628,
+   "sha256": "5f96b23d224f7a7e27b49f0f5dd557f1dce634a34b066389d5eefdd051d58176"
+  },
+  {
+   "path": "assets/tts/book/ch01_導論_慈悲不是可憐.mp3",
+   "size": 4018844,
+   "sha256": "b81acdc4e20d89031fec6aa4758535c4e1b89dd8b31634dda7053fcdbd5ba154"
+  },
+  {
+   "path": "assets/tts/book/ch02_Karuna_Ki_的意義.mp3",
+   "size": 3006524,
+   "sha256": "227803b641ac12f6e5447153ae563d6cac06332edfe7ce4edb4ab5b8d13d29e0"
+  },
+  {
+   "path": "assets/tts/book/ch03_源流_從臼井到慈悲.mp3",
+   "size": 5222396,
+   "sha256": "8c069901f6d64e14bf1c3c215f3486352c7c0f57adc125144baf69b8c3964d77"
+  },
+  {
+   "path": "assets/tts/book/ch04_商標與法務.mp3",
+   "size": 7099004,
+   "sha256": "06794e1905b3acecf54cca81353b9100499ea466c285948b2ea4bba21a14cfd9"
+  },
+  {
+   "path": "assets/tts/book/ch05_符號總覽_次序就是功夫.mp3",
+   "size": 5141180,
+   "sha256": "ef5d16a99167e4da5a47a614c344a6ca5ec03db51c3eeb675a9319dae695d1ae"
+  },
+  {
+   "path": "assets/tts/book/ch06_一級四符_解結與扎根.mp3",
+   "size": 4997756,
+   "sha256": "6f71096f01896b2725b0f1f2c41feb638045df7f7c948eb43a621118295fc6f6"
+  },
+  {
+   "path": "assets/tts/book/ch07_二級四符_智慧與行動.mp3",
+   "size": 4662092,
+   "sha256": "6273ba2d41f04596fb285d954160780ecd3c1385771a5fb5e9c1488ebb148b42"
+  },
+  {
+   "path": "assets/tts/book/ch08_大師級四符_合一與傳承.mp3",
+   "size": 4807820,
+   "sha256": "1b09194fca27e82b5b9e7b4db9d68a47a769439d569e1b56701f6b0d51a0044d"
+  },
+  {
+   "path": "assets/tts/book/ch09_輔助符與_CHO-KOO-RAY.mp3",
+   "size": 4444508,
+   "sha256": "b98795451fdda2983e418854101e3264d7fed596c7c227048de0b8aec5b8886f"
+  },
+  {
+   "path": "assets/tts/book/ch10_療癒前的功課_場同意界線.mp3",
+   "size": 5536172,
+   "sha256": "590b1227da823e12a0f3cb48e3a649229e680794146772f0c933540498c69557"
+  },
+  {
+   "path": "assets/tts/book/ch11_手位與全身流程.mp3",
+   "size": 4660508,
+   "sha256": "233cdab672a232c55539ca81b8d4170bed49a9e92b34051f633c684109999781"
+  },
+  {
+   "path": "assets/tts/book/ch12_掃描與調音.mp3",
+   "size": 5119724,
+   "sha256": "27222458e3b645b283e0c418866a86d5ca7e5a6d0aa36fcda49445f298966912"
+  },
+  {
+   "path": "assets/tts/book/ch13_遠距療癒.mp3",
+   "size": 4959596,
+   "sha256": "a368204fed684061cfa6cdb050d6f4d8fbe9504d501ff104711c16d07990dd8e"
+  },
+  {
+   "path": "assets/tts/book/ch14_第一式_開通道.mp3",
+   "size": 5259116,
+   "sha256": "9a4615358eb63f66aae47d0367301bb2b75ae15cc6393817553de323f3659d17"
+  },
+  {
+   "path": "assets/tts/book/ch15_第二式_慈悲能量.mp3",
+   "size": 4691036,
+   "sha256": "c5ebf6b34ed86a83278a9add26328cb82aa87f431f9f5bb7a4354ba8aac4057d"
+  },
+  {
+   "path": "assets/tts/book/ch16_第三式_符號冥想.mp3",
+   "size": 4634588,
+   "sha256": "fdf989aee899056b1c268c3378db93226c37af15cadba4931320e526638492d3"
+  },
+  {
+   "path": "assets/tts/book/ch17_第四式_調音冥想.mp3",
+   "size": 4554380,
+   "sha256": "8cfda4f109c7c37e8ecffc73718099b29e463580b706e57180bf24740b193c13"
+  },
+  {
+   "path": "assets/tts/book/ch18_點化是什麼_原理與準備.mp3",
+   "size": 5625020,
+   "sha256": "cbea16ba2b0eefe17b3ab3b74df143fde5837a50c43352027cf1c540e9e89b41"
+  },
+  {
+   "path": "assets/tts/book/ch19_一級點化_全文與手勢.mp3",
+   "size": 5133980,
+   "sha256": "12dbac3aab952ccce28137efa00c14f345e4a18be2aea6cf77ae4e6df11d3bc3"
+  },
+  {
+   "path": "assets/tts/book/ch20_二級點化_全文與手勢.mp3",
+   "size": 4921724,
+   "sha256": "bf72a53edda044f7460100ee68024606a6e43667d5f15119f39c5998ff2a7a50"
+  },
+  {
+   "path": "assets/tts/book/ch21_大師級點化_Fire_Dragon與傳承.mp3",
+   "size": 4635164,
+   "sha256": "af92855f842e6b96f9cf32a27bb7c4db5a1c037950cb9baf9752f85da195ec01"
+  },
+  {
+   "path": "assets/tts/book/ch22_兩日課怎麼排.mp3",
+   "size": 5418668,
+   "sha256": "cf87acfc0681d81bf46e5262e3b0c7a90b7686cdfae2d90a6a95bd443610262a"
+  },
+  {
+   "path": "assets/tts/book/ch23_常見錯誤Top10與糾正.mp3",
+   "size": 4937996,
+   "sha256": "09686a89b9dc02c825966a481d0f29e8cb124300e93eeaf12b729e2fcc3f257d"
+  },
+  {
+   "path": "assets/tts/book/ch24_考核實習與倫理.mp3",
+   "size": 4439756,
+   "sha256": "e46b16db230dff260bfc1aecf29f92d2e53251d5d69cce2b495b7c7f44f879dc"
+  }
+ ]
+}

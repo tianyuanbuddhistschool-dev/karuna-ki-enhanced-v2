@@ -1,0 +1,6874 @@
+{
+ "manual": "vincent",
+ "lang": "zho",
+ "pages": {
+  "1": {
+   "orig": {
+    "dur": 194.66,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 16.32,
+      "ids": [
+       "vincent_p001_b001",
+       "vincent_p001_b002",
+       "vincent_p001_b003",
+       "vincent_p001_b004"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 16.32,
+      "end": 29.86,
+      "ids": [
+       "vincent_p001_b005",
+       "vincent_p001_b006",
+       "vincent_p001_b007",
+       "vincent_p001_b008"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 29.86,
+      "end": 108.79,
+      "ids": [
+       "vincent_p001_b009",
+       "vincent_p001_b010",
+       "vincent_p001_b011",
+       "vincent_p001_b012",
+       "vincent_p001_b013",
+       "vincent_p001_b014",
+       "vincent_p001_b015",
+       "vincent_p001_b016",
+       "vincent_p001_b017",
+       "vincent_p001_b018",
+       "vincent_p001_b019",
+       "vincent_p001_b020",
+       "vincent_p001_b021",
+       "vincent_p001_b022",
+       "vincent_p001_b023"
+      ],
+      "chars": 511
+     },
+     {
+      "start": 108.79,
+      "end": 124.99,
+      "ids": [
+       "vincent_p001_b024",
+       "vincent_p001_b025",
+       "vincent_p001_b026",
+       "vincent_p001_b027"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 124.99,
+      "end": 141.41,
+      "ids": [
+       "vincent_p001_b028",
+       "vincent_p001_b029"
+      ],
+      "chars": 108
+     },
+     {
+      "start": 141.41,
+      "end": 183.58,
+      "ids": [
+       "vincent_p001_b030",
+       "vincent_p001_b031",
+       "vincent_p001_b032",
+       "vincent_p001_b033",
+       "vincent_p001_b034",
+       "vincent_p001_b035",
+       "vincent_p001_b036"
+      ],
+      "chars": 263
+     },
+     {
+      "start": 183.58,
+      "end": 194.66,
+      "ids": [
+       "vincent_p001_b037",
+       "vincent_p001_b038"
+      ],
+      "chars": 74
+     }
+    ]
+   },
+   "plain": {
+    "dur": 158.42,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.18,
+      "ids": [
+       "vincent_p001_b003",
+       "vincent_p001_b004",
+       "vincent_p001_b005"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 14.18,
+      "end": 27.02,
+      "ids": [
+       "vincent_p001_b006",
+       "vincent_p001_b008",
+       "vincent_p001_b009"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 27.02,
+      "end": 42.62,
+      "ids": [
+       "vincent_p001_b010",
+       "vincent_p001_b011",
+       "vincent_p001_b012"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 42.62,
+      "end": 57.34,
+      "ids": [
+       "vincent_p001_b013",
+       "vincent_p001_b014",
+       "vincent_p001_b015"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 57.34,
+      "end": 73.56,
+      "ids": [
+       "vincent_p001_b016",
+       "vincent_p001_b017",
+       "vincent_p001_b018"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 73.56,
+      "end": 90.98,
+      "ids": [
+       "vincent_p001_b019",
+       "vincent_p001_b020",
+       "vincent_p001_b021",
+       "vincent_p001_b022"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 90.98,
+      "end": 107.23,
+      "ids": [
+       "vincent_p001_b023",
+       "vincent_p001_b024",
+       "vincent_p001_b025",
+       "vincent_p001_b028"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 107.23,
+      "end": 123.62,
+      "ids": [
+       "vincent_p001_b029",
+       "vincent_p001_b030"
+      ],
+      "chars": 107
+     },
+     {
+      "start": 123.62,
+      "end": 141.34,
+      "ids": [
+       "vincent_p001_b031",
+       "vincent_p001_b032",
+       "vincent_p001_b033",
+       "vincent_p001_b034"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 141.34,
+      "end": 154.82,
+      "ids": [
+       "vincent_p001_b035",
+       "vincent_p001_b036",
+       "vincent_p001_b037"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 154.82,
+      "end": 158.42,
+      "ids": [
+       "vincent_p001_b038"
+      ],
+      "chars": 16
+     }
+    ]
+   }
+  },
+  "2": {
+   "orig": {
+    "dur": 202.75,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 16.82,
+      "ids": [
+       "vincent_p002_b001",
+       "vincent_p002_b002",
+       "vincent_p002_b003"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 16.82,
+      "end": 47.88,
+      "ids": [
+       "vincent_p002_b004",
+       "vincent_p002_b005",
+       "vincent_p002_b006",
+       "vincent_p002_b007",
+       "vincent_p002_b008",
+       "vincent_p002_b009",
+       "vincent_p002_b010"
+      ],
+      "chars": 163
+     },
+     {
+      "start": 47.88,
+      "end": 65.02,
+      "ids": [
+       "vincent_p002_b011",
+       "vincent_p002_b012",
+       "vincent_p002_b013"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 65.02,
+      "end": 89.26,
+      "ids": [
+       "vincent_p002_b014",
+       "vincent_p002_b015",
+       "vincent_p002_b016",
+       "vincent_p002_b017",
+       "vincent_p002_b018"
+      ],
+      "chars": 152
+     },
+     {
+      "start": 89.26,
+      "end": 111.62,
+      "ids": [
+       "vincent_p002_b019",
+       "vincent_p002_b020",
+       "vincent_p002_b021",
+       "vincent_p002_b022",
+       "vincent_p002_b023"
+      ],
+      "chars": 127
+     },
+     {
+      "start": 111.62,
+      "end": 156.82,
+      "ids": [
+       "vincent_p002_b024",
+       "vincent_p002_b025",
+       "vincent_p002_b026",
+       "vincent_p002_b027",
+       "vincent_p002_b028",
+       "vincent_p002_b029",
+       "vincent_p002_b030",
+       "vincent_p002_b031"
+      ],
+      "chars": 263
+     },
+     {
+      "start": 156.82,
+      "end": 174.72,
+      "ids": [
+       "vincent_p002_b032",
+       "vincent_p002_b033",
+       "vincent_p002_b034"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 174.72,
+      "end": 202.75,
+      "ids": [
+       "vincent_p002_b035",
+       "vincent_p002_b036",
+       "vincent_p002_b037",
+       "vincent_p002_b038",
+       "vincent_p002_b039",
+       "vincent_p002_b040"
+      ],
+      "chars": 226
+     }
+    ]
+   },
+   "plain": {
+    "dur": 139.94,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.14,
+      "ids": [
+       "vincent_p002_b001",
+       "vincent_p002_b002",
+       "vincent_p002_b003",
+       "vincent_p002_b004",
+       "vincent_p002_b005",
+       "vincent_p002_b006"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 18.14,
+      "end": 36.0,
+      "ids": [
+       "vincent_p002_b007",
+       "vincent_p002_b008",
+       "vincent_p002_b009",
+       "vincent_p002_b010",
+       "vincent_p002_b011"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 36.0,
+      "end": 55.92,
+      "ids": [
+       "vincent_p002_b012",
+       "vincent_p002_b013",
+       "vincent_p002_b014",
+       "vincent_p002_b015",
+       "vincent_p002_b016"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 55.92,
+      "end": 73.94,
+      "ids": [
+       "vincent_p002_b017",
+       "vincent_p002_b018",
+       "vincent_p002_b020",
+       "vincent_p002_b021",
+       "vincent_p002_b022"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 73.94,
+      "end": 95.83,
+      "ids": [
+       "vincent_p002_b023",
+       "vincent_p002_b024",
+       "vincent_p002_b025",
+       "vincent_p002_b026",
+       "vincent_p002_b027"
+      ],
+      "chars": 115
+     },
+     {
+      "start": 95.83,
+      "end": 115.92,
+      "ids": [
+       "vincent_p002_b028",
+       "vincent_p002_b029",
+       "vincent_p002_b030",
+       "vincent_p002_b031",
+       "vincent_p002_b032",
+       "vincent_p002_b033"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 115.92,
+      "end": 132.41,
+      "ids": [
+       "vincent_p002_b034",
+       "vincent_p002_b035",
+       "vincent_p002_b036",
+       "vincent_p002_b037",
+       "vincent_p002_b038"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 132.41,
+      "end": 139.94,
+      "ids": [
+       "vincent_p002_b039",
+       "vincent_p002_b040"
+      ],
+      "chars": 64
+     }
+    ]
+   }
+  },
+  "3": {
+   "orig": {
+    "dur": 202.3,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.02,
+      "ids": [
+       "vincent_p003_b001",
+       "vincent_p003_b002",
+       "vincent_p003_b003",
+       "vincent_p003_b004"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 18.02,
+      "end": 45.65,
+      "ids": [
+       "vincent_p003_b005",
+       "vincent_p003_b006",
+       "vincent_p003_b007",
+       "vincent_p003_b008",
+       "vincent_p003_b009"
+      ],
+      "chars": 154
+     },
+     {
+      "start": 45.65,
+      "end": 67.56,
+      "ids": [
+       "vincent_p003_b010",
+       "vincent_p003_b011",
+       "vincent_p003_b012",
+       "vincent_p003_b013"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 67.56,
+      "end": 85.94,
+      "ids": [
+       "vincent_p003_b014",
+       "vincent_p003_b015",
+       "vincent_p003_b016",
+       "vincent_p003_b017",
+       "vincent_p003_b018"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 85.94,
+      "end": 111.31,
+      "ids": [
+       "vincent_p003_b019",
+       "vincent_p003_b020",
+       "vincent_p003_b021",
+       "vincent_p003_b022"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 111.31,
+      "end": 128.78,
+      "ids": [
+       "vincent_p003_b023",
+       "vincent_p003_b024",
+       "vincent_p003_b025"
+      ],
+      "chars": 122
+     },
+     {
+      "start": 128.78,
+      "end": 146.88,
+      "ids": [
+       "vincent_p003_b026",
+       "vincent_p003_b027",
+       "vincent_p003_b028",
+       "vincent_p003_b029"
+      ],
+      "chars": 100
+     },
+     {
+      "start": 146.88,
+      "end": 176.88,
+      "ids": [
+       "vincent_p003_b030",
+       "vincent_p003_b031",
+       "vincent_p003_b032",
+       "vincent_p003_b033",
+       "vincent_p003_b034",
+       "vincent_p003_b035"
+      ],
+      "chars": 183
+     },
+     {
+      "start": 176.88,
+      "end": 202.3,
+      "ids": [
+       "vincent_p003_b036",
+       "vincent_p003_b037",
+       "vincent_p003_b038",
+       "vincent_p003_b039",
+       "vincent_p003_b040"
+      ],
+      "chars": 133
+     }
+    ]
+   },
+   "plain": {
+    "dur": 154.2,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.04,
+      "ids": [
+       "vincent_p003_b002",
+       "vincent_p003_b003",
+       "vincent_p003_b004",
+       "vincent_p003_b005"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 17.04,
+      "end": 36.0,
+      "ids": [
+       "vincent_p003_b006",
+       "vincent_p003_b007",
+       "vincent_p003_b008",
+       "vincent_p003_b009",
+       "vincent_p003_b010"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 36.0,
+      "end": 50.93,
+      "ids": [
+       "vincent_p003_b011",
+       "vincent_p003_b012",
+       "vincent_p003_b013",
+       "vincent_p003_b014"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 50.93,
+      "end": 70.03,
+      "ids": [
+       "vincent_p003_b015",
+       "vincent_p003_b016",
+       "vincent_p003_b017",
+       "vincent_p003_b018",
+       "vincent_p003_b019",
+       "vincent_p003_b020"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 70.03,
+      "end": 86.14,
+      "ids": [
+       "vincent_p003_b021",
+       "vincent_p003_b022",
+       "vincent_p003_b023"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 86.14,
+      "end": 100.94,
+      "ids": [
+       "vincent_p003_b024",
+       "vincent_p003_b025",
+       "vincent_p003_b026"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 100.94,
+      "end": 120.0,
+      "ids": [
+       "vincent_p003_b027",
+       "vincent_p003_b028",
+       "vincent_p003_b029",
+       "vincent_p003_b030",
+       "vincent_p003_b032"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 120.0,
+      "end": 138.05,
+      "ids": [
+       "vincent_p003_b033",
+       "vincent_p003_b034",
+       "vincent_p003_b035",
+       "vincent_p003_b036"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 138.05,
+      "end": 154.2,
+      "ids": [
+       "vincent_p003_b037",
+       "vincent_p003_b038",
+       "vincent_p003_b039",
+       "vincent_p003_b040"
+      ],
+      "chars": 78
+     }
+    ]
+   }
+  },
+  "4": {
+   "orig": {
+    "dur": 199.46,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 25.82,
+      "ids": [
+       "vincent_p004_b001",
+       "vincent_p004_b002",
+       "vincent_p004_b003",
+       "vincent_p004_b004",
+       "vincent_p004_b005"
+      ],
+      "chars": 143
+     },
+     {
+      "start": 25.82,
+      "end": 38.28,
+      "ids": [
+       "vincent_p004_b006",
+       "vincent_p004_b007"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 38.28,
+      "end": 54.89,
+      "ids": [
+       "vincent_p004_b008",
+       "vincent_p004_b009",
+       "vincent_p004_b010",
+       "vincent_p004_b011"
+      ],
+      "chars": 112
+     },
+     {
+      "start": 54.89,
+      "end": 71.66,
+      "ids": [
+       "vincent_p004_b012",
+       "vincent_p004_b013",
+       "vincent_p004_b014"
+      ],
+      "chars": 101
+     },
+     {
+      "start": 71.66,
+      "end": 94.06,
+      "ids": [
+       "vincent_p004_b015",
+       "vincent_p004_b016",
+       "vincent_p004_b017",
+       "vincent_p004_b018"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 94.06,
+      "end": 112.82,
+      "ids": [
+       "vincent_p004_b019",
+       "vincent_p004_b020",
+       "vincent_p004_b021",
+       "vincent_p004_b022",
+       "vincent_p004_b023"
+      ],
+      "chars": 154
+     },
+     {
+      "start": 112.82,
+      "end": 143.26,
+      "ids": [
+       "vincent_p004_b024",
+       "vincent_p004_b025",
+       "vincent_p004_b026",
+       "vincent_p004_b027",
+       "vincent_p004_b028",
+       "vincent_p004_b029",
+       "vincent_p004_b030",
+       "vincent_p004_b031"
+      ],
+      "chars": 234
+     },
+     {
+      "start": 143.26,
+      "end": 154.54,
+      "ids": [
+       "vincent_p004_b032",
+       "vincent_p004_b033"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 154.54,
+      "end": 181.66,
+      "ids": [
+       "vincent_p004_b034",
+       "vincent_p004_b035",
+       "vincent_p004_b036",
+       "vincent_p004_b037"
+      ],
+      "chars": 200
+     },
+     {
+      "start": 181.66,
+      "end": 196.54,
+      "ids": [
+       "vincent_p004_b038",
+       "vincent_p004_b039",
+       "vincent_p004_b040"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 196.54,
+      "end": 199.46,
+      "ids": [
+       "vincent_p004_b041"
+      ],
+      "chars": 9
+     }
+    ]
+   },
+   "plain": {
+    "dur": 145.22,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.23,
+      "ids": [
+       "vincent_p004_b001",
+       "vincent_p004_b002",
+       "vincent_p004_b003",
+       "vincent_p004_b004"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 17.23,
+      "end": 31.56,
+      "ids": [
+       "vincent_p004_b005",
+       "vincent_p004_b006",
+       "vincent_p004_b007",
+       "vincent_p004_b008"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 31.56,
+      "end": 50.09,
+      "ids": [
+       "vincent_p004_b009",
+       "vincent_p004_b010",
+       "vincent_p004_b011",
+       "vincent_p004_b012",
+       "vincent_p004_b013"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 50.09,
+      "end": 69.29,
+      "ids": [
+       "vincent_p004_b014",
+       "vincent_p004_b015",
+       "vincent_p004_b016",
+       "vincent_p004_b017",
+       "vincent_p004_b018"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 69.29,
+      "end": 78.67,
+      "ids": [
+       "vincent_p004_b020",
+       "vincent_p004_b021"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 78.67,
+      "end": 93.05,
+      "ids": [
+       "vincent_p004_b022",
+       "vincent_p004_b023",
+       "vincent_p004_b026",
+       "vincent_p004_b027"
+      ],
+      "chars": 100
+     },
+     {
+      "start": 93.05,
+      "end": 106.39,
+      "ids": [
+       "vincent_p004_b028",
+       "vincent_p004_b029",
+       "vincent_p004_b030",
+       "vincent_p004_b031"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 106.39,
+      "end": 122.52,
+      "ids": [
+       "vincent_p004_b032",
+       "vincent_p004_b033",
+       "vincent_p004_b034",
+       "vincent_p004_b035"
+      ],
+      "chars": 111
+     },
+     {
+      "start": 122.52,
+      "end": 135.96,
+      "ids": [
+       "vincent_p004_b036",
+       "vincent_p004_b037",
+       "vincent_p004_b038"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 135.96,
+      "end": 145.22,
+      "ids": [
+       "vincent_p004_b039",
+       "vincent_p004_b040",
+       "vincent_p004_b041"
+      ],
+      "chars": 41
+     }
+    ]
+   }
+  },
+  "5": {
+   "orig": {
+    "dur": 217.58,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 12.5,
+      "ids": [
+       "vincent_p005_b001",
+       "vincent_p005_b002"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 12.5,
+      "end": 25.27,
+      "ids": [
+       "vincent_p005_b003",
+       "vincent_p005_b004",
+       "vincent_p005_b005"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 25.27,
+      "end": 41.06,
+      "ids": [
+       "vincent_p005_b006",
+       "vincent_p005_b007",
+       "vincent_p005_b008"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 41.06,
+      "end": 67.1,
+      "ids": [
+       "vincent_p005_b009",
+       "vincent_p005_b010",
+       "vincent_p005_b011",
+       "vincent_p005_b012",
+       "vincent_p005_b013",
+       "vincent_p005_b014"
+      ],
+      "chars": 179
+     },
+     {
+      "start": 67.1,
+      "end": 81.6,
+      "ids": [
+       "vincent_p005_b015",
+       "vincent_p005_b016"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 81.6,
+      "end": 99.58,
+      "ids": [
+       "vincent_p005_b017",
+       "vincent_p005_b018",
+       "vincent_p005_b019",
+       "vincent_p005_b020"
+      ],
+      "chars": 101
+     },
+     {
+      "start": 99.58,
+      "end": 123.6,
+      "ids": [
+       "vincent_p005_b021",
+       "vincent_p005_b022",
+       "vincent_p005_b023",
+       "vincent_p005_b024"
+      ],
+      "chars": 177
+     },
+     {
+      "start": 123.6,
+      "end": 184.03,
+      "ids": [
+       "vincent_p005_b025",
+       "vincent_p005_b026",
+       "vincent_p005_b027",
+       "vincent_p005_b028",
+       "vincent_p005_b029",
+       "vincent_p005_b030",
+       "vincent_p005_b031",
+       "vincent_p005_b032",
+       "vincent_p005_b033",
+       "vincent_p005_b034"
+      ],
+      "chars": 454
+     },
+     {
+      "start": 184.03,
+      "end": 208.66,
+      "ids": [
+       "vincent_p005_b035",
+       "vincent_p005_b036",
+       "vincent_p005_b037",
+       "vincent_p005_b038",
+       "vincent_p005_b039"
+      ],
+      "chars": 196
+     },
+     {
+      "start": 208.66,
+      "end": 217.58,
+      "ids": [
+       "vincent_p005_b040",
+       "vincent_p005_b041",
+       "vincent_p005_b042"
+      ],
+      "chars": 58
+     }
+    ]
+   },
+   "plain": {
+    "dur": 146.86,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.11,
+      "ids": [
+       "vincent_p005_b001",
+       "vincent_p005_b002",
+       "vincent_p005_b003",
+       "vincent_p005_b004"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 14.11,
+      "end": 26.95,
+      "ids": [
+       "vincent_p005_b005",
+       "vincent_p005_b006",
+       "vincent_p005_b007",
+       "vincent_p005_b008"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 26.95,
+      "end": 43.01,
+      "ids": [
+       "vincent_p005_b009",
+       "vincent_p005_b010",
+       "vincent_p005_b011",
+       "vincent_p005_b012",
+       "vincent_p005_b013"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 43.01,
+      "end": 55.25,
+      "ids": [
+       "vincent_p005_b014",
+       "vincent_p005_b015",
+       "vincent_p005_b016"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 55.25,
+      "end": 70.34,
+      "ids": [
+       "vincent_p005_b017",
+       "vincent_p005_b018",
+       "vincent_p005_b019",
+       "vincent_p005_b020"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 70.34,
+      "end": 88.46,
+      "ids": [
+       "vincent_p005_b021",
+       "vincent_p005_b022",
+       "vincent_p005_b023",
+       "vincent_p005_b024",
+       "vincent_p005_b025"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 88.46,
+      "end": 105.17,
+      "ids": [
+       "vincent_p005_b026",
+       "vincent_p005_b027",
+       "vincent_p005_b028",
+       "vincent_p005_b029"
+      ],
+      "chars": 112
+     },
+     {
+      "start": 105.17,
+      "end": 120.41,
+      "ids": [
+       "vincent_p005_b030",
+       "vincent_p005_b031",
+       "vincent_p005_b032",
+       "vincent_p005_b033"
+      ],
+      "chars": 128
+     },
+     {
+      "start": 120.41,
+      "end": 135.58,
+      "ids": [
+       "vincent_p005_b034",
+       "vincent_p005_b035",
+       "vincent_p005_b036",
+       "vincent_p005_b037"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 135.58,
+      "end": 146.86,
+      "ids": [
+       "vincent_p005_b038",
+       "vincent_p005_b039",
+       "vincent_p005_b040",
+       "vincent_p005_b041"
+      ],
+      "chars": 52
+     }
+    ]
+   }
+  },
+  "6": {
+   "orig": {
+    "dur": 212.3,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 37.42,
+      "ids": [
+       "vincent_p006_b001",
+       "vincent_p006_b002",
+       "vincent_p006_b003",
+       "vincent_p006_b004",
+       "vincent_p006_b005",
+       "vincent_p006_b006",
+       "vincent_p006_b007"
+      ],
+      "chars": 299
+     },
+     {
+      "start": 37.42,
+      "end": 71.04,
+      "ids": [
+       "vincent_p006_b008",
+       "vincent_p006_b009",
+       "vincent_p006_b010",
+       "vincent_p006_b011",
+       "vincent_p006_b012"
+      ],
+      "chars": 241
+     },
+     {
+      "start": 71.04,
+      "end": 101.52,
+      "ids": [
+       "vincent_p006_b013",
+       "vincent_p006_b014",
+       "vincent_p006_b015",
+       "vincent_p006_b016",
+       "vincent_p006_b017",
+       "vincent_p006_b018"
+      ],
+      "chars": 237
+     },
+     {
+      "start": 101.52,
+      "end": 119.33,
+      "ids": [
+       "vincent_p006_b019",
+       "vincent_p006_b020",
+       "vincent_p006_b021",
+       "vincent_p006_b022",
+       "vincent_p006_b023"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 119.33,
+      "end": 139.18,
+      "ids": [
+       "vincent_p006_b024",
+       "vincent_p006_b025",
+       "vincent_p006_b026",
+       "vincent_p006_b027",
+       "vincent_p006_b028"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 139.18,
+      "end": 154.73,
+      "ids": [
+       "vincent_p006_b029",
+       "vincent_p006_b030",
+       "vincent_p006_b031",
+       "vincent_p006_b032"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 154.73,
+      "end": 171.29,
+      "ids": [
+       "vincent_p006_b033",
+       "vincent_p006_b034",
+       "vincent_p006_b035"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 171.29,
+      "end": 195.5,
+      "ids": [
+       "vincent_p006_b036",
+       "vincent_p006_b037",
+       "vincent_p006_b038",
+       "vincent_p006_b039",
+       "vincent_p006_b040"
+      ],
+      "chars": 148
+     },
+     {
+      "start": 195.5,
+      "end": 207.6,
+      "ids": [
+       "vincent_p006_b041",
+       "vincent_p006_b042"
+      ],
+      "chars": 111
+     },
+     {
+      "start": 207.6,
+      "end": 212.3,
+      "ids": [
+       "vincent_p006_b043"
+      ],
+      "chars": 20
+     }
+    ]
+   },
+   "plain": {
+    "dur": 141.41,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 12.74,
+      "ids": [
+       "vincent_p006_b001",
+       "vincent_p006_b002",
+       "vincent_p006_b003"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 12.74,
+      "end": 29.09,
+      "ids": [
+       "vincent_p006_b004",
+       "vincent_p006_b005",
+       "vincent_p006_b006",
+       "vincent_p006_b007",
+       "vincent_p006_b008"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 29.09,
+      "end": 43.3,
+      "ids": [
+       "vincent_p006_b009",
+       "vincent_p006_b010",
+       "vincent_p006_b011",
+       "vincent_p006_b012"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 43.3,
+      "end": 57.89,
+      "ids": [
+       "vincent_p006_b013",
+       "vincent_p006_b014",
+       "vincent_p006_b015",
+       "vincent_p006_b016"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 57.89,
+      "end": 72.48,
+      "ids": [
+       "vincent_p006_b017",
+       "vincent_p006_b018",
+       "vincent_p006_b019",
+       "vincent_p006_b020",
+       "vincent_p006_b021"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 72.48,
+      "end": 91.42,
+      "ids": [
+       "vincent_p006_b022",
+       "vincent_p006_b023",
+       "vincent_p006_b024",
+       "vincent_p006_b025",
+       "vincent_p006_b026",
+       "vincent_p006_b027",
+       "vincent_p006_b028"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 91.42,
+      "end": 108.48,
+      "ids": [
+       "vincent_p006_b029",
+       "vincent_p006_b030",
+       "vincent_p006_b031",
+       "vincent_p006_b032",
+       "vincent_p006_b033",
+       "vincent_p006_b034"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 108.48,
+      "end": 124.1,
+      "ids": [
+       "vincent_p006_b035",
+       "vincent_p006_b036",
+       "vincent_p006_b037",
+       "vincent_p006_b038",
+       "vincent_p006_b039"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 124.1,
+      "end": 141.41,
+      "ids": [
+       "vincent_p006_b040",
+       "vincent_p006_b041",
+       "vincent_p006_b042",
+       "vincent_p006_b043"
+      ],
+      "chars": 93
+     }
+    ]
+   }
+  },
+  "7": {
+   "orig": {
+    "dur": 232.44,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.49,
+      "ids": [
+       "vincent_p007_b001",
+       "vincent_p007_b002",
+       "vincent_p007_b003",
+       "vincent_p007_b004"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 19.49,
+      "end": 35.88,
+      "ids": [
+       "vincent_p007_b005",
+       "vincent_p007_b006",
+       "vincent_p007_b008"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 35.88,
+      "end": 54.91,
+      "ids": [
+       "vincent_p007_b009",
+       "vincent_p007_b010",
+       "vincent_p007_b011"
+      ],
+      "chars": 101
+     },
+     {
+      "start": 54.91,
+      "end": 72.0,
+      "ids": [
+       "vincent_p007_b012",
+       "vincent_p007_b013",
+       "vincent_p007_b014"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 72.0,
+      "end": 94.18,
+      "ids": [
+       "vincent_p007_b015",
+       "vincent_p007_b016",
+       "vincent_p007_b017",
+       "vincent_p007_b018",
+       "vincent_p007_b019",
+       "vincent_p007_b020"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 94.18,
+      "end": 113.52,
+      "ids": [
+       "vincent_p007_b021",
+       "vincent_p007_b022",
+       "vincent_p007_b023"
+      ],
+      "chars": 164
+     },
+     {
+      "start": 113.52,
+      "end": 129.82,
+      "ids": [
+       "vincent_p007_b024",
+       "vincent_p007_b025",
+       "vincent_p007_b026"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 129.82,
+      "end": 145.58,
+      "ids": [
+       "vincent_p007_b027",
+       "vincent_p007_b028"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 145.58,
+      "end": 167.35,
+      "ids": [
+       "vincent_p007_b029",
+       "vincent_p007_b030",
+       "vincent_p007_b031",
+       "vincent_p007_b032"
+      ],
+      "chars": 127
+     },
+     {
+      "start": 167.35,
+      "end": 184.01,
+      "ids": [
+       "vincent_p007_b033",
+       "vincent_p007_b034",
+       "vincent_p007_b035",
+       "vincent_p007_b036"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 184.01,
+      "end": 195.89,
+      "ids": [
+       "vincent_p007_b037",
+       "vincent_p007_b038"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 195.89,
+      "end": 212.98,
+      "ids": [
+       "vincent_p007_b039",
+       "vincent_p007_b040",
+       "vincent_p007_b041"
+      ],
+      "chars": 112
+     },
+     {
+      "start": 212.98,
+      "end": 232.44,
+      "ids": [
+       "vincent_p007_b042",
+       "vincent_p007_b043",
+       "vincent_p007_b044"
+      ],
+      "chars": 99
+     }
+    ]
+   },
+   "plain": {
+    "dur": 150.14,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 22.58,
+      "ids": [
+       "vincent_p007_b001",
+       "vincent_p007_b002",
+       "vincent_p007_b003",
+       "vincent_p007_b004",
+       "vincent_p007_b005",
+       "vincent_p007_b006",
+       "vincent_p007_b008"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 22.58,
+      "end": 40.8,
+      "ids": [
+       "vincent_p007_b009",
+       "vincent_p007_b010",
+       "vincent_p007_b011",
+       "vincent_p007_b012",
+       "vincent_p007_b013"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 40.8,
+      "end": 58.08,
+      "ids": [
+       "vincent_p007_b014",
+       "vincent_p007_b015",
+       "vincent_p007_b016",
+       "vincent_p007_b017",
+       "vincent_p007_b018",
+       "vincent_p007_b019"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 58.08,
+      "end": 73.73,
+      "ids": [
+       "vincent_p007_b020",
+       "vincent_p007_b021",
+       "vincent_p007_b022",
+       "vincent_p007_b023"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 73.73,
+      "end": 94.06,
+      "ids": [
+       "vincent_p007_b024",
+       "vincent_p007_b025",
+       "vincent_p007_b026",
+       "vincent_p007_b027",
+       "vincent_p007_b028"
+      ],
+      "chars": 100
+     },
+     {
+      "start": 94.06,
+      "end": 110.71,
+      "ids": [
+       "vincent_p007_b029",
+       "vincent_p007_b030",
+       "vincent_p007_b031",
+       "vincent_p007_b032",
+       "vincent_p007_b033"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 110.71,
+      "end": 126.98,
+      "ids": [
+       "vincent_p007_b034",
+       "vincent_p007_b035",
+       "vincent_p007_b036",
+       "vincent_p007_b037",
+       "vincent_p007_b038"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 126.98,
+      "end": 141.79,
+      "ids": [
+       "vincent_p007_b039",
+       "vincent_p007_b040",
+       "vincent_p007_b041",
+       "vincent_p007_b042"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 141.79,
+      "end": 150.14,
+      "ids": [
+       "vincent_p007_b043",
+       "vincent_p007_b044"
+      ],
+      "chars": 42
+     }
+    ]
+   }
+  },
+  "8": {
+   "orig": {
+    "dur": 99.74,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 15.48,
+      "ids": [
+       "vincent_p008_b001",
+       "vincent_p008_b002",
+       "vincent_p008_b003"
+      ],
+      "chars": 128
+     },
+     {
+      "start": 15.48,
+      "end": 33.96,
+      "ids": [
+       "vincent_p008_b004",
+       "vincent_p008_b005",
+       "vincent_p008_b006",
+       "vincent_p008_b007",
+       "vincent_p008_b008",
+       "vincent_p008_b009"
+      ],
+      "chars": 117
+     },
+     {
+      "start": 33.96,
+      "end": 45.22,
+      "ids": [
+       "vincent_p008_b010",
+       "vincent_p008_b011"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 45.22,
+      "end": 61.61,
+      "ids": [
+       "vincent_p008_b012",
+       "vincent_p008_b013",
+       "vincent_p008_b014",
+       "vincent_p008_b015"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 61.61,
+      "end": 79.15,
+      "ids": [
+       "vincent_p008_b016",
+       "vincent_p008_b017",
+       "vincent_p008_b018",
+       "vincent_p008_b019"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 79.15,
+      "end": 99.74,
+      "ids": [
+       "vincent_p008_b020",
+       "vincent_p008_b021",
+       "vincent_p008_b022"
+      ],
+      "chars": 115
+     }
+    ]
+   },
+   "plain": {
+    "dur": 74.83,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 11.95,
+      "ids": [
+       "vincent_p008_b001",
+       "vincent_p008_b002",
+       "vincent_p008_b003"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 11.95,
+      "end": 29.3,
+      "ids": [
+       "vincent_p008_b005",
+       "vincent_p008_b006",
+       "vincent_p008_b007",
+       "vincent_p008_b008",
+       "vincent_p008_b009",
+       "vincent_p008_b010"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 29.3,
+      "end": 41.42,
+      "ids": [
+       "vincent_p008_b011",
+       "vincent_p008_b013",
+       "vincent_p008_b014"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 41.42,
+      "end": 60.26,
+      "ids": [
+       "vincent_p008_b015",
+       "vincent_p008_b016",
+       "vincent_p008_b017",
+       "vincent_p008_b018",
+       "vincent_p008_b019"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 60.26,
+      "end": 74.83,
+      "ids": [
+       "vincent_p008_b020",
+       "vincent_p008_b021",
+       "vincent_p008_b022"
+      ],
+      "chars": 74
+     }
+    ]
+   }
+  },
+  "9": {
+   "orig": {
+    "dur": 116.76,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 69.22,
+      "ids": [
+       "vincent_p009_b001",
+       "vincent_p009_b002",
+       "vincent_p009_b003",
+       "vincent_p009_b004",
+       "vincent_p009_b005",
+       "vincent_p009_b006",
+       "vincent_p009_b007",
+       "vincent_p009_b008",
+       "vincent_p009_b009",
+       "vincent_p009_b010",
+       "vincent_p009_b011",
+       "vincent_p009_b012",
+       "vincent_p009_b013"
+      ],
+      "chars": 386
+     },
+     {
+      "start": 69.22,
+      "end": 116.76,
+      "ids": [
+       "vincent_p009_b014",
+       "vincent_p009_b015",
+       "vincent_p009_b016",
+       "vincent_p009_b017",
+       "vincent_p009_b018",
+       "vincent_p009_b019",
+       "vincent_p009_b020",
+       "vincent_p009_b021",
+       "vincent_p009_b022",
+       "vincent_p009_b023"
+      ],
+      "chars": 282
+     }
+    ]
+   },
+   "plain": {
+    "dur": 95.59,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 15.12,
+      "ids": [
+       "vincent_p009_b002",
+       "vincent_p009_b003",
+       "vincent_p009_b004"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 15.12,
+      "end": 29.83,
+      "ids": [
+       "vincent_p009_b005",
+       "vincent_p009_b006",
+       "vincent_p009_b007"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 29.83,
+      "end": 47.98,
+      "ids": [
+       "vincent_p009_b008",
+       "vincent_p009_b009",
+       "vincent_p009_b010",
+       "vincent_p009_b011"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 47.98,
+      "end": 67.58,
+      "ids": [
+       "vincent_p009_b012",
+       "vincent_p009_b013",
+       "vincent_p009_b014",
+       "vincent_p009_b015",
+       "vincent_p009_b016"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 67.58,
+      "end": 79.37,
+      "ids": [
+       "vincent_p009_b018",
+       "vincent_p009_b019"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 79.37,
+      "end": 95.59,
+      "ids": [
+       "vincent_p009_b020",
+       "vincent_p009_b021",
+       "vincent_p009_b022",
+       "vincent_p009_b023"
+      ],
+      "chars": 80
+     }
+    ]
+   }
+  },
+  "10": {
+   "orig": {
+    "dur": 99.79,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 36.84,
+      "ids": [
+       "vincent_p010_b001",
+       "vincent_p010_b002",
+       "vincent_p010_b003",
+       "vincent_p010_b004",
+       "vincent_p010_b005",
+       "vincent_p010_b006",
+       "vincent_p010_b007"
+      ],
+      "chars": 210
+     },
+     {
+      "start": 36.84,
+      "end": 53.18,
+      "ids": [
+       "vincent_p010_b008",
+       "vincent_p010_b009",
+       "vincent_p010_b010",
+       "vincent_p010_b011"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 53.18,
+      "end": 99.79,
+      "ids": [
+       "vincent_p010_b012",
+       "vincent_p010_b013",
+       "vincent_p010_b014",
+       "vincent_p010_b015",
+       "vincent_p010_b016",
+       "vincent_p010_b017",
+       "vincent_p010_b018",
+       "vincent_p010_b019",
+       "vincent_p010_b020",
+       "vincent_p010_b021"
+      ],
+      "chars": 291
+     }
+    ]
+   },
+   "plain": {
+    "dur": 88.82,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.52,
+      "ids": [
+       "vincent_p010_b002",
+       "vincent_p010_b003",
+       "vincent_p010_b004"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 14.52,
+      "end": 34.06,
+      "ids": [
+       "vincent_p010_b005",
+       "vincent_p010_b006",
+       "vincent_p010_b007",
+       "vincent_p010_b008"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 34.06,
+      "end": 51.07,
+      "ids": [
+       "vincent_p010_b009",
+       "vincent_p010_b010",
+       "vincent_p010_b011",
+       "vincent_p010_b013"
+      ],
+      "chars": 101
+     },
+     {
+      "start": 51.07,
+      "end": 69.82,
+      "ids": [
+       "vincent_p010_b014",
+       "vincent_p010_b015",
+       "vincent_p010_b016",
+       "vincent_p010_b017"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 69.82,
+      "end": 85.08,
+      "ids": [
+       "vincent_p010_b018",
+       "vincent_p010_b019",
+       "vincent_p010_b020"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 85.08,
+      "end": 88.82,
+      "ids": [
+       "vincent_p010_b021"
+      ],
+      "chars": 18
+     }
+    ]
+   }
+  },
+  "11": {
+   "orig": {
+    "dur": 90.58,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 44.09,
+      "ids": [
+       "vincent_p011_b001",
+       "vincent_p011_b002",
+       "vincent_p011_b003",
+       "vincent_p011_b004",
+       "vincent_p011_b005",
+       "vincent_p011_b006",
+       "vincent_p011_b007",
+       "vincent_p011_b008",
+       "vincent_p011_b009"
+      ],
+      "chars": 259
+     },
+     {
+      "start": 44.09,
+      "end": 90.58,
+      "ids": [
+       "vincent_p011_b010",
+       "vincent_p011_b011",
+       "vincent_p011_b012",
+       "vincent_p011_b013",
+       "vincent_p011_b014",
+       "vincent_p011_b015",
+       "vincent_p011_b016",
+       "vincent_p011_b017",
+       "vincent_p011_b018",
+       "vincent_p011_b019"
+      ],
+      "chars": 258
+     }
+    ]
+   },
+   "plain": {
+    "dur": 71.93,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.28,
+      "ids": [
+       "vincent_p011_b002",
+       "vincent_p011_b003",
+       "vincent_p011_b004"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 14.28,
+      "end": 33.55,
+      "ids": [
+       "vincent_p011_b005",
+       "vincent_p011_b006",
+       "vincent_p011_b007",
+       "vincent_p011_b008"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 33.55,
+      "end": 49.97,
+      "ids": [
+       "vincent_p011_b009",
+       "vincent_p011_b011",
+       "vincent_p011_b012",
+       "vincent_p011_b013"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 49.97,
+      "end": 69.53,
+      "ids": [
+       "vincent_p011_b014",
+       "vincent_p011_b015",
+       "vincent_p011_b016",
+       "vincent_p011_b017",
+       "vincent_p011_b018"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 69.53,
+      "end": 71.93,
+      "ids": [
+       "vincent_p011_b019"
+      ],
+      "chars": 9
+     }
+    ]
+   }
+  },
+  "12": {
+   "orig": {
+    "dur": 107.59,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 55.8,
+      "ids": [
+       "vincent_p012_b001",
+       "vincent_p012_b002",
+       "vincent_p012_b003",
+       "vincent_p012_b004",
+       "vincent_p012_b005",
+       "vincent_p012_b006",
+       "vincent_p012_b007",
+       "vincent_p012_b008",
+       "vincent_p012_b009",
+       "vincent_p012_b010",
+       "vincent_p012_b011"
+      ],
+      "chars": 340
+     },
+     {
+      "start": 55.8,
+      "end": 107.59,
+      "ids": [
+       "vincent_p012_b012",
+       "vincent_p012_b013",
+       "vincent_p012_b014",
+       "vincent_p012_b015",
+       "vincent_p012_b016",
+       "vincent_p012_b017",
+       "vincent_p012_b018",
+       "vincent_p012_b019",
+       "vincent_p012_b020",
+       "vincent_p012_b021",
+       "vincent_p012_b022"
+      ],
+      "chars": 277
+     }
+    ]
+   },
+   "plain": {
+    "dur": 78.98,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 13.34,
+      "ids": [
+       "vincent_p012_b002",
+       "vincent_p012_b003",
+       "vincent_p012_b004"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 13.34,
+      "end": 32.78,
+      "ids": [
+       "vincent_p012_b005",
+       "vincent_p012_b006",
+       "vincent_p012_b007",
+       "vincent_p012_b008",
+       "vincent_p012_b009"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 32.78,
+      "end": 49.66,
+      "ids": [
+       "vincent_p012_b010",
+       "vincent_p012_b011",
+       "vincent_p012_b013",
+       "vincent_p012_b014"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 49.66,
+      "end": 69.96,
+      "ids": [
+       "vincent_p012_b015",
+       "vincent_p012_b016",
+       "vincent_p012_b017",
+       "vincent_p012_b018",
+       "vincent_p012_b019"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 69.96,
+      "end": 78.98,
+      "ids": [
+       "vincent_p012_b020",
+       "vincent_p012_b021",
+       "vincent_p012_b022"
+      ],
+      "chars": 40
+     }
+    ]
+   }
+  },
+  "13": {
+   "orig": {
+    "dur": 83.09,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 23.06,
+      "ids": [
+       "vincent_p013_b001",
+       "vincent_p013_b002",
+       "vincent_p013_b003",
+       "vincent_p013_b004",
+       "vincent_p013_b005"
+      ],
+      "chars": 120
+     },
+     {
+      "start": 23.06,
+      "end": 42.58,
+      "ids": [
+       "vincent_p013_b006",
+       "vincent_p013_b007",
+       "vincent_p013_b008",
+       "vincent_p013_b009",
+       "vincent_p013_b010"
+      ],
+      "chars": 113
+     },
+     {
+      "start": 42.58,
+      "end": 59.18,
+      "ids": [
+       "vincent_p013_b011",
+       "vincent_p013_b012",
+       "vincent_p013_b013",
+       "vincent_p013_b014"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 59.18,
+      "end": 83.09,
+      "ids": [
+       "vincent_p013_b015",
+       "vincent_p013_b016",
+       "vincent_p013_b017",
+       "vincent_p013_b018",
+       "vincent_p013_b019"
+      ],
+      "chars": 118
+     }
+    ]
+   },
+   "plain": {
+    "dur": 75.12,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.25,
+      "ids": [
+       "vincent_p013_b002",
+       "vincent_p013_b003",
+       "vincent_p013_b004",
+       "vincent_p013_b005"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 19.25,
+      "end": 34.9,
+      "ids": [
+       "vincent_p013_b006",
+       "vincent_p013_b007",
+       "vincent_p013_b008",
+       "vincent_p013_b009"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 34.9,
+      "end": 51.72,
+      "ids": [
+       "vincent_p013_b010",
+       "vincent_p013_b012",
+       "vincent_p013_b013",
+       "vincent_p013_b014"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 51.72,
+      "end": 72.65,
+      "ids": [
+       "vincent_p013_b015",
+       "vincent_p013_b016",
+       "vincent_p013_b017",
+       "vincent_p013_b018"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 72.65,
+      "end": 75.12,
+      "ids": [
+       "vincent_p013_b019"
+      ],
+      "chars": 8
+     }
+    ]
+   }
+  },
+  "14": {
+   "orig": {
+    "dur": 106.06,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 58.51,
+      "ids": [
+       "vincent_p014_b001",
+       "vincent_p014_b002",
+       "vincent_p014_b003",
+       "vincent_p014_b004",
+       "vincent_p014_b005",
+       "vincent_p014_b006",
+       "vincent_p014_b007",
+       "vincent_p014_b008",
+       "vincent_p014_b009",
+       "vincent_p014_b010",
+       "vincent_p014_b011",
+       "vincent_p014_b012"
+      ],
+      "chars": 297
+     },
+     {
+      "start": 58.51,
+      "end": 81.48,
+      "ids": [
+       "vincent_p014_b013",
+       "vincent_p014_b014",
+       "vincent_p014_b015",
+       "vincent_p014_b016",
+       "vincent_p014_b017",
+       "vincent_p014_b018"
+      ],
+      "chars": 133
+     },
+     {
+      "start": 81.48,
+      "end": 106.06,
+      "ids": [
+       "vincent_p014_b019",
+       "vincent_p014_b020",
+       "vincent_p014_b021",
+       "vincent_p014_b022",
+       "vincent_p014_b023",
+       "vincent_p014_b024"
+      ],
+      "chars": 148
+     }
+    ]
+   },
+   "plain": {
+    "dur": 98.9,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.46,
+      "ids": [
+       "vincent_p014_b002",
+       "vincent_p014_b003",
+       "vincent_p014_b004",
+       "vincent_p014_b005"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 21.46,
+      "end": 41.9,
+      "ids": [
+       "vincent_p014_b006",
+       "vincent_p014_b007",
+       "vincent_p014_b008",
+       "vincent_p014_b009"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 41.9,
+      "end": 64.34,
+      "ids": [
+       "vincent_p014_b010",
+       "vincent_p014_b011",
+       "vincent_p014_b012",
+       "vincent_p014_b014"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 64.34,
+      "end": 78.34,
+      "ids": [
+       "vincent_p014_b015",
+       "vincent_p014_b016",
+       "vincent_p014_b017"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 78.34,
+      "end": 98.9,
+      "ids": [
+       "vincent_p014_b018",
+       "vincent_p014_b021",
+       "vincent_p014_b022",
+       "vincent_p014_b023",
+       "vincent_p014_b024"
+      ],
+      "chars": 108
+     }
+    ]
+   }
+  },
+  "15": {
+   "orig": {
+    "dur": 117.55,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 30.6,
+      "ids": [
+       "vincent_p015_b001",
+       "vincent_p015_b002",
+       "vincent_p015_b003",
+       "vincent_p015_b004",
+       "vincent_p015_b005",
+       "vincent_p015_b006"
+      ],
+      "chars": 162
+     },
+     {
+      "start": 30.6,
+      "end": 62.52,
+      "ids": [
+       "vincent_p015_b007",
+       "vincent_p015_b008",
+       "vincent_p015_b009",
+       "vincent_p015_b010",
+       "vincent_p015_b011",
+       "vincent_p015_b012",
+       "vincent_p015_b013",
+       "vincent_p015_b014",
+       "vincent_p015_b015"
+      ],
+      "chars": 201
+     },
+     {
+      "start": 62.52,
+      "end": 83.4,
+      "ids": [
+       "vincent_p015_b016",
+       "vincent_p015_b017",
+       "vincent_p015_b018",
+       "vincent_p015_b019",
+       "vincent_p015_b020",
+       "vincent_p015_b021"
+      ],
+      "chars": 129
+     },
+     {
+      "start": 83.4,
+      "end": 117.55,
+      "ids": [
+       "vincent_p015_b022",
+       "vincent_p015_b023",
+       "vincent_p015_b024",
+       "vincent_p015_b025",
+       "vincent_p015_b026",
+       "vincent_p015_b027",
+       "vincent_p015_b028"
+      ],
+      "chars": 178
+     }
+    ]
+   },
+   "plain": {
+    "dur": 114.94,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 22.63,
+      "ids": [
+       "vincent_p015_b001",
+       "vincent_p015_b002",
+       "vincent_p015_b003",
+       "vincent_p015_b004",
+       "vincent_p015_b005"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 22.63,
+      "end": 39.7,
+      "ids": [
+       "vincent_p015_b006",
+       "vincent_p015_b008",
+       "vincent_p015_b009",
+       "vincent_p015_b010"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 39.7,
+      "end": 56.52,
+      "ids": [
+       "vincent_p015_b011",
+       "vincent_p015_b012",
+       "vincent_p015_b013",
+       "vincent_p015_b014"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 56.52,
+      "end": 72.74,
+      "ids": [
+       "vincent_p015_b015",
+       "vincent_p015_b016",
+       "vincent_p015_b017",
+       "vincent_p015_b018"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 72.74,
+      "end": 93.43,
+      "ids": [
+       "vincent_p015_b019",
+       "vincent_p015_b020",
+       "vincent_p015_b021",
+       "vincent_p015_b022",
+       "vincent_p015_b023"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 93.43,
+      "end": 110.54,
+      "ids": [
+       "vincent_p015_b024",
+       "vincent_p015_b025",
+       "vincent_p015_b026",
+       "vincent_p015_b027"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 110.54,
+      "end": 114.94,
+      "ids": [
+       "vincent_p015_b028"
+      ],
+      "chars": 21
+     }
+    ]
+   }
+  },
+  "16": {
+   "orig": {
+    "dur": 171.84,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 44.4,
+      "ids": [
+       "vincent_p016_b001",
+       "vincent_p016_b002",
+       "vincent_p016_b003",
+       "vincent_p016_b004",
+       "vincent_p016_b005",
+       "vincent_p016_b006",
+       "vincent_p016_b007",
+       "vincent_p016_b008",
+       "vincent_p016_b009",
+       "vincent_p016_b010"
+      ],
+      "chars": 239
+     },
+     {
+      "start": 44.4,
+      "end": 63.79,
+      "ids": [
+       "vincent_p016_b011",
+       "vincent_p016_b012",
+       "vincent_p016_b013",
+       "vincent_p016_b014"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 63.79,
+      "end": 80.45,
+      "ids": [
+       "vincent_p016_b015",
+       "vincent_p016_b016",
+       "vincent_p016_b017"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 80.45,
+      "end": 102.34,
+      "ids": [
+       "vincent_p016_b018",
+       "vincent_p016_b019",
+       "vincent_p016_b020",
+       "vincent_p016_b021"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 102.34,
+      "end": 142.42,
+      "ids": [
+       "vincent_p016_b022",
+       "vincent_p016_b023",
+       "vincent_p016_b024",
+       "vincent_p016_b025",
+       "vincent_p016_b026",
+       "vincent_p016_b027",
+       "vincent_p016_b028",
+       "vincent_p016_b029"
+      ],
+      "chars": 203
+     },
+     {
+      "start": 142.42,
+      "end": 171.84,
+      "ids": [
+       "vincent_p016_b030",
+       "vincent_p016_b031",
+       "vincent_p016_b032",
+       "vincent_p016_b033",
+       "vincent_p016_b034",
+       "vincent_p016_b035",
+       "vincent_p016_b036"
+      ],
+      "chars": 153
+     }
+    ]
+   },
+   "plain": {
+    "dur": 150.31,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.26,
+      "ids": [
+       "vincent_p016_b001",
+       "vincent_p016_b002",
+       "vincent_p016_b003",
+       "vincent_p016_b004",
+       "vincent_p016_b005"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 18.26,
+      "end": 37.8,
+      "ids": [
+       "vincent_p016_b006",
+       "vincent_p016_b007",
+       "vincent_p016_b008",
+       "vincent_p016_b009",
+       "vincent_p016_b010"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 37.8,
+      "end": 59.09,
+      "ids": [
+       "vincent_p016_b011",
+       "vincent_p016_b012",
+       "vincent_p016_b013",
+       "vincent_p016_b014",
+       "vincent_p016_b015"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 59.09,
+      "end": 79.7,
+      "ids": [
+       "vincent_p016_b016",
+       "vincent_p016_b017",
+       "vincent_p016_b018",
+       "vincent_p016_b019"
+      ],
+      "chars": 112
+     },
+     {
+      "start": 79.7,
+      "end": 99.07,
+      "ids": [
+       "vincent_p016_b020",
+       "vincent_p016_b021",
+       "vincent_p016_b022",
+       "vincent_p016_b023",
+       "vincent_p016_b024"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 99.07,
+      "end": 118.92,
+      "ids": [
+       "vincent_p016_b025",
+       "vincent_p016_b026",
+       "vincent_p016_b027",
+       "vincent_p016_b028"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 118.92,
+      "end": 139.42,
+      "ids": [
+       "vincent_p016_b029",
+       "vincent_p016_b030",
+       "vincent_p016_b031",
+       "vincent_p016_b032",
+       "vincent_p016_b033"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 139.42,
+      "end": 150.31,
+      "ids": [
+       "vincent_p016_b034",
+       "vincent_p016_b035",
+       "vincent_p016_b036"
+      ],
+      "chars": 57
+     }
+    ]
+   }
+  },
+  "17": {
+   "orig": {
+    "dur": 132.48,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 15.38,
+      "ids": [
+       "vincent_p017_b001",
+       "vincent_p017_b002",
+       "vincent_p017_b003",
+       "vincent_p017_b004"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 15.38,
+      "end": 34.25,
+      "ids": [
+       "vincent_p017_b005",
+       "vincent_p017_b006",
+       "vincent_p017_b007",
+       "vincent_p017_b008"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 34.25,
+      "end": 71.45,
+      "ids": [
+       "vincent_p017_b009",
+       "vincent_p017_b010",
+       "vincent_p017_b011",
+       "vincent_p017_b012",
+       "vincent_p017_b013",
+       "vincent_p017_b014",
+       "vincent_p017_b015"
+      ],
+      "chars": 196
+     },
+     {
+      "start": 71.45,
+      "end": 85.06,
+      "ids": [
+       "vincent_p017_b016",
+       "vincent_p017_b017",
+       "vincent_p017_b018"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 85.06,
+      "end": 115.22,
+      "ids": [
+       "vincent_p017_b019",
+       "vincent_p017_b020",
+       "vincent_p017_b021",
+       "vincent_p017_b022",
+       "vincent_p017_b023",
+       "vincent_p017_b024"
+      ],
+      "chars": 164
+     },
+     {
+      "start": 115.22,
+      "end": 132.48,
+      "ids": [
+       "vincent_p017_b025",
+       "vincent_p017_b026",
+       "vincent_p017_b027"
+      ],
+      "chars": 90
+     }
+    ]
+   },
+   "plain": {
+    "dur": 106.73,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.62,
+      "ids": [
+       "vincent_p017_b001",
+       "vincent_p017_b002",
+       "vincent_p017_b003",
+       "vincent_p017_b004"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 17.62,
+      "end": 40.61,
+      "ids": [
+       "vincent_p017_b005",
+       "vincent_p017_b006",
+       "vincent_p017_b007",
+       "vincent_p017_b008",
+       "vincent_p017_b009",
+       "vincent_p017_b010"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 40.61,
+      "end": 59.81,
+      "ids": [
+       "vincent_p017_b011",
+       "vincent_p017_b012",
+       "vincent_p017_b013",
+       "vincent_p017_b014",
+       "vincent_p017_b015"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 59.81,
+      "end": 77.76,
+      "ids": [
+       "vincent_p017_b016",
+       "vincent_p017_b017",
+       "vincent_p017_b018",
+       "vincent_p017_b019",
+       "vincent_p017_b020"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 77.76,
+      "end": 98.52,
+      "ids": [
+       "vincent_p017_b021",
+       "vincent_p017_b022",
+       "vincent_p017_b023",
+       "vincent_p017_b024",
+       "vincent_p017_b025"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 98.52,
+      "end": 106.73,
+      "ids": [
+       "vincent_p017_b026",
+       "vincent_p017_b027"
+      ],
+      "chars": 35
+     }
+    ]
+   }
+  },
+  "18": {
+   "orig": {
+    "dur": 193.66,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 47.04,
+      "ids": [
+       "vincent_p018_b001",
+       "vincent_p018_b002",
+       "vincent_p018_b003",
+       "vincent_p018_b004",
+       "vincent_p018_b005",
+       "vincent_p018_b006",
+       "vincent_p018_b007",
+       "vincent_p018_b008",
+       "vincent_p018_b009"
+      ],
+      "chars": 235
+     },
+     {
+      "start": 47.04,
+      "end": 65.59,
+      "ids": [
+       "vincent_p018_b010",
+       "vincent_p018_b011",
+       "vincent_p018_b012",
+       "vincent_p018_b013"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 65.59,
+      "end": 86.66,
+      "ids": [
+       "vincent_p018_b014",
+       "vincent_p018_b015",
+       "vincent_p018_b016",
+       "vincent_p018_b017"
+      ],
+      "chars": 114
+     },
+     {
+      "start": 86.66,
+      "end": 109.08,
+      "ids": [
+       "vincent_p018_b018",
+       "vincent_p018_b019",
+       "vincent_p018_b020",
+       "vincent_p018_b021"
+      ],
+      "chars": 109
+     },
+     {
+      "start": 109.08,
+      "end": 175.49,
+      "ids": [
+       "vincent_p018_b022",
+       "vincent_p018_b023",
+       "vincent_p018_b024",
+       "vincent_p018_b025",
+       "vincent_p018_b026",
+       "vincent_p018_b027",
+       "vincent_p018_b028",
+       "vincent_p018_b029",
+       "vincent_p018_b030",
+       "vincent_p018_b031",
+       "vincent_p018_b032",
+       "vincent_p018_b033",
+       "vincent_p018_b034"
+      ],
+      "chars": 347
+     },
+     {
+      "start": 175.49,
+      "end": 191.06,
+      "ids": [
+       "vincent_p018_b035",
+       "vincent_p018_b036",
+       "vincent_p018_b037"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 191.06,
+      "end": 193.66,
+      "ids": [
+       "vincent_p018_b038"
+      ],
+      "chars": 8
+     }
+    ]
+   },
+   "plain": {
+    "dur": 139.66,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.38,
+      "ids": [
+       "vincent_p018_b001",
+       "vincent_p018_b002",
+       "vincent_p018_b003",
+       "vincent_p018_b004",
+       "vincent_p018_b005"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 21.38,
+      "end": 39.65,
+      "ids": [
+       "vincent_p018_b006",
+       "vincent_p018_b007",
+       "vincent_p018_b008",
+       "vincent_p018_b009",
+       "vincent_p018_b010"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 39.65,
+      "end": 58.9,
+      "ids": [
+       "vincent_p018_b011",
+       "vincent_p018_b012",
+       "vincent_p018_b013",
+       "vincent_p018_b014",
+       "vincent_p018_b015"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 58.9,
+      "end": 77.9,
+      "ids": [
+       "vincent_p018_b016",
+       "vincent_p018_b017",
+       "vincent_p018_b018",
+       "vincent_p018_b019",
+       "vincent_p018_b020"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 77.9,
+      "end": 96.36,
+      "ids": [
+       "vincent_p018_b021",
+       "vincent_p018_b023",
+       "vincent_p018_b024",
+       "vincent_p018_b025",
+       "vincent_p018_b026"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 96.36,
+      "end": 112.34,
+      "ids": [
+       "vincent_p018_b027",
+       "vincent_p018_b028",
+       "vincent_p018_b029",
+       "vincent_p018_b030"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 112.34,
+      "end": 132.74,
+      "ids": [
+       "vincent_p018_b031",
+       "vincent_p018_b032",
+       "vincent_p018_b033",
+       "vincent_p018_b034",
+       "vincent_p018_b035"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 132.74,
+      "end": 139.66,
+      "ids": [
+       "vincent_p018_b036",
+       "vincent_p018_b037"
+      ],
+      "chars": 31
+     }
+    ]
+   }
+  },
+  "19": {
+   "orig": {
+    "dur": 176.76,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 28.3,
+      "ids": [
+       "vincent_p019_b001",
+       "vincent_p019_b002",
+       "vincent_p019_b003",
+       "vincent_p019_b004",
+       "vincent_p019_b006",
+       "vincent_p019_b007"
+      ],
+      "chars": 143
+     },
+     {
+      "start": 28.3,
+      "end": 51.07,
+      "ids": [
+       "vincent_p019_b008",
+       "vincent_p019_b009",
+       "vincent_p019_b010",
+       "vincent_p019_b011",
+       "vincent_p019_b012"
+      ],
+      "chars": 108
+     },
+     {
+      "start": 51.07,
+      "end": 83.95,
+      "ids": [
+       "vincent_p019_b013",
+       "vincent_p019_b014",
+       "vincent_p019_b015",
+       "vincent_p019_b016",
+       "vincent_p019_b017",
+       "vincent_p019_b018",
+       "vincent_p019_b019",
+       "vincent_p019_b020"
+      ],
+      "chars": 188
+     },
+     {
+      "start": 83.95,
+      "end": 103.32,
+      "ids": [
+       "vincent_p019_b021",
+       "vincent_p019_b022",
+       "vincent_p019_b023",
+       "vincent_p019_b024",
+       "vincent_p019_b025"
+      ],
+      "chars": 106
+     },
+     {
+      "start": 103.32,
+      "end": 130.63,
+      "ids": [
+       "vincent_p019_b026",
+       "vincent_p019_b027",
+       "vincent_p019_b028",
+       "vincent_p019_b029",
+       "vincent_p019_b030",
+       "vincent_p019_b031",
+       "vincent_p019_b032"
+      ],
+      "chars": 153
+     },
+     {
+      "start": 130.63,
+      "end": 176.76,
+      "ids": [
+       "vincent_p019_b033",
+       "vincent_p019_b034",
+       "vincent_p019_b035",
+       "vincent_p019_b036",
+       "vincent_p019_b037",
+       "vincent_p019_b038",
+       "vincent_p019_b039",
+       "vincent_p019_b040",
+       "vincent_p019_b041"
+      ],
+      "chars": 223
+     }
+    ]
+   },
+   "plain": {
+    "dur": 134.42,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.93,
+      "ids": [
+       "vincent_p019_b001",
+       "vincent_p019_b002",
+       "vincent_p019_b003",
+       "vincent_p019_b004",
+       "vincent_p019_b006"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 17.93,
+      "end": 37.13,
+      "ids": [
+       "vincent_p019_b007",
+       "vincent_p019_b008",
+       "vincent_p019_b009",
+       "vincent_p019_b010",
+       "vincent_p019_b011",
+       "vincent_p019_b012"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 37.13,
+      "end": 52.99,
+      "ids": [
+       "vincent_p019_b014",
+       "vincent_p019_b015",
+       "vincent_p019_b016",
+       "vincent_p019_b017"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 52.99,
+      "end": 72.89,
+      "ids": [
+       "vincent_p019_b018",
+       "vincent_p019_b019",
+       "vincent_p019_b020",
+       "vincent_p019_b021",
+       "vincent_p019_b022",
+       "vincent_p019_b023"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 72.89,
+      "end": 91.51,
+      "ids": [
+       "vincent_p019_b024",
+       "vincent_p019_b025",
+       "vincent_p019_b026",
+       "vincent_p019_b027",
+       "vincent_p019_b028"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 91.51,
+      "end": 111.72,
+      "ids": [
+       "vincent_p019_b029",
+       "vincent_p019_b030",
+       "vincent_p019_b031",
+       "vincent_p019_b032",
+       "vincent_p019_b033",
+       "vincent_p019_b034"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 111.72,
+      "end": 130.13,
+      "ids": [
+       "vincent_p019_b035",
+       "vincent_p019_b036",
+       "vincent_p019_b037",
+       "vincent_p019_b038",
+       "vincent_p019_b039",
+       "vincent_p019_b040"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 130.13,
+      "end": 134.42,
+      "ids": [
+       "vincent_p019_b041"
+      ],
+      "chars": 16
+     }
+    ]
+   }
+  },
+  "20": {
+   "orig": {
+    "dur": 124.01,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 26.93,
+      "ids": [
+       "vincent_p020_b001",
+       "vincent_p020_b002",
+       "vincent_p020_b003",
+       "vincent_p020_b004",
+       "vincent_p020_b005",
+       "vincent_p020_b006"
+      ],
+      "chars": 133
+     },
+     {
+      "start": 26.93,
+      "end": 70.94,
+      "ids": [
+       "vincent_p020_b007",
+       "vincent_p020_b008",
+       "vincent_p020_b009",
+       "vincent_p020_b010",
+       "vincent_p020_b011",
+       "vincent_p020_b012",
+       "vincent_p020_b013",
+       "vincent_p020_b014",
+       "vincent_p020_b015",
+       "vincent_p020_b016"
+      ],
+      "chars": 259
+     },
+     {
+      "start": 70.94,
+      "end": 91.42,
+      "ids": [
+       "vincent_p020_b017",
+       "vincent_p020_b018",
+       "vincent_p020_b019",
+       "vincent_p020_b020"
+      ],
+      "chars": 115
+     },
+     {
+      "start": 91.42,
+      "end": 124.01,
+      "ids": [
+       "vincent_p020_b021",
+       "vincent_p020_b022",
+       "vincent_p020_b023",
+       "vincent_p020_b024",
+       "vincent_p020_b025",
+       "vincent_p020_b026",
+       "vincent_p020_b027",
+       "vincent_p020_b028",
+       "vincent_p020_b029",
+       "vincent_p020_b030",
+       "vincent_p020_b031"
+      ],
+      "chars": 208
+     }
+    ]
+   },
+   "plain": {
+    "dur": 94.56,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.62,
+      "ids": [
+       "vincent_p020_b001",
+       "vincent_p020_b002",
+       "vincent_p020_b003",
+       "vincent_p020_b004",
+       "vincent_p020_b005",
+       "vincent_p020_b006"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 18.62,
+      "end": 39.46,
+      "ids": [
+       "vincent_p020_b008",
+       "vincent_p020_b009",
+       "vincent_p020_b010",
+       "vincent_p020_b011",
+       "vincent_p020_b012"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 39.46,
+      "end": 57.77,
+      "ids": [
+       "vincent_p020_b013",
+       "vincent_p020_b015",
+       "vincent_p020_b016",
+       "vincent_p020_b017",
+       "vincent_p020_b018",
+       "vincent_p020_b019"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 57.77,
+      "end": 76.01,
+      "ids": [
+       "vincent_p020_b020",
+       "vincent_p020_b021",
+       "vincent_p020_b022",
+       "vincent_p020_b023",
+       "vincent_p020_b024",
+       "vincent_p020_b025"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 76.01,
+      "end": 91.22,
+      "ids": [
+       "vincent_p020_b026",
+       "vincent_p020_b027",
+       "vincent_p020_b028",
+       "vincent_p020_b029",
+       "vincent_p020_b030"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 91.22,
+      "end": 94.56,
+      "ids": [
+       "vincent_p020_b031"
+      ],
+      "chars": 15
+     }
+    ]
+   }
+  },
+  "21": {
+   "orig": {
+    "dur": 125.88,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.82,
+      "ids": [
+       "vincent_p021_b001",
+       "vincent_p021_b002",
+       "vincent_p021_b003",
+       "vincent_p021_b004",
+       "vincent_p021_b005",
+       "vincent_p021_b006",
+       "vincent_p021_b007"
+      ],
+      "chars": 125
+     },
+     {
+      "start": 21.82,
+      "end": 36.65,
+      "ids": [
+       "vincent_p021_b008",
+       "vincent_p021_b009",
+       "vincent_p021_b010",
+       "vincent_p021_b011"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 36.65,
+      "end": 56.04,
+      "ids": [
+       "vincent_p021_b012",
+       "vincent_p021_b013",
+       "vincent_p021_b014",
+       "vincent_p021_b015"
+      ],
+      "chars": 102
+     },
+     {
+      "start": 56.04,
+      "end": 80.59,
+      "ids": [
+       "vincent_p021_b016",
+       "vincent_p021_b017",
+       "vincent_p021_b018",
+       "vincent_p021_b019",
+       "vincent_p021_b020"
+      ],
+      "chars": 125
+     },
+     {
+      "start": 80.59,
+      "end": 95.4,
+      "ids": [
+       "vincent_p021_b021",
+       "vincent_p021_b022",
+       "vincent_p021_b023",
+       "vincent_p021_b024"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 95.4,
+      "end": 125.88,
+      "ids": [
+       "vincent_p021_b025",
+       "vincent_p021_b026",
+       "vincent_p021_b027",
+       "vincent_p021_b028",
+       "vincent_p021_b029",
+       "vincent_p021_b030",
+       "vincent_p021_b031",
+       "vincent_p021_b032"
+      ],
+      "chars": 196
+     }
+    ]
+   },
+   "plain": {
+    "dur": 100.51,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.74,
+      "ids": [
+       "vincent_p021_b001",
+       "vincent_p021_b002",
+       "vincent_p021_b003",
+       "vincent_p021_b004",
+       "vincent_p021_b005",
+       "vincent_p021_b006"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 18.74,
+      "end": 38.76,
+      "ids": [
+       "vincent_p021_b007",
+       "vincent_p021_b008",
+       "vincent_p021_b009",
+       "vincent_p021_b010",
+       "vincent_p021_b011",
+       "vincent_p021_b012"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 38.76,
+      "end": 57.19,
+      "ids": [
+       "vincent_p021_b013",
+       "vincent_p021_b014",
+       "vincent_p021_b015",
+       "vincent_p021_b016",
+       "vincent_p021_b017",
+       "vincent_p021_b018"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 57.19,
+      "end": 76.44,
+      "ids": [
+       "vincent_p021_b019",
+       "vincent_p021_b020",
+       "vincent_p021_b021",
+       "vincent_p021_b022",
+       "vincent_p021_b023",
+       "vincent_p021_b024"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 76.44,
+      "end": 97.01,
+      "ids": [
+       "vincent_p021_b026",
+       "vincent_p021_b027",
+       "vincent_p021_b028",
+       "vincent_p021_b029",
+       "vincent_p021_b030",
+       "vincent_p021_b031"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 97.01,
+      "end": 100.51,
+      "ids": [
+       "vincent_p021_b032"
+      ],
+      "chars": 14
+     }
+    ]
+   }
+  },
+  "22": {
+   "orig": {
+    "dur": 189.74,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 35.35,
+      "ids": [
+       "vincent_p022_b001",
+       "vincent_p022_b002",
+       "vincent_p022_b003",
+       "vincent_p022_b004",
+       "vincent_p022_b005",
+       "vincent_p022_b006",
+       "vincent_p022_b007",
+       "vincent_p022_b008"
+      ],
+      "chars": 192
+     },
+     {
+      "start": 35.35,
+      "end": 80.59,
+      "ids": [
+       "vincent_p022_b009",
+       "vincent_p022_b010",
+       "vincent_p022_b011",
+       "vincent_p022_b012",
+       "vincent_p022_b013",
+       "vincent_p022_b014",
+       "vincent_p022_b015",
+       "vincent_p022_b016",
+       "vincent_p022_b017",
+       "vincent_p022_b018"
+      ],
+      "chars": 238
+     },
+     {
+      "start": 80.59,
+      "end": 100.51,
+      "ids": [
+       "vincent_p022_b019",
+       "vincent_p022_b020",
+       "vincent_p022_b021",
+       "vincent_p022_b022"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 100.51,
+      "end": 116.54,
+      "ids": [
+       "vincent_p022_b023",
+       "vincent_p022_b024",
+       "vincent_p022_b025"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 116.54,
+      "end": 137.21,
+      "ids": [
+       "vincent_p022_b026",
+       "vincent_p022_b027",
+       "vincent_p022_b028",
+       "vincent_p022_b029"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 137.21,
+      "end": 167.4,
+      "ids": [
+       "vincent_p022_b030",
+       "vincent_p022_b031",
+       "vincent_p022_b032",
+       "vincent_p022_b033",
+       "vincent_p022_b034",
+       "vincent_p022_b035"
+      ],
+      "chars": 145
+     },
+     {
+      "start": 167.4,
+      "end": 189.74,
+      "ids": [
+       "vincent_p022_b036",
+       "vincent_p022_b037",
+       "vincent_p022_b038",
+       "vincent_p022_b039"
+      ],
+      "chars": 98
+     }
+    ]
+   },
+   "plain": {
+    "dur": 128.38,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 16.66,
+      "ids": [
+       "vincent_p022_b001",
+       "vincent_p022_b002",
+       "vincent_p022_b003",
+       "vincent_p022_b004",
+       "vincent_p022_b005"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 16.66,
+      "end": 34.85,
+      "ids": [
+       "vincent_p022_b006",
+       "vincent_p022_b007",
+       "vincent_p022_b008",
+       "vincent_p022_b009",
+       "vincent_p022_b010"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 34.85,
+      "end": 53.62,
+      "ids": [
+       "vincent_p022_b011",
+       "vincent_p022_b012",
+       "vincent_p022_b013",
+       "vincent_p022_b014",
+       "vincent_p022_b015",
+       "vincent_p022_b016"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 53.62,
+      "end": 74.52,
+      "ids": [
+       "vincent_p022_b017",
+       "vincent_p022_b018",
+       "vincent_p022_b019",
+       "vincent_p022_b020",
+       "vincent_p022_b021",
+       "vincent_p022_b022",
+       "vincent_p022_b023"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 74.52,
+      "end": 94.34,
+      "ids": [
+       "vincent_p022_b024",
+       "vincent_p022_b025",
+       "vincent_p022_b026",
+       "vincent_p022_b027",
+       "vincent_p022_b028",
+       "vincent_p022_b029"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 94.34,
+      "end": 116.76,
+      "ids": [
+       "vincent_p022_b030",
+       "vincent_p022_b031",
+       "vincent_p022_b032",
+       "vincent_p022_b033",
+       "vincent_p022_b034",
+       "vincent_p022_b035",
+       "vincent_p022_b036"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 116.76,
+      "end": 128.38,
+      "ids": [
+       "vincent_p022_b037",
+       "vincent_p022_b038",
+       "vincent_p022_b039"
+      ],
+      "chars": 48
+     }
+    ]
+   }
+  },
+  "23": {
+   "orig": {
+    "dur": 151.66,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 20.98,
+      "ids": [
+       "vincent_p023_b001",
+       "vincent_p023_b002",
+       "vincent_p023_b003",
+       "vincent_p023_b004",
+       "vincent_p023_b005"
+      ],
+      "chars": 114
+     },
+     {
+      "start": 20.98,
+      "end": 55.99,
+      "ids": [
+       "vincent_p023_b006",
+       "vincent_p023_b007",
+       "vincent_p023_b008",
+       "vincent_p023_b009",
+       "vincent_p023_b010",
+       "vincent_p023_b011",
+       "vincent_p023_b012",
+       "vincent_p023_b013",
+       "vincent_p023_b014"
+      ],
+      "chars": 228
+     },
+     {
+      "start": 55.99,
+      "end": 90.38,
+      "ids": [
+       "vincent_p023_b015",
+       "vincent_p023_b016",
+       "vincent_p023_b017",
+       "vincent_p023_b018",
+       "vincent_p023_b019",
+       "vincent_p023_b020",
+       "vincent_p023_b021",
+       "vincent_p023_b022"
+      ],
+      "chars": 172
+     },
+     {
+      "start": 90.38,
+      "end": 119.02,
+      "ids": [
+       "vincent_p023_b023",
+       "vincent_p023_b024",
+       "vincent_p023_b025",
+       "vincent_p023_b026",
+       "vincent_p023_b027",
+       "vincent_p023_b028"
+      ],
+      "chars": 142
+     },
+     {
+      "start": 119.02,
+      "end": 136.2,
+      "ids": [
+       "vincent_p023_b029",
+       "vincent_p023_b030",
+       "vincent_p023_b031",
+       "vincent_p023_b032",
+       "vincent_p023_b033"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 136.2,
+      "end": 151.66,
+      "ids": [
+       "vincent_p023_b034",
+       "vincent_p023_b035",
+       "vincent_p023_b036"
+      ],
+      "chars": 77
+     }
+    ]
+   },
+   "plain": {
+    "dur": 103.7,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 20.59,
+      "ids": [
+       "vincent_p023_b001",
+       "vincent_p023_b002",
+       "vincent_p023_b003",
+       "vincent_p023_b004",
+       "vincent_p023_b005",
+       "vincent_p023_b007",
+       "vincent_p023_b008"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 20.59,
+      "end": 37.03,
+      "ids": [
+       "vincent_p023_b009",
+       "vincent_p023_b010",
+       "vincent_p023_b011",
+       "vincent_p023_b012",
+       "vincent_p023_b013"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 37.03,
+      "end": 57.29,
+      "ids": [
+       "vincent_p023_b014",
+       "vincent_p023_b015",
+       "vincent_p023_b016",
+       "vincent_p023_b017",
+       "vincent_p023_b018",
+       "vincent_p023_b019",
+       "vincent_p023_b020"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 57.29,
+      "end": 78.1,
+      "ids": [
+       "vincent_p023_b021",
+       "vincent_p023_b022",
+       "vincent_p023_b023",
+       "vincent_p023_b024",
+       "vincent_p023_b025",
+       "vincent_p023_b026",
+       "vincent_p023_b027"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 78.1,
+      "end": 99.55,
+      "ids": [
+       "vincent_p023_b028",
+       "vincent_p023_b030",
+       "vincent_p023_b031",
+       "vincent_p023_b032",
+       "vincent_p023_b033",
+       "vincent_p023_b034",
+       "vincent_p023_b035"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 99.55,
+      "end": 103.7,
+      "ids": [
+       "vincent_p023_b036"
+      ],
+      "chars": 18
+     }
+    ]
+   }
+  },
+  "24": {
+   "orig": {
+    "dur": 151.78,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.97,
+      "ids": [
+       "vincent_p024_b001",
+       "vincent_p024_b002",
+       "vincent_p024_b003",
+       "vincent_p024_b004"
+      ],
+      "chars": 106
+     },
+     {
+      "start": 19.97,
+      "end": 69.79,
+      "ids": [
+       "vincent_p024_b005",
+       "vincent_p024_b006",
+       "vincent_p024_b007",
+       "vincent_p024_b008",
+       "vincent_p024_b009",
+       "vincent_p024_b010",
+       "vincent_p024_b011",
+       "vincent_p024_b012",
+       "vincent_p024_b013",
+       "vincent_p024_b014",
+       "vincent_p024_b015"
+      ],
+      "chars": 239
+     },
+     {
+      "start": 69.79,
+      "end": 90.14,
+      "ids": [
+       "vincent_p024_b016",
+       "vincent_p024_b017",
+       "vincent_p024_b018",
+       "vincent_p024_b019",
+       "vincent_p024_b020"
+      ],
+      "chars": 120
+     },
+     {
+      "start": 90.14,
+      "end": 105.74,
+      "ids": [
+       "vincent_p024_b021",
+       "vincent_p024_b022",
+       "vincent_p024_b023"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 105.74,
+      "end": 126.12,
+      "ids": [
+       "vincent_p024_b024",
+       "vincent_p024_b025",
+       "vincent_p024_b026",
+       "vincent_p024_b027",
+       "vincent_p024_b028",
+       "vincent_p024_b029"
+      ],
+      "chars": 157
+     },
+     {
+      "start": 126.12,
+      "end": 145.13,
+      "ids": [
+       "vincent_p024_b030",
+       "vincent_p024_b031",
+       "vincent_p024_b032",
+       "vincent_p024_b033"
+      ],
+      "chars": 144
+     },
+     {
+      "start": 145.13,
+      "end": 151.78,
+      "ids": [
+       "vincent_p024_b034",
+       "vincent_p024_b035"
+      ],
+      "chars": 32
+     }
+    ]
+   },
+   "plain": {
+    "dur": 113.23,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 20.42,
+      "ids": [
+       "vincent_p024_b001",
+       "vincent_p024_b002",
+       "vincent_p024_b003",
+       "vincent_p024_b004",
+       "vincent_p024_b005",
+       "vincent_p024_b006"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 20.42,
+      "end": 40.56,
+      "ids": [
+       "vincent_p024_b007",
+       "vincent_p024_b008",
+       "vincent_p024_b009",
+       "vincent_p024_b010",
+       "vincent_p024_b011",
+       "vincent_p024_b012"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 40.56,
+      "end": 60.38,
+      "ids": [
+       "vincent_p024_b013",
+       "vincent_p024_b014",
+       "vincent_p024_b015",
+       "vincent_p024_b016",
+       "vincent_p024_b017",
+       "vincent_p024_b018"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 60.38,
+      "end": 82.32,
+      "ids": [
+       "vincent_p024_b019",
+       "vincent_p024_b020",
+       "vincent_p024_b021",
+       "vincent_p024_b022",
+       "vincent_p024_b023",
+       "vincent_p024_b025",
+       "vincent_p024_b026"
+      ],
+      "chars": 105
+     },
+     {
+      "start": 82.32,
+      "end": 102.14,
+      "ids": [
+       "vincent_p024_b027",
+       "vincent_p024_b028",
+       "vincent_p024_b029",
+       "vincent_p024_b030",
+       "vincent_p024_b031"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 102.14,
+      "end": 113.23,
+      "ids": [
+       "vincent_p024_b032",
+       "vincent_p024_b033",
+       "vincent_p024_b034",
+       "vincent_p024_b035"
+      ],
+      "chars": 57
+     }
+    ]
+   }
+  },
+  "25": {
+   "orig": {
+    "dur": 158.16,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 29.93,
+      "ids": [
+       "vincent_p025_b001",
+       "vincent_p025_b002",
+       "vincent_p025_b003",
+       "vincent_p025_b004",
+       "vincent_p025_b005",
+       "vincent_p025_b006",
+       "vincent_p025_b007"
+      ],
+      "chars": 186
+     },
+     {
+      "start": 29.93,
+      "end": 46.34,
+      "ids": [
+       "vincent_p025_b008",
+       "vincent_p025_b009",
+       "vincent_p025_b010"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 46.34,
+      "end": 61.49,
+      "ids": [
+       "vincent_p025_b011",
+       "vincent_p025_b012",
+       "vincent_p025_b013"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 61.49,
+      "end": 107.02,
+      "ids": [
+       "vincent_p025_b014",
+       "vincent_p025_b015",
+       "vincent_p025_b016",
+       "vincent_p025_b017",
+       "vincent_p025_b018",
+       "vincent_p025_b019",
+       "vincent_p025_b020",
+       "vincent_p025_b021",
+       "vincent_p025_b022"
+      ],
+      "chars": 256
+     },
+     {
+      "start": 107.02,
+      "end": 126.58,
+      "ids": [
+       "vincent_p025_b023",
+       "vincent_p025_b024",
+       "vincent_p025_b025",
+       "vincent_p025_b026",
+       "vincent_p025_b027"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 126.58,
+      "end": 149.95,
+      "ids": [
+       "vincent_p025_b028",
+       "vincent_p025_b029",
+       "vincent_p025_b030",
+       "vincent_p025_b031",
+       "vincent_p025_b032"
+      ],
+      "chars": 116
+     },
+     {
+      "start": 149.95,
+      "end": 158.16,
+      "ids": [
+       "vincent_p025_b033",
+       "vincent_p025_b034",
+       "vincent_p025_b035"
+      ],
+      "chars": 38
+     }
+    ]
+   },
+   "plain": {
+    "dur": 137.83,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 16.32,
+      "ids": [
+       "vincent_p025_b002",
+       "vincent_p025_b003",
+       "vincent_p025_b004"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 16.32,
+      "end": 33.46,
+      "ids": [
+       "vincent_p025_b005",
+       "vincent_p025_b006",
+       "vincent_p025_b007",
+       "vincent_p025_b008"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 33.46,
+      "end": 49.99,
+      "ids": [
+       "vincent_p025_b009",
+       "vincent_p025_b010",
+       "vincent_p025_b011",
+       "vincent_p025_b012"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 49.99,
+      "end": 66.05,
+      "ids": [
+       "vincent_p025_b013",
+       "vincent_p025_b014",
+       "vincent_p025_b015",
+       "vincent_p025_b016"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 66.05,
+      "end": 80.74,
+      "ids": [
+       "vincent_p025_b017",
+       "vincent_p025_b018",
+       "vincent_p025_b019"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 80.74,
+      "end": 97.7,
+      "ids": [
+       "vincent_p025_b020",
+       "vincent_p025_b021",
+       "vincent_p025_b022",
+       "vincent_p025_b023"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 97.7,
+      "end": 121.66,
+      "ids": [
+       "vincent_p025_b024",
+       "vincent_p025_b025",
+       "vincent_p025_b026",
+       "vincent_p025_b027",
+       "vincent_p025_b028",
+       "vincent_p025_b029"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 121.66,
+      "end": 137.83,
+      "ids": [
+       "vincent_p025_b030",
+       "vincent_p025_b031",
+       "vincent_p025_b032",
+       "vincent_p025_b034",
+       "vincent_p025_b035"
+      ],
+      "chars": 66
+     }
+    ]
+   }
+  },
+  "26": {
+   "orig": {
+    "dur": 141.74,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 34.75,
+      "ids": [
+       "vincent_p026_b001",
+       "vincent_p026_b002",
+       "vincent_p026_b003",
+       "vincent_p026_b004",
+       "vincent_p026_b005",
+       "vincent_p026_b006",
+       "vincent_p026_b007",
+       "vincent_p026_b008"
+      ],
+      "chars": 177
+     },
+     {
+      "start": 34.75,
+      "end": 55.42,
+      "ids": [
+       "vincent_p026_b009",
+       "vincent_p026_b010",
+       "vincent_p026_b011",
+       "vincent_p026_b012",
+       "vincent_p026_b013"
+      ],
+      "chars": 112
+     },
+     {
+      "start": 55.42,
+      "end": 85.73,
+      "ids": [
+       "vincent_p026_b014",
+       "vincent_p026_b015",
+       "vincent_p026_b016",
+       "vincent_p026_b017",
+       "vincent_p026_b018",
+       "vincent_p026_b019",
+       "vincent_p026_b020"
+      ],
+      "chars": 192
+     },
+     {
+      "start": 85.73,
+      "end": 120.62,
+      "ids": [
+       "vincent_p026_b021",
+       "vincent_p026_b022",
+       "vincent_p026_b023",
+       "vincent_p026_b024",
+       "vincent_p026_b025",
+       "vincent_p026_b026",
+       "vincent_p026_b027",
+       "vincent_p026_b028",
+       "vincent_p026_b029"
+      ],
+      "chars": 176
+     },
+     {
+      "start": 120.62,
+      "end": 139.63,
+      "ids": [
+       "vincent_p026_b030",
+       "vincent_p026_b031",
+       "vincent_p026_b032",
+       "vincent_p026_b033"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 139.63,
+      "end": 141.74,
+      "ids": [
+       "vincent_p026_b034"
+      ],
+      "chars": 6
+     }
+    ]
+   },
+   "plain": {
+    "dur": 128.83,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.17,
+      "ids": [
+       "vincent_p026_b001",
+       "vincent_p026_b002",
+       "vincent_p026_b003",
+       "vincent_p026_b004",
+       "vincent_p026_b006"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 21.17,
+      "end": 38.95,
+      "ids": [
+       "vincent_p026_b007",
+       "vincent_p026_b008",
+       "vincent_p026_b009",
+       "vincent_p026_b010"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 38.95,
+      "end": 56.69,
+      "ids": [
+       "vincent_p026_b011",
+       "vincent_p026_b012",
+       "vincent_p026_b013",
+       "vincent_p026_b014",
+       "vincent_p026_b015"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 56.69,
+      "end": 78.07,
+      "ids": [
+       "vincent_p026_b016",
+       "vincent_p026_b017",
+       "vincent_p026_b018",
+       "vincent_p026_b019"
+      ],
+      "chars": 125
+     },
+     {
+      "start": 78.07,
+      "end": 96.77,
+      "ids": [
+       "vincent_p026_b020",
+       "vincent_p026_b021",
+       "vincent_p026_b022",
+       "vincent_p026_b023",
+       "vincent_p026_b024",
+       "vincent_p026_b025"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 96.77,
+      "end": 115.8,
+      "ids": [
+       "vincent_p026_b026",
+       "vincent_p026_b027",
+       "vincent_p026_b028",
+       "vincent_p026_b029",
+       "vincent_p026_b030"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 115.8,
+      "end": 128.83,
+      "ids": [
+       "vincent_p026_b031",
+       "vincent_p026_b032",
+       "vincent_p026_b033",
+       "vincent_p026_b034"
+      ],
+      "chars": 67
+     }
+    ]
+   }
+  },
+  "27": {
+   "orig": {
+    "dur": 187.73,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 33.6,
+      "ids": [
+       "vincent_p027_b001",
+       "vincent_p027_b002",
+       "vincent_p027_b003",
+       "vincent_p027_b004",
+       "vincent_p027_b005",
+       "vincent_p027_b006",
+       "vincent_p027_b007",
+       "vincent_p027_b008"
+      ],
+      "chars": 167
+     },
+     {
+      "start": 33.6,
+      "end": 61.32,
+      "ids": [
+       "vincent_p027_b009",
+       "vincent_p027_b010",
+       "vincent_p027_b011",
+       "vincent_p027_b012",
+       "vincent_p027_b013"
+      ],
+      "chars": 173
+     },
+     {
+      "start": 61.32,
+      "end": 90.07,
+      "ids": [
+       "vincent_p027_b014",
+       "vincent_p027_b015",
+       "vincent_p027_b016",
+       "vincent_p027_b017",
+       "vincent_p027_b018",
+       "vincent_p027_b019"
+      ],
+      "chars": 165
+     },
+     {
+      "start": 90.07,
+      "end": 115.78,
+      "ids": [
+       "vincent_p027_b020",
+       "vincent_p027_b021",
+       "vincent_p027_b022",
+       "vincent_p027_b023",
+       "vincent_p027_b024"
+      ],
+      "chars": 148
+     },
+     {
+      "start": 115.78,
+      "end": 173.64,
+      "ids": [
+       "vincent_p027_b025",
+       "vincent_p027_b026",
+       "vincent_p027_b027",
+       "vincent_p027_b028",
+       "vincent_p027_b029",
+       "vincent_p027_b030",
+       "vincent_p027_b031",
+       "vincent_p027_b032",
+       "vincent_p027_b033",
+       "vincent_p027_b034",
+       "vincent_p027_b035"
+      ],
+      "chars": 336
+     },
+     {
+      "start": 173.64,
+      "end": 187.73,
+      "ids": [
+       "vincent_p027_b036",
+       "vincent_p027_b037"
+      ],
+      "chars": 97
+     }
+    ]
+   },
+   "plain": {
+    "dur": 124.37,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.65,
+      "ids": [
+       "vincent_p027_b001",
+       "vincent_p027_b002",
+       "vincent_p027_b003",
+       "vincent_p027_b004",
+       "vincent_p027_b005",
+       "vincent_p027_b006"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 21.65,
+      "end": 41.11,
+      "ids": [
+       "vincent_p027_b007",
+       "vincent_p027_b008",
+       "vincent_p027_b009",
+       "vincent_p027_b010",
+       "vincent_p027_b011",
+       "vincent_p027_b012"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 41.11,
+      "end": 60.84,
+      "ids": [
+       "vincent_p027_b013",
+       "vincent_p027_b014",
+       "vincent_p027_b015",
+       "vincent_p027_b016",
+       "vincent_p027_b017",
+       "vincent_p027_b018"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 60.84,
+      "end": 80.88,
+      "ids": [
+       "vincent_p027_b019",
+       "vincent_p027_b020",
+       "vincent_p027_b021",
+       "vincent_p027_b022",
+       "vincent_p027_b023",
+       "vincent_p027_b024",
+       "vincent_p027_b025"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 80.88,
+      "end": 102.82,
+      "ids": [
+       "vincent_p027_b026",
+       "vincent_p027_b027",
+       "vincent_p027_b028",
+       "vincent_p027_b029",
+       "vincent_p027_b030",
+       "vincent_p027_b031"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 102.82,
+      "end": 121.66,
+      "ids": [
+       "vincent_p027_b032",
+       "vincent_p027_b033",
+       "vincent_p027_b034",
+       "vincent_p027_b035",
+       "vincent_p027_b036"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 121.66,
+      "end": 124.37,
+      "ids": [
+       "vincent_p027_b037"
+      ],
+      "chars": 10
+     }
+    ]
+   }
+  },
+  "28": {
+   "orig": {
+    "dur": 142.99,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 44.95,
+      "ids": [
+       "vincent_p028_b001",
+       "vincent_p028_b002",
+       "vincent_p028_b003",
+       "vincent_p028_b004",
+       "vincent_p028_b005",
+       "vincent_p028_b006",
+       "vincent_p028_b007",
+       "vincent_p028_b009",
+       "vincent_p028_b010",
+       "vincent_p028_b011"
+      ],
+      "chars": 225
+     },
+     {
+      "start": 44.95,
+      "end": 67.06,
+      "ids": [
+       "vincent_p028_b012",
+       "vincent_p028_b013",
+       "vincent_p028_b014",
+       "vincent_p028_b015",
+       "vincent_p028_b016",
+       "vincent_p028_b017"
+      ],
+      "chars": 129
+     },
+     {
+      "start": 67.06,
+      "end": 94.1,
+      "ids": [
+       "vincent_p028_b018",
+       "vincent_p028_b019",
+       "vincent_p028_b020",
+       "vincent_p028_b021",
+       "vincent_p028_b022",
+       "vincent_p028_b023"
+      ],
+      "chars": 133
+     },
+     {
+      "start": 94.1,
+      "end": 116.35,
+      "ids": [
+       "vincent_p028_b024",
+       "vincent_p028_b025",
+       "vincent_p028_b026",
+       "vincent_p028_b027",
+       "vincent_p028_b028"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 116.35,
+      "end": 142.99,
+      "ids": [
+       "vincent_p028_b029",
+       "vincent_p028_b030",
+       "vincent_p028_b031",
+       "vincent_p028_b032",
+       "vincent_p028_b033",
+       "vincent_p028_b034",
+       "vincent_p028_b035"
+      ],
+      "chars": 136
+     }
+    ]
+   },
+   "plain": {
+    "dur": 119.38,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 20.52,
+      "ids": [
+       "vincent_p028_b001",
+       "vincent_p028_b002",
+       "vincent_p028_b003",
+       "vincent_p028_b004",
+       "vincent_p028_b005",
+       "vincent_p028_b006"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 20.52,
+      "end": 41.88,
+      "ids": [
+       "vincent_p028_b007",
+       "vincent_p028_b009",
+       "vincent_p028_b010",
+       "vincent_p028_b011",
+       "vincent_p028_b012"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 41.88,
+      "end": 57.55,
+      "ids": [
+       "vincent_p028_b013",
+       "vincent_p028_b014",
+       "vincent_p028_b015",
+       "vincent_p028_b016",
+       "vincent_p028_b017"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 57.55,
+      "end": 77.28,
+      "ids": [
+       "vincent_p028_b018",
+       "vincent_p028_b019",
+       "vincent_p028_b020",
+       "vincent_p028_b021",
+       "vincent_p028_b022",
+       "vincent_p028_b023"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 77.28,
+      "end": 97.42,
+      "ids": [
+       "vincent_p028_b024",
+       "vincent_p028_b025",
+       "vincent_p028_b026",
+       "vincent_p028_b027",
+       "vincent_p028_b028",
+       "vincent_p028_b029"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 97.42,
+      "end": 117.43,
+      "ids": [
+       "vincent_p028_b030",
+       "vincent_p028_b031",
+       "vincent_p028_b032",
+       "vincent_p028_b033",
+       "vincent_p028_b034"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 117.43,
+      "end": 119.38,
+      "ids": [
+       "vincent_p028_b035"
+      ],
+      "chars": 5
+     }
+    ]
+   }
+  },
+  "29": {
+   "orig": {
+    "dur": 170.04,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.01,
+      "ids": [
+       "vincent_p029_b001",
+       "vincent_p029_b002",
+       "vincent_p029_b003",
+       "vincent_p029_b004"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 19.01,
+      "end": 38.42,
+      "ids": [
+       "vincent_p029_b005",
+       "vincent_p029_b006",
+       "vincent_p029_b007",
+       "vincent_p029_b008",
+       "vincent_p029_b009"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 38.42,
+      "end": 66.19,
+      "ids": [
+       "vincent_p029_b010",
+       "vincent_p029_b011",
+       "vincent_p029_b012",
+       "vincent_p029_b013",
+       "vincent_p029_b014",
+       "vincent_p029_b015"
+      ],
+      "chars": 139
+     },
+     {
+      "start": 66.19,
+      "end": 91.03,
+      "ids": [
+       "vincent_p029_b016",
+       "vincent_p029_b017",
+       "vincent_p029_b018",
+       "vincent_p029_b019",
+       "vincent_p029_b020"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 91.03,
+      "end": 111.43,
+      "ids": [
+       "vincent_p029_b021",
+       "vincent_p029_b022",
+       "vincent_p029_b023",
+       "vincent_p029_b024",
+       "vincent_p029_b025"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 111.43,
+      "end": 130.25,
+      "ids": [
+       "vincent_p029_b026",
+       "vincent_p029_b027",
+       "vincent_p029_b028",
+       "vincent_p029_b029"
+      ],
+      "chars": 106
+     },
+     {
+      "start": 130.25,
+      "end": 146.18,
+      "ids": [
+       "vincent_p029_b030",
+       "vincent_p029_b031",
+       "vincent_p029_b032"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 146.18,
+      "end": 170.04,
+      "ids": [
+       "vincent_p029_b033",
+       "vincent_p029_b034",
+       "vincent_p029_b035",
+       "vincent_p029_b036"
+      ],
+      "chars": 130
+     }
+    ]
+   },
+   "plain": {
+    "dur": 126.48,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.59,
+      "ids": [
+       "vincent_p029_b001",
+       "vincent_p029_b002",
+       "vincent_p029_b003",
+       "vincent_p029_b004"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 14.59,
+      "end": 31.3,
+      "ids": [
+       "vincent_p029_b005",
+       "vincent_p029_b006",
+       "vincent_p029_b007",
+       "vincent_p029_b008",
+       "vincent_p029_b009"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 31.3,
+      "end": 51.14,
+      "ids": [
+       "vincent_p029_b010",
+       "vincent_p029_b011",
+       "vincent_p029_b012",
+       "vincent_p029_b013",
+       "vincent_p029_b014",
+       "vincent_p029_b015"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 51.14,
+      "end": 70.82,
+      "ids": [
+       "vincent_p029_b016",
+       "vincent_p029_b017",
+       "vincent_p029_b018",
+       "vincent_p029_b019",
+       "vincent_p029_b020"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 70.82,
+      "end": 93.14,
+      "ids": [
+       "vincent_p029_b021",
+       "vincent_p029_b022",
+       "vincent_p029_b023",
+       "vincent_p029_b024",
+       "vincent_p029_b025",
+       "vincent_p029_b026",
+       "vincent_p029_b027"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 93.14,
+      "end": 112.51,
+      "ids": [
+       "vincent_p029_b028",
+       "vincent_p029_b029",
+       "vincent_p029_b030",
+       "vincent_p029_b031",
+       "vincent_p029_b032"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 112.51,
+      "end": 126.48,
+      "ids": [
+       "vincent_p029_b033",
+       "vincent_p029_b034",
+       "vincent_p029_b035",
+       "vincent_p029_b036"
+      ],
+      "chars": 57
+     }
+    ]
+   }
+  },
+  "30": {
+   "orig": {
+    "dur": 162.12,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.02,
+      "ids": [
+       "vincent_p030_b001",
+       "vincent_p030_b002",
+       "vincent_p030_b003",
+       "vincent_p030_b004"
+      ],
+      "chars": 123
+     },
+     {
+      "start": 21.02,
+      "end": 40.78,
+      "ids": [
+       "vincent_p030_b005",
+       "vincent_p030_b006",
+       "vincent_p030_b007",
+       "vincent_p030_b008"
+      ],
+      "chars": 108
+     },
+     {
+      "start": 40.78,
+      "end": 65.35,
+      "ids": [
+       "vincent_p030_b009",
+       "vincent_p030_b010",
+       "vincent_p030_b011",
+       "vincent_p030_b012",
+       "vincent_p030_b013",
+       "vincent_p030_b014",
+       "vincent_p030_b015"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 65.35,
+      "end": 86.95,
+      "ids": [
+       "vincent_p030_b016",
+       "vincent_p030_b017",
+       "vincent_p030_b018",
+       "vincent_p030_b019"
+      ],
+      "chars": 106
+     },
+     {
+      "start": 86.95,
+      "end": 106.13,
+      "ids": [
+       "vincent_p030_b020",
+       "vincent_p030_b021",
+       "vincent_p030_b022",
+       "vincent_p030_b023"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 106.13,
+      "end": 140.26,
+      "ids": [
+       "vincent_p030_b024",
+       "vincent_p030_b025",
+       "vincent_p030_b026",
+       "vincent_p030_b027",
+       "vincent_p030_b028",
+       "vincent_p030_b029",
+       "vincent_p030_b030",
+       "vincent_p030_b031"
+      ],
+      "chars": 200
+     },
+     {
+      "start": 140.26,
+      "end": 162.12,
+      "ids": [
+       "vincent_p030_b032",
+       "vincent_p030_b033",
+       "vincent_p030_b034",
+       "vincent_p030_b035",
+       "vincent_p030_b036"
+      ],
+      "chars": 101
+     }
+    ]
+   },
+   "plain": {
+    "dur": 118.27,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.98,
+      "ids": [
+       "vincent_p030_b001",
+       "vincent_p030_b002",
+       "vincent_p030_b003",
+       "vincent_p030_b004"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 14.98,
+      "end": 35.78,
+      "ids": [
+       "vincent_p030_b005",
+       "vincent_p030_b006",
+       "vincent_p030_b007",
+       "vincent_p030_b008",
+       "vincent_p030_b009",
+       "vincent_p030_b010",
+       "vincent_p030_b011"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 35.78,
+      "end": 55.61,
+      "ids": [
+       "vincent_p030_b012",
+       "vincent_p030_b013",
+       "vincent_p030_b014",
+       "vincent_p030_b015",
+       "vincent_p030_b016",
+       "vincent_p030_b017"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 55.61,
+      "end": 75.07,
+      "ids": [
+       "vincent_p030_b018",
+       "vincent_p030_b019",
+       "vincent_p030_b020",
+       "vincent_p030_b021",
+       "vincent_p030_b022"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 75.07,
+      "end": 93.22,
+      "ids": [
+       "vincent_p030_b023",
+       "vincent_p030_b024",
+       "vincent_p030_b025",
+       "vincent_p030_b026",
+       "vincent_p030_b027",
+       "vincent_p030_b028"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 93.22,
+      "end": 113.16,
+      "ids": [
+       "vincent_p030_b029",
+       "vincent_p030_b030",
+       "vincent_p030_b031",
+       "vincent_p030_b032",
+       "vincent_p030_b033",
+       "vincent_p030_b034"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 113.16,
+      "end": 118.27,
+      "ids": [
+       "vincent_p030_b035",
+       "vincent_p030_b036"
+      ],
+      "chars": 20
+     }
+    ]
+   }
+  },
+  "31": {
+   "orig": {
+    "dur": 161.52,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 32.23,
+      "ids": [
+       "vincent_p031_b001",
+       "vincent_p031_b002",
+       "vincent_p031_b003",
+       "vincent_p031_b004",
+       "vincent_p031_b005",
+       "vincent_p031_b006",
+       "vincent_p031_b007",
+       "vincent_p031_b008"
+      ],
+      "chars": 169
+     },
+     {
+      "start": 32.23,
+      "end": 51.24,
+      "ids": [
+       "vincent_p031_b009",
+       "vincent_p031_b010",
+       "vincent_p031_b011",
+       "vincent_p031_b012"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 51.24,
+      "end": 70.32,
+      "ids": [
+       "vincent_p031_b013",
+       "vincent_p031_b014",
+       "vincent_p031_b015",
+       "vincent_p031_b016",
+       "vincent_p031_b017"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 70.32,
+      "end": 92.28,
+      "ids": [
+       "vincent_p031_b018",
+       "vincent_p031_b019",
+       "vincent_p031_b020",
+       "vincent_p031_b021",
+       "vincent_p031_b022"
+      ],
+      "chars": 115
+     },
+     {
+      "start": 92.28,
+      "end": 129.0,
+      "ids": [
+       "vincent_p031_b023",
+       "vincent_p031_b024",
+       "vincent_p031_b025",
+       "vincent_p031_b026",
+       "vincent_p031_b027",
+       "vincent_p031_b028",
+       "vincent_p031_b029",
+       "vincent_p031_b030"
+      ],
+      "chars": 186
+     },
+     {
+      "start": 129.0,
+      "end": 161.52,
+      "ids": [
+       "vincent_p031_b031",
+       "vincent_p031_b032",
+       "vincent_p031_b033",
+       "vincent_p031_b034",
+       "vincent_p031_b035",
+       "vincent_p031_b036",
+       "vincent_p031_b037"
+      ],
+      "chars": 179
+     }
+    ]
+   },
+   "plain": {
+    "dur": 133.44,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.22,
+      "ids": [
+       "vincent_p031_b001",
+       "vincent_p031_b002",
+       "vincent_p031_b003",
+       "vincent_p031_b004",
+       "vincent_p031_b005"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 19.22,
+      "end": 37.32,
+      "ids": [
+       "vincent_p031_b006",
+       "vincent_p031_b007",
+       "vincent_p031_b008",
+       "vincent_p031_b009",
+       "vincent_p031_b010"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 37.32,
+      "end": 54.1,
+      "ids": [
+       "vincent_p031_b011",
+       "vincent_p031_b012",
+       "vincent_p031_b013",
+       "vincent_p031_b014",
+       "vincent_p031_b015"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 54.1,
+      "end": 74.88,
+      "ids": [
+       "vincent_p031_b016",
+       "vincent_p031_b017",
+       "vincent_p031_b018",
+       "vincent_p031_b019",
+       "vincent_p031_b020",
+       "vincent_p031_b021"
+      ],
+      "chars": 103
+     },
+     {
+      "start": 74.88,
+      "end": 96.48,
+      "ids": [
+       "vincent_p031_b022",
+       "vincent_p031_b023",
+       "vincent_p031_b024",
+       "vincent_p031_b025",
+       "vincent_p031_b026",
+       "vincent_p031_b027"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 96.48,
+      "end": 113.69,
+      "ids": [
+       "vincent_p031_b028",
+       "vincent_p031_b029",
+       "vincent_p031_b030",
+       "vincent_p031_b031",
+       "vincent_p031_b032"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 113.69,
+      "end": 127.68,
+      "ids": [
+       "vincent_p031_b033",
+       "vincent_p031_b034",
+       "vincent_p031_b035"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 127.68,
+      "end": 133.44,
+      "ids": [
+       "vincent_p031_b036",
+       "vincent_p031_b037"
+      ],
+      "chars": 23
+     }
+    ]
+   }
+  },
+  "32": {
+   "orig": {
+    "dur": 154.56,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 23.3,
+      "ids": [
+       "vincent_p032_b001",
+       "vincent_p032_b002",
+       "vincent_p032_b003",
+       "vincent_p032_b004",
+       "vincent_p032_b005"
+      ],
+      "chars": 126
+     },
+     {
+      "start": 23.3,
+      "end": 53.4,
+      "ids": [
+       "vincent_p032_b006",
+       "vincent_p032_b007",
+       "vincent_p032_b008",
+       "vincent_p032_b009",
+       "vincent_p032_b010",
+       "vincent_p032_b011"
+      ],
+      "chars": 161
+     },
+     {
+      "start": 53.4,
+      "end": 69.19,
+      "ids": [
+       "vincent_p032_b012",
+       "vincent_p032_b013",
+       "vincent_p032_b014",
+       "vincent_p032_b015"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 69.19,
+      "end": 87.98,
+      "ids": [
+       "vincent_p032_b016",
+       "vincent_p032_b017",
+       "vincent_p032_b018",
+       "vincent_p032_b019",
+       "vincent_p032_b020"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 87.98,
+      "end": 104.23,
+      "ids": [
+       "vincent_p032_b021",
+       "vincent_p032_b022",
+       "vincent_p032_b023",
+       "vincent_p032_b024"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 104.23,
+      "end": 126.67,
+      "ids": [
+       "vincent_p032_b025",
+       "vincent_p032_b026",
+       "vincent_p032_b027",
+       "vincent_p032_b028"
+      ],
+      "chars": 107
+     },
+     {
+      "start": 126.67,
+      "end": 145.9,
+      "ids": [
+       "vincent_p032_b029",
+       "vincent_p032_b030",
+       "vincent_p032_b031",
+       "vincent_p032_b032"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 145.9,
+      "end": 154.56,
+      "ids": [
+       "vincent_p032_b033",
+       "vincent_p032_b034",
+       "vincent_p032_b035"
+      ],
+      "chars": 39
+     }
+    ]
+   },
+   "plain": {
+    "dur": 111.46,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 23.09,
+      "ids": [
+       "vincent_p032_b001",
+       "vincent_p032_b002",
+       "vincent_p032_b003",
+       "vincent_p032_b004",
+       "vincent_p032_b005",
+       "vincent_p032_b006",
+       "vincent_p032_b007"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 23.09,
+      "end": 41.45,
+      "ids": [
+       "vincent_p032_b008",
+       "vincent_p032_b009",
+       "vincent_p032_b010",
+       "vincent_p032_b011",
+       "vincent_p032_b012",
+       "vincent_p032_b013"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 41.45,
+      "end": 60.55,
+      "ids": [
+       "vincent_p032_b014",
+       "vincent_p032_b015",
+       "vincent_p032_b016",
+       "vincent_p032_b017",
+       "vincent_p032_b018",
+       "vincent_p032_b019"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 60.55,
+      "end": 78.82,
+      "ids": [
+       "vincent_p032_b020",
+       "vincent_p032_b021",
+       "vincent_p032_b022",
+       "vincent_p032_b023",
+       "vincent_p032_b024",
+       "vincent_p032_b025"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 78.82,
+      "end": 97.7,
+      "ids": [
+       "vincent_p032_b026",
+       "vincent_p032_b027",
+       "vincent_p032_b028",
+       "vincent_p032_b029",
+       "vincent_p032_b030"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 97.7,
+      "end": 111.46,
+      "ids": [
+       "vincent_p032_b031",
+       "vincent_p032_b032",
+       "vincent_p032_b033",
+       "vincent_p032_b034",
+       "vincent_p032_b035"
+      ],
+      "chars": 65
+     }
+    ]
+   }
+  },
+  "33": {
+   "orig": {
+    "dur": 148.58,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.18,
+      "ids": [
+       "vincent_p033_b001",
+       "vincent_p033_b002",
+       "vincent_p033_b003",
+       "vincent_p033_b004"
+      ],
+      "chars": 141
+     },
+     {
+      "start": 17.18,
+      "end": 42.84,
+      "ids": [
+       "vincent_p033_b005",
+       "vincent_p033_b006",
+       "vincent_p033_b007",
+       "vincent_p033_b008",
+       "vincent_p033_b009",
+       "vincent_p033_b010"
+      ],
+      "chars": 164
+     },
+     {
+      "start": 42.84,
+      "end": 66.62,
+      "ids": [
+       "vincent_p033_b011",
+       "vincent_p033_b012",
+       "vincent_p033_b013",
+       "vincent_p033_b014",
+       "vincent_p033_b015",
+       "vincent_p033_b016"
+      ],
+      "chars": 157
+     },
+     {
+      "start": 66.62,
+      "end": 97.75,
+      "ids": [
+       "vincent_p033_b017",
+       "vincent_p033_b018",
+       "vincent_p033_b019",
+       "vincent_p033_b020",
+       "vincent_p033_b021",
+       "vincent_p033_b022",
+       "vincent_p033_b023"
+      ],
+      "chars": 206
+     },
+     {
+      "start": 97.75,
+      "end": 131.04,
+      "ids": [
+       "vincent_p033_b024",
+       "vincent_p033_b025",
+       "vincent_p033_b026",
+       "vincent_p033_b027",
+       "vincent_p033_b028",
+       "vincent_p033_b029",
+       "vincent_p033_b030"
+      ],
+      "chars": 190
+     },
+     {
+      "start": 131.04,
+      "end": 148.58,
+      "ids": [
+       "vincent_p033_b031",
+       "vincent_p033_b032",
+       "vincent_p033_b033",
+       "vincent_p033_b034"
+      ],
+      "chars": 95
+     }
+    ]
+   },
+   "plain": {
+    "dur": 151.58,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 13.13,
+      "ids": [
+       "vincent_p033_b001",
+       "vincent_p033_b002"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 13.13,
+      "end": 25.39,
+      "ids": [
+       "vincent_p033_b003",
+       "vincent_p033_b004"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 25.39,
+      "end": 50.26,
+      "ids": [
+       "vincent_p033_b005",
+       "vincent_p033_b006",
+       "vincent_p033_b007",
+       "vincent_p033_b008",
+       "vincent_p033_b009",
+       "vincent_p033_b010"
+      ],
+      "chars": 155
+     },
+     {
+      "start": 50.26,
+      "end": 64.51,
+      "ids": [
+       "vincent_p033_b011",
+       "vincent_p033_b012",
+       "vincent_p033_b013"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 64.51,
+      "end": 82.49,
+      "ids": [
+       "vincent_p033_b014",
+       "vincent_p033_b015",
+       "vincent_p033_b016",
+       "vincent_p033_b018"
+      ],
+      "chars": 100
+     },
+     {
+      "start": 82.49,
+      "end": 103.92,
+      "ids": [
+       "vincent_p033_b019",
+       "vincent_p033_b020",
+       "vincent_p033_b021",
+       "vincent_p033_b022",
+       "vincent_p033_b023"
+      ],
+      "chars": 121
+     },
+     {
+      "start": 103.92,
+      "end": 129.65,
+      "ids": [
+       "vincent_p033_b024",
+       "vincent_p033_b025",
+       "vincent_p033_b026",
+       "vincent_p033_b027",
+       "vincent_p033_b028",
+       "vincent_p033_b029"
+      ],
+      "chars": 149
+     },
+     {
+      "start": 129.65,
+      "end": 151.58,
+      "ids": [
+       "vincent_p033_b030",
+       "vincent_p033_b031",
+       "vincent_p033_b032",
+       "vincent_p033_b033",
+       "vincent_p033_b034"
+      ],
+      "chars": 117
+     }
+    ]
+   }
+  },
+  "34": {
+   "orig": {
+    "dur": 147.72,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 13.78,
+      "ids": [
+       "vincent_p034_b001",
+       "vincent_p034_b002",
+       "vincent_p034_b003"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 13.78,
+      "end": 39.02,
+      "ids": [
+       "vincent_p034_b004",
+       "vincent_p034_b005",
+       "vincent_p034_b006",
+       "vincent_p034_b007",
+       "vincent_p034_b008",
+       "vincent_p034_b009"
+      ],
+      "chars": 133
+     },
+     {
+      "start": 39.02,
+      "end": 67.54,
+      "ids": [
+       "vincent_p034_b010",
+       "vincent_p034_b011",
+       "vincent_p034_b012",
+       "vincent_p034_b013",
+       "vincent_p034_b014",
+       "vincent_p034_b015"
+      ],
+      "chars": 133
+     },
+     {
+      "start": 67.54,
+      "end": 93.05,
+      "ids": [
+       "vincent_p034_b016",
+       "vincent_p034_b017",
+       "vincent_p034_b018",
+       "vincent_p034_b019",
+       "vincent_p034_b020"
+      ],
+      "chars": 138
+     },
+     {
+      "start": 93.05,
+      "end": 110.5,
+      "ids": [
+       "vincent_p034_b021",
+       "vincent_p034_b022",
+       "vincent_p034_b023",
+       "vincent_p034_b024"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 110.5,
+      "end": 141.24,
+      "ids": [
+       "vincent_p034_b025",
+       "vincent_p034_b026",
+       "vincent_p034_b027",
+       "vincent_p034_b028",
+       "vincent_p034_b029",
+       "vincent_p034_b030",
+       "vincent_p034_b031",
+       "vincent_p034_b032"
+      ],
+      "chars": 164
+     },
+     {
+      "start": 141.24,
+      "end": 147.72,
+      "ids": [
+       "vincent_p034_b033"
+      ],
+      "chars": 27
+     }
+    ]
+   },
+   "plain": {
+    "dur": 140.42,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 16.08,
+      "ids": [
+       "vincent_p034_b001",
+       "vincent_p034_b002",
+       "vincent_p034_b003"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 16.08,
+      "end": 36.36,
+      "ids": [
+       "vincent_p034_b004",
+       "vincent_p034_b005",
+       "vincent_p034_b006",
+       "vincent_p034_b007",
+       "vincent_p034_b008"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 36.36,
+      "end": 55.78,
+      "ids": [
+       "vincent_p034_b009",
+       "vincent_p034_b010",
+       "vincent_p034_b011",
+       "vincent_p034_b012"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 55.78,
+      "end": 73.8,
+      "ids": [
+       "vincent_p034_b013",
+       "vincent_p034_b014",
+       "vincent_p034_b015",
+       "vincent_p034_b016"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 73.8,
+      "end": 91.18,
+      "ids": [
+       "vincent_p034_b017",
+       "vincent_p034_b018",
+       "vincent_p034_b019",
+       "vincent_p034_b020"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 91.18,
+      "end": 109.08,
+      "ids": [
+       "vincent_p034_b021",
+       "vincent_p034_b022",
+       "vincent_p034_b023",
+       "vincent_p034_b024"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 109.08,
+      "end": 125.45,
+      "ids": [
+       "vincent_p034_b025",
+       "vincent_p034_b026",
+       "vincent_p034_b027",
+       "vincent_p034_b028",
+       "vincent_p034_b029"
+      ],
+      "chars": 96
+     },
+     {
+      "start": 125.45,
+      "end": 140.42,
+      "ids": [
+       "vincent_p034_b030",
+       "vincent_p034_b031",
+       "vincent_p034_b032",
+       "vincent_p034_b033"
+      ],
+      "chars": 73
+     }
+    ]
+   }
+  },
+  "35": {
+   "orig": {
+    "dur": 156.79,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 18.02,
+      "ids": [
+       "vincent_p035_b001",
+       "vincent_p035_b002",
+       "vincent_p035_b003",
+       "vincent_p035_b004"
+      ],
+      "chars": 97
+     },
+     {
+      "start": 18.02,
+      "end": 31.8,
+      "ids": [
+       "vincent_p035_b005",
+       "vincent_p035_b006",
+       "vincent_p035_b007"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 31.8,
+      "end": 64.03,
+      "ids": [
+       "vincent_p035_b008",
+       "vincent_p035_b009",
+       "vincent_p035_b010",
+       "vincent_p035_b011",
+       "vincent_p035_b012",
+       "vincent_p035_b013",
+       "vincent_p035_b014",
+       "vincent_p035_b015"
+      ],
+      "chars": 171
+     },
+     {
+      "start": 64.03,
+      "end": 83.98,
+      "ids": [
+       "vincent_p035_b016",
+       "vincent_p035_b017",
+       "vincent_p035_b018",
+       "vincent_p035_b019"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 83.98,
+      "end": 109.08,
+      "ids": [
+       "vincent_p035_b020",
+       "vincent_p035_b021",
+       "vincent_p035_b022",
+       "vincent_p035_b023",
+       "vincent_p035_b024"
+      ],
+      "chars": 134
+     },
+     {
+      "start": 109.08,
+      "end": 126.53,
+      "ids": [
+       "vincent_p035_b025",
+       "vincent_p035_b026",
+       "vincent_p035_b027",
+       "vincent_p035_b028"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 126.53,
+      "end": 156.79,
+      "ids": [
+       "vincent_p035_b029",
+       "vincent_p035_b030",
+       "vincent_p035_b031",
+       "vincent_p035_b032",
+       "vincent_p035_b033",
+       "vincent_p035_b034",
+       "vincent_p035_b035"
+      ],
+      "chars": 154
+     }
+    ]
+   },
+   "plain": {
+    "dur": 152.64,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.14,
+      "ids": [
+       "vincent_p035_b001",
+       "vincent_p035_b002",
+       "vincent_p035_b003",
+       "vincent_p035_b004"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 17.14,
+      "end": 33.22,
+      "ids": [
+       "vincent_p035_b005",
+       "vincent_p035_b006",
+       "vincent_p035_b007"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 33.22,
+      "end": 53.5,
+      "ids": [
+       "vincent_p035_b008",
+       "vincent_p035_b009",
+       "vincent_p035_b010",
+       "vincent_p035_b011",
+       "vincent_p035_b012"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 53.5,
+      "end": 72.7,
+      "ids": [
+       "vincent_p035_b013",
+       "vincent_p035_b014",
+       "vincent_p035_b015",
+       "vincent_p035_b016"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 72.7,
+      "end": 89.78,
+      "ids": [
+       "vincent_p035_b017",
+       "vincent_p035_b018",
+       "vincent_p035_b019",
+       "vincent_p035_b020"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 89.78,
+      "end": 107.16,
+      "ids": [
+       "vincent_p035_b021",
+       "vincent_p035_b022",
+       "vincent_p035_b023",
+       "vincent_p035_b024"
+      ],
+      "chars": 92
+     },
+     {
+      "start": 107.16,
+      "end": 124.49,
+      "ids": [
+       "vincent_p035_b025",
+       "vincent_p035_b026",
+       "vincent_p035_b027",
+       "vincent_p035_b028"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 124.49,
+      "end": 141.79,
+      "ids": [
+       "vincent_p035_b029",
+       "vincent_p035_b030",
+       "vincent_p035_b031",
+       "vincent_p035_b032",
+       "vincent_p035_b033"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 141.79,
+      "end": 152.64,
+      "ids": [
+       "vincent_p035_b034",
+       "vincent_p035_b035"
+      ],
+      "chars": 49
+     }
+    ]
+   }
+  },
+  "36": {
+   "orig": {
+    "dur": 144.0,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.54,
+      "ids": [
+       "vincent_p036_b001",
+       "vincent_p036_b002",
+       "vincent_p036_b003",
+       "vincent_p036_b004"
+      ],
+      "chars": 118
+     },
+     {
+      "start": 19.54,
+      "end": 53.9,
+      "ids": [
+       "vincent_p036_b005",
+       "vincent_p036_b006",
+       "vincent_p036_b007",
+       "vincent_p036_b008",
+       "vincent_p036_b009",
+       "vincent_p036_b010",
+       "vincent_p036_b011",
+       "vincent_p036_b012"
+      ],
+      "chars": 230
+     },
+     {
+      "start": 53.9,
+      "end": 80.18,
+      "ids": [
+       "vincent_p036_b013",
+       "vincent_p036_b014",
+       "vincent_p036_b015",
+       "vincent_p036_b016",
+       "vincent_p036_b017"
+      ],
+      "chars": 207
+     },
+     {
+      "start": 80.18,
+      "end": 107.69,
+      "ids": [
+       "vincent_p036_b018",
+       "vincent_p036_b019",
+       "vincent_p036_b020",
+       "vincent_p036_b021",
+       "vincent_p036_b022",
+       "vincent_p036_b023",
+       "vincent_p036_b024",
+       "vincent_p036_b025"
+      ],
+      "chars": 161
+     },
+     {
+      "start": 107.69,
+      "end": 132.86,
+      "ids": [
+       "vincent_p036_b026",
+       "vincent_p036_b027",
+       "vincent_p036_b028",
+       "vincent_p036_b029",
+       "vincent_p036_b030",
+       "vincent_p036_b031",
+       "vincent_p036_b032"
+      ],
+      "chars": 126
+     },
+     {
+      "start": 132.86,
+      "end": 144.0,
+      "ids": [
+       "vincent_p036_b033",
+       "vincent_p036_b034",
+       "vincent_p036_b035"
+      ],
+      "chars": 58
+     }
+    ]
+   },
+   "plain": {
+    "dur": 117.6,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 14.64,
+      "ids": [
+       "vincent_p036_b001",
+       "vincent_p036_b002",
+       "vincent_p036_b003",
+       "vincent_p036_b004"
+      ],
+      "chars": 82
+     },
+     {
+      "start": 14.64,
+      "end": 33.19,
+      "ids": [
+       "vincent_p036_b005",
+       "vincent_p036_b006",
+       "vincent_p036_b007",
+       "vincent_p036_b008",
+       "vincent_p036_b009"
+      ],
+      "chars": 110
+     },
+     {
+      "start": 33.19,
+      "end": 47.98,
+      "ids": [
+       "vincent_p036_b010",
+       "vincent_p036_b011",
+       "vincent_p036_b012",
+       "vincent_p036_b013"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 47.98,
+      "end": 60.46,
+      "ids": [
+       "vincent_p036_b014",
+       "vincent_p036_b015",
+       "vincent_p036_b016"
+      ],
+      "chars": 87
+     },
+     {
+      "start": 60.46,
+      "end": 78.55,
+      "ids": [
+       "vincent_p036_b017",
+       "vincent_p036_b018",
+       "vincent_p036_b019",
+       "vincent_p036_b020",
+       "vincent_p036_b021"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 78.55,
+      "end": 96.77,
+      "ids": [
+       "vincent_p036_b022",
+       "vincent_p036_b023",
+       "vincent_p036_b024",
+       "vincent_p036_b025",
+       "vincent_p036_b026",
+       "vincent_p036_b027"
+      ],
+      "chars": 95
+     },
+     {
+      "start": 96.77,
+      "end": 115.49,
+      "ids": [
+       "vincent_p036_b028",
+       "vincent_p036_b029",
+       "vincent_p036_b030",
+       "vincent_p036_b031",
+       "vincent_p036_b032",
+       "vincent_p036_b033",
+       "vincent_p036_b034"
+      ],
+      "chars": 99
+     },
+     {
+      "start": 115.49,
+      "end": 117.6,
+      "ids": [
+       "vincent_p036_b035"
+      ],
+      "chars": 14
+     }
+    ]
+   }
+  },
+  "37": {
+   "orig": {
+    "dur": 142.99,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.62,
+      "ids": [
+       "vincent_p037_b001",
+       "vincent_p037_b002",
+       "vincent_p037_b003",
+       "vincent_p037_b004",
+       "vincent_p037_b005",
+       "vincent_p037_b006"
+      ],
+      "chars": 125
+     },
+     {
+      "start": 21.62,
+      "end": 37.58,
+      "ids": [
+       "vincent_p037_b007",
+       "vincent_p037_b008",
+       "vincent_p037_b009",
+       "vincent_p037_b010"
+      ],
+      "chars": 81
+     },
+     {
+      "start": 37.58,
+      "end": 78.86,
+      "ids": [
+       "vincent_p037_b011",
+       "vincent_p037_b012",
+       "vincent_p037_b013",
+       "vincent_p037_b014",
+       "vincent_p037_b015",
+       "vincent_p037_b016",
+       "vincent_p037_b017",
+       "vincent_p037_b018",
+       "vincent_p037_b019",
+       "vincent_p037_b020",
+       "vincent_p037_b021"
+      ],
+      "chars": 225
+     },
+     {
+      "start": 78.86,
+      "end": 101.35,
+      "ids": [
+       "vincent_p037_b022",
+       "vincent_p037_b023",
+       "vincent_p037_b024",
+       "vincent_p037_b025",
+       "vincent_p037_b026"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 101.35,
+      "end": 130.99,
+      "ids": [
+       "vincent_p037_b027",
+       "vincent_p037_b028",
+       "vincent_p037_b029",
+       "vincent_p037_b030",
+       "vincent_p037_b031",
+       "vincent_p037_b032",
+       "vincent_p037_b033",
+       "vincent_p037_b034"
+      ],
+      "chars": 159
+     },
+     {
+      "start": 130.99,
+      "end": 142.99,
+      "ids": [
+       "vincent_p037_b035",
+       "vincent_p037_b036",
+       "vincent_p037_b037"
+      ],
+      "chars": 51
+     }
+    ]
+   },
+   "plain": {
+    "dur": 111.94,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 15.55,
+      "ids": [
+       "vincent_p037_b001",
+       "vincent_p037_b002",
+       "vincent_p037_b003",
+       "vincent_p037_b004",
+       "vincent_p037_b005",
+       "vincent_p037_b006"
+      ],
+      "chars": 91
+     },
+     {
+      "start": 15.55,
+      "end": 34.66,
+      "ids": [
+       "vincent_p037_b007",
+       "vincent_p037_b008",
+       "vincent_p037_b009",
+       "vincent_p037_b010",
+       "vincent_p037_b011",
+       "vincent_p037_b012"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 34.66,
+      "end": 54.74,
+      "ids": [
+       "vincent_p037_b013",
+       "vincent_p037_b014",
+       "vincent_p037_b015",
+       "vincent_p037_b016",
+       "vincent_p037_b017",
+       "vincent_p037_b018",
+       "vincent_p037_b019"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 54.74,
+      "end": 75.89,
+      "ids": [
+       "vincent_p037_b020",
+       "vincent_p037_b021",
+       "vincent_p037_b022",
+       "vincent_p037_b023",
+       "vincent_p037_b024",
+       "vincent_p037_b025"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 75.89,
+      "end": 95.02,
+      "ids": [
+       "vincent_p037_b026",
+       "vincent_p037_b027",
+       "vincent_p037_b028",
+       "vincent_p037_b029",
+       "vincent_p037_b030",
+       "vincent_p037_b031",
+       "vincent_p037_b032"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 95.02,
+      "end": 111.94,
+      "ids": [
+       "vincent_p037_b033",
+       "vincent_p037_b034",
+       "vincent_p037_b035",
+       "vincent_p037_b036",
+       "vincent_p037_b037"
+      ],
+      "chars": 74
+     }
+    ]
+   }
+  },
+  "38": {
+   "orig": {
+    "dur": 142.82,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 19.9,
+      "ids": [
+       "vincent_p038_b001",
+       "vincent_p038_b002",
+       "vincent_p038_b003",
+       "vincent_p038_b004",
+       "vincent_p038_b005"
+      ],
+      "chars": 100
+     },
+     {
+      "start": 19.9,
+      "end": 42.91,
+      "ids": [
+       "vincent_p038_b006",
+       "vincent_p038_b007",
+       "vincent_p038_b008",
+       "vincent_p038_b009",
+       "vincent_p038_b010",
+       "vincent_p038_b011",
+       "vincent_p038_b012"
+      ],
+      "chars": 119
+     },
+     {
+      "start": 42.91,
+      "end": 60.0,
+      "ids": [
+       "vincent_p038_b013",
+       "vincent_p038_b014",
+       "vincent_p038_b015",
+       "vincent_p038_b016"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 60.0,
+      "end": 80.59,
+      "ids": [
+       "vincent_p038_b017",
+       "vincent_p038_b018",
+       "vincent_p038_b019",
+       "vincent_p038_b020",
+       "vincent_p038_b021"
+      ],
+      "chars": 126
+     },
+     {
+      "start": 80.59,
+      "end": 113.57,
+      "ids": [
+       "vincent_p038_b022",
+       "vincent_p038_b023",
+       "vincent_p038_b024",
+       "vincent_p038_b025",
+       "vincent_p038_b026",
+       "vincent_p038_b027",
+       "vincent_p038_b028"
+      ],
+      "chars": 159
+     },
+     {
+      "start": 113.57,
+      "end": 126.34,
+      "ids": [
+       "vincent_p038_b029",
+       "vincent_p038_b030"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 126.34,
+      "end": 142.82,
+      "ids": [
+       "vincent_p038_b031",
+       "vincent_p038_b032",
+       "vincent_p038_b033",
+       "vincent_p038_b034"
+      ],
+      "chars": 79
+     }
+    ]
+   },
+   "plain": {
+    "dur": 113.04,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 23.5,
+      "ids": [
+       "vincent_p038_b001",
+       "vincent_p038_b002",
+       "vincent_p038_b003",
+       "vincent_p038_b004",
+       "vincent_p038_b005",
+       "vincent_p038_b006",
+       "vincent_p038_b007",
+       "vincent_p038_b008",
+       "vincent_p038_b009"
+      ],
+      "chars": 106
+     },
+     {
+      "start": 23.5,
+      "end": 42.89,
+      "ids": [
+       "vincent_p038_b010",
+       "vincent_p038_b011",
+       "vincent_p038_b012",
+       "vincent_p038_b013",
+       "vincent_p038_b014",
+       "vincent_p038_b015",
+       "vincent_p038_b016"
+      ],
+      "chars": 85
+     },
+     {
+      "start": 42.89,
+      "end": 63.29,
+      "ids": [
+       "vincent_p038_b017",
+       "vincent_p038_b018",
+       "vincent_p038_b019",
+       "vincent_p038_b020",
+       "vincent_p038_b021"
+      ],
+      "chars": 126
+     },
+     {
+      "start": 63.29,
+      "end": 88.78,
+      "ids": [
+       "vincent_p038_b022",
+       "vincent_p038_b023",
+       "vincent_p038_b024",
+       "vincent_p038_b025",
+       "vincent_p038_b026",
+       "vincent_p038_b027",
+       "vincent_p038_b028"
+      ],
+      "chars": 128
+     },
+     {
+      "start": 88.78,
+      "end": 108.82,
+      "ids": [
+       "vincent_p038_b029",
+       "vincent_p038_b030",
+       "vincent_p038_b031",
+       "vincent_p038_b032",
+       "vincent_p038_b033"
+      ],
+      "chars": 89
+     },
+     {
+      "start": 108.82,
+      "end": 113.04,
+      "ids": [
+       "vincent_p038_b034"
+      ],
+      "chars": 18
+     }
+    ]
+   }
+  },
+  "39": {
+   "orig": {
+    "dur": 154.22,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.18,
+      "ids": [
+       "vincent_p039_b001",
+       "vincent_p039_b002",
+       "vincent_p039_b003",
+       "vincent_p039_b004"
+      ],
+      "chars": 90
+     },
+     {
+      "start": 17.18,
+      "end": 34.68,
+      "ids": [
+       "vincent_p039_b005",
+       "vincent_p039_b006",
+       "vincent_p039_b007",
+       "vincent_p039_b008"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 34.68,
+      "end": 64.9,
+      "ids": [
+       "vincent_p039_b009",
+       "vincent_p039_b010",
+       "vincent_p039_b011",
+       "vincent_p039_b012",
+       "vincent_p039_b013",
+       "vincent_p039_b014",
+       "vincent_p039_b015"
+      ],
+      "chars": 162
+     },
+     {
+      "start": 64.9,
+      "end": 82.1,
+      "ids": [
+       "vincent_p039_b016",
+       "vincent_p039_b017",
+       "vincent_p039_b018"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 82.1,
+      "end": 109.68,
+      "ids": [
+       "vincent_p039_b019",
+       "vincent_p039_b020",
+       "vincent_p039_b021",
+       "vincent_p039_b022",
+       "vincent_p039_b023",
+       "vincent_p039_b024",
+       "vincent_p039_b025"
+      ],
+      "chars": 161
+     },
+     {
+      "start": 109.68,
+      "end": 135.7,
+      "ids": [
+       "vincent_p039_b026",
+       "vincent_p039_b027",
+       "vincent_p039_b028",
+       "vincent_p039_b029",
+       "vincent_p039_b030"
+      ],
+      "chars": 126
+     },
+     {
+      "start": 135.7,
+      "end": 148.46,
+      "ids": [
+       "vincent_p039_b031",
+       "vincent_p039_b032"
+      ],
+      "chars": 80
+     },
+     {
+      "start": 148.46,
+      "end": 154.22,
+      "ids": [
+       "vincent_p039_b033",
+       "vincent_p039_b034"
+      ],
+      "chars": 26
+     }
+    ]
+   },
+   "plain": {
+    "dur": 130.39,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.38,
+      "ids": [
+       "vincent_p039_b001",
+       "vincent_p039_b002",
+       "vincent_p039_b003",
+       "vincent_p039_b004",
+       "vincent_p039_b005",
+       "vincent_p039_b006"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 21.38,
+      "end": 38.16,
+      "ids": [
+       "vincent_p039_b007",
+       "vincent_p039_b008",
+       "vincent_p039_b009",
+       "vincent_p039_b010",
+       "vincent_p039_b011"
+      ],
+      "chars": 84
+     },
+     {
+      "start": 38.16,
+      "end": 56.45,
+      "ids": [
+       "vincent_p039_b012",
+       "vincent_p039_b013",
+       "vincent_p039_b014",
+       "vincent_p039_b015",
+       "vincent_p039_b016"
+      ],
+      "chars": 86
+     },
+     {
+      "start": 56.45,
+      "end": 73.42,
+      "ids": [
+       "vincent_p039_b017",
+       "vincent_p039_b018",
+       "vincent_p039_b019",
+       "vincent_p039_b020"
+      ],
+      "chars": 83
+     },
+     {
+      "start": 73.42,
+      "end": 89.06,
+      "ids": [
+       "vincent_p039_b021",
+       "vincent_p039_b022",
+       "vincent_p039_b023"
+      ],
+      "chars": 98
+     },
+     {
+      "start": 89.06,
+      "end": 114.74,
+      "ids": [
+       "vincent_p039_b024",
+       "vincent_p039_b025",
+       "vincent_p039_b026",
+       "vincent_p039_b027",
+       "vincent_p039_b028",
+       "vincent_p039_b029",
+       "vincent_p039_b030"
+      ],
+      "chars": 129
+     },
+     {
+      "start": 114.74,
+      "end": 130.39,
+      "ids": [
+       "vincent_p039_b031",
+       "vincent_p039_b032",
+       "vincent_p039_b033",
+       "vincent_p039_b034"
+      ],
+      "chars": 68
+     }
+    ]
+   }
+  },
+  "40": {
+   "orig": {
+    "dur": 108.24,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 21.31,
+      "ids": [
+       "vincent_p040_b001",
+       "vincent_p040_b002",
+       "vincent_p040_b003",
+       "vincent_p040_b004"
+      ],
+      "chars": 113
+     },
+     {
+      "start": 21.31,
+      "end": 50.06,
+      "ids": [
+       "vincent_p040_b005",
+       "vincent_p040_b006",
+       "vincent_p040_b007",
+       "vincent_p040_b008",
+       "vincent_p040_b009",
+       "vincent_p040_b010",
+       "vincent_p040_b011"
+      ],
+      "chars": 136
+     },
+     {
+      "start": 50.06,
+      "end": 77.47,
+      "ids": [
+       "vincent_p040_b012",
+       "vincent_p040_b013",
+       "vincent_p040_b014",
+       "vincent_p040_b015",
+       "vincent_p040_b016",
+       "vincent_p040_b017"
+      ],
+      "chars": 150
+     },
+     {
+      "start": 77.47,
+      "end": 94.68,
+      "ids": [
+       "vincent_p040_b018",
+       "vincent_p040_b019",
+       "vincent_p040_b020"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 94.68,
+      "end": 108.24,
+      "ids": [
+       "vincent_p040_b021",
+       "vincent_p040_b022",
+       "vincent_p040_b023",
+       "vincent_p040_b024"
+      ],
+      "chars": 76
+     }
+    ]
+   },
+   "plain": {
+    "dur": 84.72,
+    "segs": [
+     {
+      "start": 0.0,
+      "end": 17.86,
+      "ids": [
+       "vincent_p040_b001",
+       "vincent_p040_b002",
+       "vincent_p040_b003",
+       "vincent_p040_b004"
+      ],
+      "chars": 88
+     },
+     {
+      "start": 17.86,
+      "end": 39.29,
+      "ids": [
+       "vincent_p040_b005",
+       "vincent_p040_b006",
+       "vincent_p040_b007",
+       "vincent_p040_b008",
+       "vincent_p040_b009",
+       "vincent_p040_b010",
+       "vincent_p040_b011"
+      ],
+      "chars": 94
+     },
+     {
+      "start": 39.29,
+      "end": 58.56,
+      "ids": [
+       "vincent_p040_b012",
+       "vincent_p040_b013",
+       "vincent_p040_b014",
+       "vincent_p040_b015",
+       "vincent_p040_b016"
+      ],
+      "chars": 104
+     },
+     {
+      "start": 58.56,
+      "end": 78.53,
+      "ids": [
+       "vincent_p040_b017",
+       "vincent_p040_b018",
+       "vincent_p040_b019",
+       "vincent_p040_b020",
+       "vincent_p040_b021"
+      ],
+      "chars": 93
+     },
+     {
+      "start": 78.53,
+      "end": 84.72,
+      "ids": [
+       "vincent_p040_b022",
+       "vincent_p040_b023"
+      ],
+      "chars": 29
+     }
+    ]
+   }
+  }
+ }
+}

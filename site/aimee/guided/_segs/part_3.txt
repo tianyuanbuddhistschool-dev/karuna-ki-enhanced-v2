@@ -1,0 +1,8 @@
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/s04.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/sil_45.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/s05.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/sil_60.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/s06.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/sil_60.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/s07.mp3'
+file 'F:/2026-11-28-21-11-50/karuna-teaching/sites/aimee/aimee/guided/_segs/sil_60.mp3'
