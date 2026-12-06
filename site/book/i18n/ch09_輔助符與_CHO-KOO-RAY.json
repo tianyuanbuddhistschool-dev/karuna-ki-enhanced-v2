@@ -1,1 +1,43 @@
-{"title": {"yue": "第 9 章　輔助符與 CHO-KOO-RAY", "zho": "第 9 章　辅助符号与 CHO-KOO-RAY", "eng": "Chapter 9 · Auxiliary Symbols and CHO-KOO-RAY", "vie": "Chương 9 · Biểu tượng phụ và CHO-KOO-RAY"}, "points": [{"yue": "**Raku 係散場嘅符**：用於點化尾聲，收束、分開氣場、落地丹田；一般療癒唔用。", "zho": "**Raku 是散场的符号**：用于点化尾声，收束、分开气场、落地丹田；一般疗愈不用。", "eng": "**Raku is the closing symbol:** used at the end of an attunement to gather, separate the fields, and settle energy into the dan tian — not in ordinary healing sessions.", "vie": "**Raku là biểu tượng kết thúc:** dùng cuối buổi điểm hóa để thu gom, tách trường năng lượng và đưa về đan điền — không dùng trong buổi chữa lành thường."}, {"yue": "**CHO-KOO-RAY 係臼井系力量符嘅讀音同用法**：兩本手冊嘅傳統點化段落都有記，唔屬 Karuna 十二符。", "zho": "**CHO-KOO-RAY 是臼井系力量符号的读音与用法**：两本手册的传统点化段落都有记载，不属于 Karuna 十二符。", "eng": "**CHO-KOO-RAY is the pronunciation and use of the Usui power symbol:** it appears in the traditional attunement sections of both manuals, but is not one of the twelve Karuna symbols.", "vie": "**CHO-KOO-RAY là cách đọc và cách dùng biểu tượng sức mạnh của Usui:** có trong phần điểm hóa truyền thống của cả hai sổ tay, nhưng không thuộc mười hai biểu tượng Karuna."}, {"yue": "**Kriya 同力量符成日混用**：名可以相近，但來處一定要講清楚。", "zho": "**Kriya 与力量符常被混用**：名称可以相近，但来处必须讲清楚。", "eng": "**Kriya is often confused with the power symbol:** the names may sound alike, but their origins must be stated clearly.", "vie": "**Kriya thường bị lẫn với biểu tượng sức mạnh:** tên có thể giống nhau, nhưng nguồn gốc phải nói rõ."}, {"yue": "**組合三條規則**：先結後光、一主一佐、一定要收。", "zho": "**组合三条规则**：先结后光、一主一佐、一定要收。", "eng": "**Three rules for combining symbols:** knot before light, one lead with one support, and always close.", "vie": "**Ba quy tắc khi kết hợp:** nút trước, ánh sáng sau; một chính một phụ; luôn phải khép lại."}, {"yue": "**部二完成**：十二符係角色，輔助符係崗位；認清角色同崗位，先進入部三實務。", "zho": "**部二完成**：十二符号是角色，辅助符号是岗位；认清角色与岗位，才进入部三实务。", "eng": "**Part Two ends here:** the twelve symbols are roles; the auxiliary symbols are positions. Know both before entering the practice of Part Three.", "vie": "**Phần Hai kết thúc tại đây:** mười hai biểu tượng là vai trò, các biểu tượng phụ là chức năng. Hiểu rõ cả hai rồi mới sang thực hành ở Phần Ba."}]}
+{
+ "title": {
+  "yue": "第 9 章　輔助符與 CHO-KOO-RAY",
+  "zho": "第 9 章　辅助符号与 CHO-KOO-RAY",
+  "eng": "Chapter 9 · Auxiliary Symbols and CHO-KOO-RAY",
+  "vie": "Chương 9 · Biểu tượng phụ và CHO-KOO-RAY"
+ },
+ "points": [
+  {
+   "yue": "**Raku 係散場嘅符**：用於點化尾聲，收束、分開氣場、落地丹田；一般療癒唔用。",
+   "zho": "**Raku 是散场的符号**：用于点化尾声，收束、分开气场、落地丹田；一般疗愈不用。",
+   "eng": "**Raku is the closing symbol:** used at the end of an attunement to gather, separate the fields, and settle energy into the dan tian — not in ordinary healing sessions.",
+   "vie": "**Raku là biểu tượng kết thúc:** dùng cuối buổi điểm hóa để thu gom, tách trường năng lượng và đưa về đan điền — không dùng trong buổi chữa lành thường."
+  },
+  {
+   "yue": "**CHO-KOO-RAY 係臼井系力量符嘅讀音同用法**：兩本手冊嘅傳統點化段落都有記，唔屬 Karuna 十二符。",
+   "zho": "**CHO-KOO-RAY 是臼井系力量符号的读音与用法**：两本手册的传统点化段落都有记载，不属于 Karuna 十二符。",
+   "eng": "**CHO-KOO-RAY is the pronunciation and use of the Usui power symbol:** it appears in the traditional attunement sections of both manuals, but is not one of the twelve Karuna symbols.",
+   "vie": "**CHO-KOO-RAY là cách đọc và cách dùng biểu tượng sức mạnh của Usui:** có trong phần điểm hóa truyền thống của cả hai sổ tay, nhưng không thuộc mười hai biểu tượng Karuna."
+  },
+  {
+   "yue": "**Kriya 同力量符成日混用**：名可以相近，但來處一定要講清楚。",
+   "zho": "**Kriya 与力量符常被混用**：名称可以相近，但来处必须讲清楚。",
+   "eng": "**Kriya is often confused with the power symbol:** the names may sound alike, but their origins must be stated clearly.",
+   "vie": "**Kriya thường bị lẫn với biểu tượng sức mạnh:** tên có thể giống nhau, nhưng nguồn gốc phải nói rõ."
+  },
+  {
+   "yue": "**組合三條規則**：先結後光、一主一佐、一定要收。",
+   "zho": "**组合三条规则**：先结后光、一主一佐、一定要收。",
+   "eng": "**Three rules for combining symbols:** knot before light, one lead with one support, and always close.",
+   "vie": "**Ba quy tắc khi kết hợp:** nút trước, ánh sáng sau; một chính một phụ; luôn phải khép lại."
+  },
+  {
+   "yue": "**部二完成**：十二符係角色，輔助符係崗位；認清角色同崗位，先進入部三實務。",
+   "zho": "**部二完成**：十二符号是角色，辅助符号是岗位；认清角色与岗位，才进入部三实务。",
+   "eng": "**Part Two ends here:** the twelve symbols are roles; the auxiliary symbols are positions. Know both before entering the practice of Part Three.",
+   "vie": "**Phần Hai kết thúc tại đây:** mười hai biểu tượng là vai trò, các biểu tượng phụ là chức năng. Hiểu rõ cả hai rồi mới sang thực hành ở Phần Ba."
+  }
+ ],
+ "text": {
+  "zho": "第 9 章　辅助符与 CHO-KOO-RAY\n\n 部二　识符：十二符号与其心要｜页 127–134\n 脉络源自 Usui–Seichim–Karuna 传承；本章论述与编排为本书原创。\n\n---\n\n9.1　导师开场\n\n我有一叠旧卡片，十二张，边角都磨圆了。最下面还压著第十三张，是 Raku。学生看见总会问：「老师，你不是说十二符吗？」\n\n我会把那张牌抽出来，放在掌心给他看：「这一张不参加重点，它负责散场。」\n\n另有张皱纸，上面写著 CHO-KOO-RAY。那是我当年抄点化流程时留下的，旁边还写了「念三次」。很多人以为它是 Karuna 系统的神秘第十三符，其实不是。它在两本手册的传统臼井点化段落出现，是臼井力量符的读音与用法；把它放回原位，故事就简单了。\n\n部二到这一章结束。前面我们认了十二个角色，这一章要认的是两个不在名单上、却常常被混进来的名字，以及我带课多年整理出的三条组合规则。规则不是我用来规限别人的，是我用来提醒自己：何时该画、何时该停、何时该收。\n\n---\n\n9.2　核心论述：散场的符、借来的音、三条规矩\n\n9.2.1　Raku：加持与收束\n\n发音：资料没有标音，我读 rah-koo。读音只是方便记忆，重点是它出现的位置。\n\n画法：在点化尾声，我把它画在学生头顶前方，再由心口向下带到丹田；若是一场多人带课，我会在师生之间画一次，作为能量上的「分开」。手法脉络源自 Usui–Seichim–Karuna 传承。\n\n心要：资料说 Raku 用于传递点化，不用于个别疗愈；它有助提升负面业力、把接受者带到较高的意识层次，启动 Hara 线，让灵气经由气的通道进入并落地于丹田。在 Karuna Ki Do 的点化尾声，它用来分开导师与学生的气场。我对它的理解只有四个字：倒酒收瓶——前面的工作已经倒了出来，现在要盖好、放回架。\n\n用时：点化尾声、带完多人课程之后、自己觉得被个案情绪黏住时（只用于自己）。\n\n误用：拿它当一般个案的治疗符；或在未经同意下替别人「切断」关系。真正要处理的关系界线，仍要回到说话、决定与求助，不是靠一张符。\n\n9.2.2　CHO-KOO-RAY：来源与用法\n\n来源：Aimee 的手册与 Vincent 的手册，都在记述传统臼井点化时提到这个读音，并把它标为臼井力量符。它不是 Karuna Ki 十二符之一，也不是 Aimee 原创的符。本书把它放在附属位置，理由很单纯：标源流，不冒充。\n\n画法（依资料改写为自己的操作顺序）：先观想并在双掌心画出符形，双掌轻拍三次，同时在心中念名字三次；再于身前由头上方向下画一道；然后依次在胃、心、喉、额与头顶处各画一次，意向是让这些位置向能量敞开；最后在空间中画一次，意向是场域被清理。\n\n心要：把力量落地、把场域清理、把散掉的注意力收回来。它与 Kriya 的「行动」相近，但脉络不同——资料也提到 Kriya 在部分系统中被称作「双重力量符」，所以名称混用由来已久。我的处理是：在不同系统间，名可以相近，来处要讲清楚。\n\n用时：开场前预备场地、掌心预备、多人轮流施作之后的清理。\n\n误用：把它说成 Karuna 专属；拿它对人「发功」；或宣称可以治病。这些都不是它在资料里的岗位。本书的立场始终一致：这是辅助的心身灵修习，不替代诊断、治疗或药物；正在接受医疗或服药者，请遵从医生指示，不要自行更改。\n\n9.2.3　符号组合的三条规则（本书原创）\n\n我带课最常说的一句话是：「不是越多越好，是越准越好。」下面三条规则，是我从无数次混乱中整理出来的。\n\n规则一：先结后光。\n先处理痛、执著与落地，再谈照见与大光。若一个人正在恐慌，你先画 Om 封场，只会把恐慌封在里面。先 Rama 让他落回脚底，之后再谈其他。\n\n规则二：一主一佐。\n一场只用一个主符，最多加一个佐符。主符回答「今天处理甚么」，佐符回答「用甚么托住它」。例如关系裂开又睡不好：Harth 为主，Rama 为佐；不是十二符轮流上阵。\n\n规则三：一定要收。\n不论前面用了多少符，最后都要收。收的方式有三种：Om 封场、Raku 分开气场、或最简单的落地呼吸加抖手抖脚。我见过太多学生做完不收，晚上多梦、第二天疲倦；那不是「能量太强」，是门没有关。\n\n 规则  一句口诀  正确示范  错误示范 \n------------------------------------\n 先结后光  先脚底，后头顶  恐慌时先 Rama，再谈其他  一上来就画 Usui Dai Ko Mio \n 一主一佐  一场只一位主角  Harth 主、Rama 佐  十二符全部画一遍 \n 一定要收  门一定要关  Om 收＋抖手抖脚  结束就起身离开 \n\n9.2.4　四个容易混淆的名字\n\n 名称  位置  主要岗位  用于一对一个案？  最常见误用 \n--------------------------------------------------\n Raku  Karuna Ki 点化辅助符  收束、分开气场、落地丹田  否  拿来做一般疗愈 \n CHO-KOO-RAY  臼井系力量符读音  场域预备、掌心预备  可作场域预备  冒充 Karuna 原创 \n Kriya  二级四符之一  平衡与行动，化念成行  可，需同意  与力量符名称混用 \n Om  大师级四符之一  合一、净化、封场  可，需同意  用封场控制人 \n\n 导师提醒：这四个名字常被混著讲。你不必记得谁「比较厉害」，只要记得谁在哪个位置、负责做甚么。\n\n9.2.5　一个带课的实例（本书独有）\n\n有一期两日课，第二天下午三位学员轮流练习。那天的流程很顺，每个人都说有感觉，有人看到金色，有人手热得发麻。下课时已经接近六点，我要赶去另一个场地，便省掉了最后的收束，只匆匆叫大家张眼。\n\n当晚十一点，一位学员传讯息给我，说她躺在床上心跳得很快，脑子里一直重播下午的画面。另一位说他做梦梦到楼梯一直往下走。我一看就知道，不是哪个符出了问题，是我忘了关门。\n\n第二天我请他们回来，只做了三件事：Raku 分开、Om 合上、抖手抖脚后掌心盖脐。十分钟，两个人同时说：「安静了。」\n\n我讲这个例子，不是要吓你，而是要你记住：热、光、感动，都不是完成讯号；能睡得著，才是。 后来我把收束写进每一份讲义的最后一页，连三分钟的示范也不省略。\n\n---\n\n9.3　操作步骤：点化收束六步\n\n1. 确认（1 分钟）：程序已完成，学生坐稳，双脚踏地。\n2. 安静（2 分钟）：不说话，让刚才的内容沉一下。\n3. Raku（2 分钟）：在头顶前方与师生之间各画一次，意向是「分开、落地」。\n4. Om（2 分钟）：头顶上方画一次，唱诵三次，把整场合上。\n5. 落地（2 分钟）：请学生抖手三次、抖脚三次，掌心盖脐，慢慢张眼。\n6. 交代（1 分钟）：提醒对方今天多喝温水、早点睡；若有不适，咨询合适的专业人士。\n\n 语音引导口令（粤语，仅作口令使用）：\n 「Raku——收返，分开，落丹田。Om——合埋个场。抖三下手，抖三下脚，慢慢睁开眼。今日唔好赶，早啲瞓。」\n\n---\n\n9.4　常见误区\n\n误区一：把 Raku 当成第十三个 Karuna 主符。\n它不参加重点，它负责散场。把它放回点化尾声，你就会明白它为什么存在。\n\n误区二：把 CHO-KOO-RAY 讲成「更高级的 Karuna 音」。\n它是臼井系的读音与用法，出现在两本手册的传统点化段落。讲清楚来处，反而更有底气。\n\n误区三：以为用了辅助符就可以不收集同意。\n场域预备与一对一施作是两回事。只要是作用在别人身上，就要先问、先讲清楚、让对方可以随时喊停。\n\n误区四：结束时省掉收功。\n省掉一分钟，换来一晚多梦，不划算。收功不是形式，是卫生。\n\n误区五：把辅助符拿来取代专业协助。\n不论 Raku、CHO-KOO-RAY 或 Om，都不替代医疗诊断、治疗或药物。有任何身心不适，请咨询注册医生或其他合适的专业人士。\n\n---\n\n9.5　本章要点\n\n1. Raku 是散场的符：用于点化尾声，收束、分开气场、落地丹田，不用于个别疗愈。\n2. CHO-KOO-RAY 是臼井系力量符的读音与用法：两本手册的传统点化段落皆有记载，不属 Karuna 十二符。\n3. Kriya 与力量符名称常有混用：名称可以相近，来处必须讲清楚。\n4. 组合三条规则：先结后光、一主一佐、一定要收。\n5. 部二完成：十二符是角色，辅助符是岗位；认清角色与岗位，才进入部三的实务。\n\n---\n\n9.6　练习功课\n\n功课一：散场练习（8 分钟）\n用你自己作对象，按 9.3 的六步走一遍，只把「学生」换成「自己」。做完写一行：「我今天有没有真的收功？」连续三日。\n\n功课二：三规则判例（10 分钟）\n拿三个真实或想像的情境，各写一行：\n- 情境甲：对方头脑很清楚但脚底冰冷 → 我应先选＿＿（规则一）\n- 情境乙：对方有两件事想处理 → 我选的主符是＿＿，佐符是＿＿（规则二）\n- 情境丙：三个人轮流施作完 → 我用＿＿收（规则三）\n\n功课三：给卡片排位（5 分钟）\n把十二张卡排成三排，Raku 放在最外，CHO-KOO-RAY 写在另一张纸上、放在旁边，不要混进十二张里。排完看一眼，心里说一句：「各归其位。」\n\n---\n\n 部二完成。接下来的部三〈行气：疗愈实务〉，我们会把这十四个名字放进真实的场：场地、同意、界线、手位、扫描、调音与远距。符号认清楚了，接下来要学的是——何时把手放下去，何时把手收回来。"
+ }
+}

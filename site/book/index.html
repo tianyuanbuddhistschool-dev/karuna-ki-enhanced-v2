@@ -63,7 +63,7 @@ h1{color:var(--gold);font-size:24px;line-height:1.5;margin:0 0 14px;border-botto
   </div>
   <div class="audio" id="audiobox">
     <button id="play">▶ 聽這一章</button>
-    <span class="lab">粵語男聲 · WanLung</span>
+    <span class="lab" id="au-lab">粵語男聲 · WanLung</span>
     <audio id="au" preload="none" controls></audio>
   </div>
   <div class="points" id="points"></div>
@@ -75,6 +75,9 @@ h1{color:var(--gold);font-size:24px;line-height:1.5;margin:0 0 14px;border-botto
 var IDS=["00_序與導讀","ch01_導論_慈悲不是可憐","ch02_Karuna_Ki_的意義","ch03_源流_從臼井到慈悲","ch04_商標與法務","ch05_符號總覽_次序就是功夫","ch06_一級四符_解結與扎根","ch07_二級四符_智慧與行動","ch08_大師級四符_合一與傳承","ch09_輔助符與_CHO-KOO-RAY","ch10_療癒前的功課_場同意界線","ch11_手位與全身流程","ch12_掃描與調音","ch13_遠距療癒","ch14_第一式_開通道","ch15_第二式_慈悲能量","ch16_第三式_符號冥想","ch17_第四式_調音冥想","ch18_點化是什麼_原理與準備","ch19_一級點化_全文與手勢","ch20_二級點化_全文與手勢","ch21_大師級點化_Fire_Dragon與傳承","ch22_兩日課怎麼排","ch23_常見錯誤Top10與糾正","ch24_考核實習與倫理","ch25_附錄"];
 var PARTS={"00":"序","01":"部一 立心","05":"部二 識符","10":"部三 行氣","14":"部四 入定","18":"部五 承傳","22":"部六 為師","25":"部七 附錄"};
 var cache={},cur=null,lang='yue',i18n={};
+/* 教材语音独立音频站（全新专案，不与其他系统共用） */
+var BOOK_AUDIO='https://karuna-ki-book-audio.pages.dev';
+var VOICE_LABEL={yue:'粵語男聲 · WanLung',zho:'普通話男聲 · Yunxi',eng:'English · Brian',vie:'Tiếng Việt · NamMinh'};
 function partOf(id){var n=parseInt((id.match(/ch(\d+)/)||[])[1]||'0');var p='序';for(var k in PARTS){if(n>=parseInt(k))p=PARTS[k];}return p;}
 function buildSide(){var h='',opts='',last='';IDS.forEach(function(id,i){var p=partOf(id);if(p!==last){h+='<div class="part">'+p+'</div>';last=p;}var nm=id.replace(/^\d+_/,'');h+='<a href="#'+i+'" id="s'+i+'">'+nm+'</a>';opts+='<option value="'+i+'">'+p+' · '+nm+'</option>';});document.getElementById('side').innerHTML=h;var sel=document.getElementById('mselect');sel.innerHTML=opts;sel.onchange=function(){location.hash='#'+this.value;};}
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]});}
@@ -112,8 +115,11 @@ function paint(j){
  var pts=i18n.points;
  if(pts&&pts.length){p.innerHTML='<h3>本章要點 · '+(lang==='yue'?'粵語':lang==='zho'?'普通話':lang==='eng'?'English':'Tiếng Việt')+'</h3><ol>'+pts.map(function(x){return '<li>'+rich(typeof x==='string'?x:(x[lang]||x.yue||''))+'</li>'}).join('')+'</ol>';p.style.display='';}
  else if(j.points&&j.points.length&&lang==='yue'){p.innerHTML='<h3>本章要點</h3><ol>'+j.points.map(function(x){return '<li>'+rich(x)+'</li>'}).join('')+'</ol>';p.style.display='';}else p.style.display='none';
- document.getElementById('body').innerHTML=md(j.text);
- document.getElementById('au').src='/assets/tts/book/'+encodeURIComponent(j.id)+'.mp3';
+ var bodyText=(i18n.text&&i18n.text[lang])||j.text;
+ document.getElementById('body').innerHTML=md(bodyText);
+ var au=document.getElementById('au');
+ au.src=BOOK_AUDIO+'/assets/tts/'+lang+'/'+encodeURIComponent(j.id)+'.mp3';
+ document.getElementById('au-lab').textContent=VOICE_LABEL[lang]||'';
  document.getElementById('play').textContent='▶ 聽這一章';
  window.scrollTo(0,0);
 }
