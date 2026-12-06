@@ -1,6 +1,6 @@
 {
-  "name": "WIN神 慈悲靈氣 · Karuna Ki 四語教學",
-  "short_name": "慈悲靈氣",
+  "name": "WIN神 無上靈氣 · Karuna Ki 四語教學",
+  "short_name": "無上靈氣",
   "description": "Karuna Ki 慈悲靈氣原裝手冊四語教學系統 — 原裝講解＋白話解釋、四語男聲語音導引、離線收聽。",
   "id": "/",
   "start_url": "./?sharecode=GYGKUIROG5&src=pwa",
@@ -20,6 +20,6 @@
   ],
   "shortcuts": [
     { "name": "Aimee 導師手冊", "short_name": "Aimee 版", "url": "./aimee/index.html?sharecode=GYGKUIROG5" },
-    { "name": "Vincent 慈悲靈氣手冊", "short_name": "Vincent 版", "url": "./vincent/index.html?sharecode=GYGKUIROG5" }
+    { "name": "Vincent 無上靈氣手冊", "short_name": "Vincent 版", "url": "./vincent/index.html?sharecode=GYGKUIROG5" }
   ]
 }

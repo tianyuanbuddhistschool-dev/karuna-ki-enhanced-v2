@@ -1,4 +1,4 @@
-/* WIN神 慈悲靈氣 — 全頁面四語字典（粵語／普通話／English／Tiếng Việt）
+/* WIN神 無上靈氣 — 全頁面四語字典（粵語／普通話／English／Tiếng Việt）
    用法：<span data-i18n="audio.play"></span> → 切語言時自動換文字
         data-i18n-html → 換 HTML；data-i18n-title / data-i18n-aria → 換屬性
         JS 內：KK_i18n.t('key', {n: 12})
@@ -113,19 +113,19 @@
     'sym.poster': { yue: '📜 原裝 12 符號總覽圖', zho: '📜 原装 12 符号总览图', eng: '📜 Original 12-symbol chart', vie: '📜 Bảng 12 ký hiệu gốc' },
     'sym.back': { yue: '← 返回手冊列表', zho: '← 返回手册列表', eng: '← Back to manual list', vie: '← Quay lại danh sách' },
     'sym.note1': { yue: '符號圖片來源：Karuna Reiki 公開網站 reiki.info（私人學習用途）。', zho: '符号图片来源：Karuna Reiki 公开网站 reiki.info（私人学习用途）。', eng: 'Symbol images: public Karuna Reiki site reiki.info (private study use).', vie: 'Hình ký hiệu: trang công khai reiki.info (dùng học tập cá nhân).' },
-    'sym.note2': { yue: '文字內容來自《Aimee Phlegar 導師手冊》與《Vincent Amador 慈悲靈氣手冊》繁體中文版 + 白話解釋。', zho: '文字内容来自《Aimee Phlegar 导师手册》与《Vincent Amador 慈悲灵气手册》繁体中文版 + 白话解释。', eng: 'Text from the Aimee Phlegar and Vincent Amador manuals (Chinese translation) plus plain-language explanations.', vie: 'Văn bản lấy từ sách tay Aimee Phlegar và Vincent Amador (bản Trung) kèm phần giải dễ hiểu.' },
+    'sym.note2': { yue: '文字內容來自《Aimee Phlegar 導師手冊》與《Vincent Amador 無上靈氣手冊》繁體中文版 + 白話解釋。', zho: '文字内容来自《Aimee Phlegar 导师手册》与《Vincent Amador 无上灵气手册》繁体中文版 + 白话解释。', eng: 'Text from the Aimee Phlegar and Vincent Amador manuals (Chinese translation) plus plain-language explanations.', vie: 'Văn bản lấy từ sách tay Aimee Phlegar và Vincent Amador (bản Trung) kèm phần giải dễ hiểu.' },
     'sym.note3': { yue: '想聽每個符號嘅示範說明，請入入手冊對應頁按「▶ 播放本頁」。', zho: '想听每个符号的示范说明，请进入手册对应页按「▶ 播放本页」。', eng: 'To hear the spoken description, open the linked manual page and press "Play page".', vie: 'Để nghe thuyết minh, mở trang sách tương ứng và nhấn "Phát trang này".' },
-    'sym.noteAll': { yue: '符號圖片來源：Karuna Reiki 公開網站 reiki.info（私人學習用途）。<br>文字內容來自《Aimee Phlegar 導師手冊》與《Vincent Amador 慈悲靈氣手冊》繁體中文版 + 白話解釋。<br>想聽每個符號嘅示範說明，請入入手冊對應頁按「▶ 播放本頁」。', zho: '符号图片来源：Karuna Reiki 公开网站 reiki.info（私人学习用途）。<br>文字内容来自《Aimee Phlegar 导师手册》与《Vincent Amador 慈悲灵气手册》繁体中文版 + 白话解释。<br>想听每个符号的示范说明，请进入手册对应页按「▶ 播放本页」。', eng: 'Symbol images: public Karuna Reiki site reiki.info (private study use).<br>Text from the Aimee Phlegar and Vincent Amador manuals (Chinese) plus plain-language explanations.<br>To hear the spoken description, open the linked manual page and press "Play page".', vie: 'Hình ký hiệu: trang công khai reiki.info (dùng học tập cá nhân).<br>Văn bản từ sách tay Aimee Phlegar và Vincent Amador (bản Trung) kèm phần giải dễ hiểu.<br>Để nghe thuyết minh, mở trang sách tương ứng và nhấn "Phát trang này".' },
+    'sym.noteAll': { yue: '符號圖片來源：Karuna Reiki 公開網站 reiki.info（私人學習用途）。<br>文字內容來自《Aimee Phlegar 導師手冊》與《Vincent Amador 無上靈氣手冊》繁體中文版 + 白話解釋。<br>想聽每個符號嘅示範說明，請入入手冊對應頁按「▶ 播放本頁」。', zho: '符号图片来源：Karuna Reiki 公开网站 reiki.info（私人学习用途）。<br>文字内容来自《Aimee Phlegar 导师手册》与《Vincent Amador 无上灵气手册》繁体中文版 + 白话解释。<br>想听每个符号的示范说明，请进入手册对应页按「▶ 播放本页」。', eng: 'Symbol images: public Karuna Reiki site reiki.info (private study use).<br>Text from the Aimee Phlegar and Vincent Amador manuals (Chinese) plus plain-language explanations.<br>To hear the spoken description, open the linked manual page and press "Play page".', vie: 'Hình ký hiệu: trang công khai reiki.info (dùng học tập cá nhân).<br>Văn bản từ sách tay Aimee Phlegar và Vincent Amador (bản Trung) kèm phần giải dễ hiểu.<br>Để nghe thuyết minh, mở trang sách tương ứng và nhấn "Phát trang này".' },
     'sym.advNote': { yue: '進階 Karuna 符號，本手冊未收錄專章。', zho: '进阶 Karuna 符号，本手册未收录专章。', eng: 'Advanced Karuna symbol — no dedicated chapter in these manuals.', vie: 'Ký hiệu Karuna nâng cao — sách này chưa có chương riêng.' },
     'sym.aimeeLink': { yue: 'Aimee 手冊 第 {n} 頁', zho: 'Aimee 手册 第 {n} 页', eng: 'Aimee manual p.{n}', vie: 'Sách Aimee trang {n}' },
     'sym.vincentLink': { yue: 'Vincent 手冊 第 {n} 頁', zho: 'Vincent 手册 第 {n} 页', eng: 'Vincent manual p.{n}', vie: 'Sách Vincent trang {n}' },
-    'sym.docTitle': { yue: 'Karuna Ki 符號圖鑑 · WIN神 慈悲靈氣', zho: 'Karuna Ki 符号图鉴 · WIN神 慈悲灵气', eng: 'Karuna Ki Symbol Chart · WIN神 Karuna Ki', vie: 'Bảng Ký hiệu Karuna Ki · WIN神 Karuna Ki' },
+    'sym.docTitle': { yue: 'Karuna Ki 符號圖鑑 · WIN神 無上靈氣', zho: 'Karuna Ki 符号图鉴 · WIN神 无上灵气', eng: 'Karuna Ki Symbol Chart · WIN神 Karuna Ki', vie: 'Bảng Ký hiệu Karuna Ki · WIN神 Karuna Ki' },
     'sym.metaDesc': { yue: 'Karuna Ki 全部符號原版圖 + 手冊原文對照（粵語／白話／English）', zho: 'Karuna Ki 全部符号原版图 + 手册原文对照（粤语／白话／English）', eng: 'Every Karuna Ki symbol drawing with the original manual text (Cantonese / plain Chinese / English).', vie: 'Toàn bộ hình ký hiệu Karuna Ki kèm văn bản gốc (Quảng / dễ hiểu / English).' },
     'sym.loading': { yue: '載入中…', zho: '载入中…', eng: 'Loading…', vie: 'Đang tải…' },
     'sym.fail': { yue: '符號資料載入失敗：{msg}', zho: '符号资料载入失败：{msg}', eng: 'Could not load the symbol data: {msg}', vie: 'Không tải được dữ liệu ký hiệu: {msg}' },
     'sym.close': { yue: '關閉', zho: '关闭', eng: 'Close', vie: 'Đóng' },
     'sym.posterAlt': { yue: '原裝 12 符號總覽圖', zho: '原装 12 符号总览图', eng: 'Original 12-symbol chart', vie: 'Bảng 12 ký hiệu gốc' },
-    'sym.logoAlt': { yue: 'WIN神 慈悲靈氣', zho: 'WIN神 慈悲灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
+    'sym.logoAlt': { yue: 'WIN神 無上靈氣', zho: 'WIN神 无上灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
     'sym.g1': { yue: '一級 · 淨化與基礎', zho: '一级 · 净化与基础', eng: 'Level I · Purification & Foundation', vie: 'Cấp I · Thanh lọc & Nền tảng' },
     'sym.g2': { yue: '二級 · 高我與實現', zho: '二级 · 高我与实现', eng: 'Level II · Higher Self & Manifestation', vie: 'Cấp II · Chân ngã & Hiện thực hóa' },
     'sym.g3': { yue: '大師級 · 系統核心', zho: '大师级 · 系统核心', eng: 'Master · Core of the system', vie: 'Bậc thầy · Cốt lõi hệ thống' },
@@ -144,13 +144,13 @@
     'audio.cardAria': { yue: '語音控制', zho: '语音控制', eng: 'Audio controls', vie: 'Điều khiển âm thanh' },
     'audio.miniAria': { yue: '浮動播放控制', zho: '浮动播放控制', eng: 'Floating playback controls', vie: 'Điều khiển phát nổi' },
     'audio.resumeFloat': { yue: '▶ 繼續播放', zho: '▶ 继续播放', eng: '▶ Resume', vie: '▶ Tiếp tục' },
-    'page.docTitleA': { yue: 'WIN神 慈悲靈氣導師手冊 · Aimee Phlegar 版', zho: 'WIN神 慈悲灵气导师手册 · Aimee Phlegar 版', eng: 'WIN神 Karuna Ki · Instructor Manual, Aimee Phlegar Edition', vie: 'WIN神 Karuna Ki · Sổ tay giảng viên, bản Aimee Phlegar' },
-    'page.docTitleV': { yue: 'WIN神 慈悲靈氣手冊 · Vincent Amador 版', zho: 'WIN神 慈悲灵气手册 · Vincent Amador 版', eng: 'WIN神 Karuna Ki · Manual, Vincent Amador Edition', vie: 'WIN神 Karuna Ki · Sổ tay, bản Vincent Amador' },
+    'page.docTitleA': { yue: 'WIN神 無上靈氣導師手冊 · Aimee Phlegar 版', zho: 'WIN神 无上灵气导师手册 · Aimee Phlegar 版', eng: 'WIN神 Karuna Ki · Instructor Manual, Aimee Phlegar Edition', vie: 'WIN神 Karuna Ki · Sổ tay giảng viên, bản Aimee Phlegar' },
+    'page.docTitleV': { yue: 'WIN神 無上靈氣手冊 · Vincent Amador 版', zho: 'WIN神 无上灵气手册 · Vincent Amador 版', eng: 'WIN神 Karuna Ki · Manual, Vincent Amador Edition', vie: 'WIN神 Karuna Ki · Sổ tay, bản Vincent Amador' },
     'page.metaDescA': { yue: '原裝手冊四語教學系統 · 51 頁 — 四語對照、原裝講解與白話解釋、逐頁語音導引、離線收聽', zho: '原装手册四语教学系统 · 51 页 — 四语对照、原装讲解与白话解释、逐页语音导引、离线收听', eng: 'Original manual in four languages · 51 pages — four-language text, original and plain explanations, per-page narration, offline listening', vie: 'Sách gốc bốn ngôn ngữ · 51 trang — văn bản bốn ngôn ngữ, giải thích bản gốc và dễ hiểu, lời đọc từng trang, nghe ngoại tuyến' },
     'page.metaDescV': { yue: '原裝手冊四語教學系統 · 40 頁 — 四語對照、原裝講解與白話解釋、逐頁語音導引、離線收聽', zho: '原装手册四语教学系统 · 40 页 — 四语对照、原装讲解与白话解释、逐页语音导引、离线收听', eng: 'Original manual in four languages · 40 pages — four-language text, original and plain explanations, per-page narration, offline listening', vie: 'Sách gốc bốn ngôn ngữ · 40 trang — văn bản bốn ngôn ngữ, giải thích bản gốc và dễ hiểu, lời đọc từng trang, nghe ngoại tuyến' },
 
     /* ---------- 手冊說明（教學說明頁） ---------- */
-    'notes.h1': { yue: '使用說明 · WIN神 慈悲靈氣導師手冊', zho: '使用说明 · WIN神 慈悲灵气导师手册', eng: 'How to use · WIN神 Karuna Ki Manual', vie: 'Hướng dẫn sử dụng · WIN神 Sổ tay Karuna Ki' },
+    'notes.h1': { yue: '使用說明 · WIN神 無上靈氣導師手冊', zho: '使用说明 · WIN神 无上灵气导师手册', eng: 'How to use · WIN神 Karuna Ki Manual', vie: 'Hướng dẫn sử dụng · WIN神 Sổ tay Karuna Ki' },
     'notes.p1': { yue: '本系統以原裝手冊為底本，提供四語對照、原裝講解與白話解釋，以及逐頁語音導引。語音全部採用男聲預錄音檔，適合打坐、靜坐時聆聽。', zho: '本系统以原装手册为底本，提供四语对照、原装讲解与白话解释，以及逐页语音导引。语音全部采用男声预录音档，适合打坐、静坐时聆听。', eng: 'Built from the original manual, with four-language text, original explanations, plain-language explanations and per-page male-voice narration — ideal for meditation.', vie: 'Dựa trên sách gốc, có 4 ngôn ngữ, giải thích bản gốc lẫn dễ hiểu, kèm lời đọc nam giọng từng trang — rất hợp ngồi thiền.' },
     'notes.h2': { yue: '一、四語切換', zho: '一、四语切换', eng: '1. Switching language', vie: '1. Đổi ngôn ngữ' },
     'notes.p2': { yue: '頁首四個語言鍵：粵語／普通話／English／Tiếng Việt。按下後整頁文字、介面按鈕同語音會一齊切換。', zho: '页首四个语言键：粤语／普通话／English／Tiếng Việt。按下后整页文字、界面按钮与语音会一起切换。', eng: 'The four tabs at the top switch the text, every button and the narration together.', vie: 'Bốn nút ngôn ngữ trên đầu trang đổi cả văn bản, nút bấm và giọng đọc.' },
@@ -172,7 +172,7 @@
     'home.tagA': { yue: '51 頁 · 1520 段', zho: '51 页 · 1520 段', eng: '51 pages · 1520 sections', vie: '51 trang · 1520 đoạn' },
     'home.tagV': { yue: '40 頁 · 1332 段', zho: '40 页 · 1332 段', eng: '40 pages · 1332 sections', vie: '40 trang · 1332 đoạn' },
     'home.tagS': { yue: '18 個符號 · 原版圖 + 原文對照', zho: '18 个符号 · 原版图 + 原文对照', eng: '18 symbols · original art + text', vie: '18 ký hiệu · hình gốc + đối chiếu' },
-    'home.title': { yue: 'WIN神 慈悲靈氣', zho: 'WIN神 慈悲灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
+    'home.title': { yue: 'WIN神 無上靈氣', zho: 'WIN神 无上灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
     'home.install': { yue: '⬇ 安裝到手機桌面', zho: '⬇ 安装到手机桌面', eng: '⬇ Install to home screen', vie: '⬇ Cài lên màn hình chính' },
     'home.installHint': { yue: 'iPhone：Safari 分享 →「加入主畫面」；Android：Chrome 右上角 →「安裝應用程式」。安裝後開啟即黑底金 logo，唔會白屏。', zho: 'iPhone：Safari 分享 →「加入主画面」；Android：Chrome 右上角 →「安装应用」。安装后开启即黑底金 logo，不会白屏。', eng: 'iPhone: Safari Share → "Add to Home Screen"; Android: Chrome menu → "Install app". Once installed it opens with a black-and-gold splash, never a white screen.', vie: 'iPhone: Safari Chia sẻ → "Thêm vào Màn hình chính"; Android: Chrome → "Cài đặt ứng dụng". Sau khi cài, app mở với nền đen logo vàng, không bao giờ màn hình trắng.' },
     'home.foot': { yue: '語音：粵語 WanLung／普通話 Yunxi／英文 Guy／越南 NamMinh，全部男聲、正常速度。', zho: '语音：粤语 WanLung／普通话 Yunxi／英文 Guy／越南 NamMinh，全部男声、正常速度。', eng: 'Voices: Cantonese WanLung · Mandarin Yunxi · English Guy · Vietnamese NamMinh — all male, normal speed.', vie: 'Giọng: Quan Truong Long · Phổ thu Vân Hy · Anh Guy · Việt Nam Minh — toàn nam, tốc độ bình thường.' },
@@ -186,12 +186,12 @@
     'home.openChart': { yue: '開啟圖鑑 →', zho: '打开图鉴 →', eng: 'Open chart →', vie: 'Mở bảng ký hiệu →' },
 
     /* ---------- 首頁：頁面標題、卡片標題、作者行 ---------- */
-    'home.docTitle': { yue: 'WIN神 慈悲靈氣 · 原裝手冊四語教學系統', zho: 'WIN神 慈悲灵气 · 原装手册四语教学系统', eng: 'WIN神 Karuna Ki · Original Manuals in Four Languages', vie: 'WIN神 Karuna Ki · Sách gốc bốn ngôn ngữ' },
+    'home.docTitle': { yue: 'WIN神 無上靈氣 · 原裝手冊四語教學系統', zho: 'WIN神 无上灵气 · 原装手册四语教学系统', eng: 'WIN神 Karuna Ki · Original Manuals in Four Languages', vie: 'WIN神 Karuna Ki · Sách gốc bốn ngôn ngữ' },
     'home.metaDesc': { yue: 'Karuna Ki 慈悲靈氣原裝手冊四語教學系統 — Aimee Phlegar 版與 Vincent Amador 版，原裝講解＋白話解釋，四語男聲語音導引，支援離線收聽', zho: 'Karuna Ki 慈悲灵气原装手册四语教学系统 — Aimee Phlegar 版与 Vincent Amador 版，原装讲解＋白话解释，四语男声语音导引，支持离线收听', eng: 'Karuna Ki original manuals in four languages — the Aimee Phlegar and Vincent Amador editions, with plain-language notes, male narration in four languages and offline listening.', vie: 'Sách gốc Karuna Ki bốn ngôn ngữ — bản Aimee Phlegar và Vincent Amador, giải thích dễ hiểu, lời đọc nam bốn ngôn ngữ, nghe được ngoại tuyến.' },
-    'home.brand': { yue: 'WIN神 慈悲靈氣', zho: 'WIN神 慈悲灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
+    'home.brand': { yue: 'WIN神 無上靈氣', zho: 'WIN神 无上灵气', eng: 'WIN神 Karuna Ki', vie: 'WIN神 Karuna Ki' },
     'home.brandSub': { yue: 'KARUNA KI · 四語教學', zho: 'KARUNA KI · 四语教学', eng: 'KARUNA KI · FOUR LANGUAGES', vie: 'KARUNA KI · BỐN NGÔN NGỮ' },
     'home.cardA': { yue: '導師手冊 · Aimee Phlegar 版', zho: '导师手册 · Aimee Phlegar 版', eng: 'Instructor Manual · Aimee Phlegar Edition', vie: 'Sổ tay giảng viên · Bản Aimee Phlegar' },
-    'home.cardV': { yue: '慈悲靈氣手冊 · Vincent Amador 版', zho: '慈悲灵气手册 · Vincent Amador 版', eng: 'Karuna Ki Manual · Vincent Amador Edition', vie: 'Sổ tay Karuna Ki · Bản Vincent Amador' },
+    'home.cardV': { yue: '無上靈氣手冊 · Vincent Amador 版', zho: '无上灵气手册 · Vincent Amador 版', eng: 'Karuna Ki Manual · Vincent Amador Edition', vie: 'Sổ tay Karuna Ki · Bản Vincent Amador' },
     'home.cardS': { yue: 'Karuna Ki 符號圖鑑', zho: 'Karuna Ki 符号图鉴', eng: 'Karuna Ki Symbol Chart', vie: 'Bảng Ký hiệu Karuna Ki' },
     'home.authorA': { yue: 'Aimee Phlegar ©2017', zho: 'Aimee Phlegar ©2017', eng: 'Aimee Phlegar ©2017', vie: 'Aimee Phlegar ©2017' },
     'home.authorV': { yue: 'Vincent Amador（Karuna Ki 創立者）', zho: 'Vincent Amador（Karuna Ki 创立者）', eng: 'Vincent Amador (founder of Karuna Ki)', vie: 'Vincent Amador (người sáng lập Karuna Ki)' },

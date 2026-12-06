@@ -1,4 +1,4 @@
-/* WIN神 慈悲靈氣 · Service Worker
+/* WIN神 無上靈氣 · Service Worker
    職責：
    1) 應用外殼快取（HTML / CSS / JS / 圖示）→ 離線都開得返
    2) 語音 MP3 永久快取（kk-audio-v1）→ 一經下載，離線照播
