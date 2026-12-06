@@ -11,6 +11,30 @@
 (function () {
   'use strict';
 
+  /* ---------- 0a. 原生 APP 手勢：禁用下拉刷新（2026-12-06） ----------
+     CSS overscroll-behavior 對 Chrome/Android 已足夠；
+     iOS standalone PWA 無 overscroll 支援，要用 touch 手勢喺頂部阻止。
+     只攔「頁面已喺頂 + 手指向下拉」，唔影響正常捲動／面板內捲動。 */
+  (function () {
+    var y0 = null, atTop = false;
+    function scrollTop() {
+      return window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+    }
+    document.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { y0 = null; return; }
+      y0 = e.touches[0].clientY;
+      atTop = scrollTop() <= 0;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (y0 === null || e.touches.length !== 1 || !atTop) return;
+      var dy = e.touches[0].clientY - y0;
+      if (dy > 0 && scrollTop() <= 0) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+    document.addEventListener('touchend', function () { y0 = null; atTop = false; }, { passive: true });
+  })();
+
   /* ---------- 0. 環境與工具 ---------- */
   var DONE_KEY = 'kk_enhance_bound';
   if (window[DONE_KEY]) return;              // 防止重複綁定

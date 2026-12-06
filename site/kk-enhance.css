@@ -269,3 +269,82 @@ html[data-theme="light"] .kk-stat{background:rgba(255,255,255,.55)}
   *{scroll-behavior:auto !important}
   #kk-dock .kk-fab,.card,.para{transition:none !important}
 }
+
+/* ============================================================
+   7. 浮動掣統一排位（2026-12-06 修復互相遮擋）
+   右下角原本四組固定元素各自絕對定位、z-index 不一，
+   實測重疊：dock 蓋住 login / BGM / flow 入口。
+   統一改為「左下 → 右上」一列堆疊，全部同一 right 對齊、逐層遞升。
+   用 --kk-fab-base 統一基準；迷你播放器出現時整體上移 78px。
+   ============================================================ */
+:root{
+  --kk-fab-base:14px;
+  --kk-fab-gap:10px;
+  --kk-fab-h:34px;      /* BGM / 登入 膠囊高度 */
+  --kk-fab-round:52px;  /* dock / flow 圓掣直徑 */
+}
+body.has-mini{--kk-fab-base:calc(78px + 14px)}
+
+/* BGM（神聖本源）：最底層 */
+#kk-bgm-btn{
+  right:var(--kk-fab-right,12px) !important;
+  bottom:calc(var(--kk-fab-base) + env(safe-area-inset-bottom,0px)) !important;
+  z-index:70 !important;
+}
+/* 登入掣：BGM 之上 */
+.kk-sync-btn{
+  right:var(--kk-fab-right,12px) !important;
+  bottom:calc(var(--kk-fab-base) + var(--kk-fab-h) + var(--kk-fab-gap) + env(safe-area-inset-bottom,0px)) !important;
+  z-index:72 !important;
+}
+body.has-mini .kk-sync-btn{transform:none !important;opacity:1 !important}
+/* 場景引導 ✧：登入之上 */
+#kfe{
+  right:var(--kk-fab-right,12px) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) + env(safe-area-inset-bottom,0px)) !important;
+  z-index:74 !important;
+}
+#kfe-btn{width:var(--kk-fab-round) !important;height:var(--kk-fab-round) !important}
+/* 工具列 dock（搜尋／書籤／進度）：最上層，三掣改「橫排」避免超高 */
+#kk-dock{
+  right:var(--kk-fab-right,12px) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) * 2 + var(--kk-fab-gap) + env(safe-area-inset-bottom,0px)) !important;
+  flex-direction:row !important;
+  gap:var(--kk-fab-gap) !important;
+  z-index:76 !important;
+}
+#kk-dock .kk-fab{width:var(--kk-fab-round) !important;height:var(--kk-fab-round) !important}
+#kk-panel{
+  right:calc(var(--kk-fab-right,12px) + var(--kk-fab-round) * 3 + var(--kk-fab-gap) * 2 + 10px) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) * 3 + var(--kk-fab-gap) * 2 + env(safe-area-inset-bottom,0px)) !important;
+  width:min(420px,calc(100vw - 200px)) !important;
+  max-height:min(62vh,540px) !important;
+  z-index:78 !important;
+}
+/* toast 上移，唔好壓住任何掣 */
+#kk-toast,.kk-toast{bottom:calc(var(--kk-fab-base) + 210px + env(safe-area-inset-bottom,0px)) !important}
+
+@media(max-width:640px){
+  :root{--kk-fab-right:12px;--kk-fab-gap:8px;--kk-fab-round:46px;--kk-fab-h:32px}
+  #kk-panel{
+    right:12px !important;
+    left:12px !important;
+    bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) * 3 + var(--kk-fab-gap) * 2 + env(safe-area-inset-bottom,0px)) !important;
+    width:auto !important;
+    max-height:min(58vh,500px) !important;
+  }
+}
+/* 首頁登入掣係靜態喺內容度，唔好被上面 fixed 規則影響 */
+body.kk-home .kk-sync-btn{position:static !important;right:auto !important;bottom:auto !important}
+
+/* ============================================================
+   8. 原生 APP 手勢：禁用下拉刷新 + 橡皮筋（2026-12-06）
+   Chrome / Android：overscroll-behavior 直接封掉 pull-to-refresh
+   iOS standalone：需配合 kk-enhance.js 嘅 touchmove 防護
+   ============================================================ */
+html,body{
+  overscroll-behavior:none !important;
+  overscroll-behavior-y:none !important;
+  -webkit-overflow-scrolling:touch;
+}
+

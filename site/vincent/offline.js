@@ -44,6 +44,10 @@
     return u + (u.indexOf('?') >= 0 ? '&' : '?') + 'sharecode=' + encodeURIComponent(sc);
   }
   function pathOf(url) { try { return new URL(url, ORIGIN).pathname; } catch (e) { return url; } }
+  // 統一 key：cache 入面係跨域完整 URL，但 refreshHave() 存落 st.have 嘅係 pathname。
+  // 之前直接用 have[t.path]（完整 URL）查 → 永遠 miss → 每次 refresh 都重新下載全部。
+  // 所有 lookup 一律先經 keyOf() 轉做 pathname，先可以對得上。
+  function keyOf(p) { return pathOf(p); }
 
   function loadPlan() {
     try { return JSON.parse(localStorage.getItem(PLAN_KEY) || 'null'); } catch (e) { return null; }
@@ -144,7 +148,7 @@
 
     refreshHave().then(function (have) {
       return buildTasks(plan).then(function (tasks) {
-        var todo = tasks.filter(function (t) { return !have[t.path]; });
+        var todo = tasks.filter(function (t) { return !have[keyOf(t.path)]; });
         st.total = todo.length;
         render();
         if (!todo.length) { finish(); return; }
@@ -166,7 +170,7 @@
       if (st.stop) return Promise.resolve();
       if (idx >= todo.length) return Promise.resolve();
       var t = todo[idx++];
-      if (st.have && st.have[t.path]) { if (!isRetry) st.done++; tick(); return worker(); }
+      if (st.have && st.have[keyOf(t.path)]) { if (!isRetry) st.done++; tick(); return worker(); }
       // 用 query 標記（dl=1）而唔用自訂 header：自訂 header 會令跨域請求
       // 多觸發一次 CORS preflight（OPTIONS），每段都慢一個來回，實測拖慢幾倍。
       var dlUrl = withShare(t.path);
@@ -185,7 +189,7 @@
           });
         })
         .then(function () {
-          if (st.have) st.have[t.path] = 1;
+          if (st.have) st.have[keyOf(t.path)] = 1;
           if (!isRetry) st.done++;
           tick();
           return worker();
@@ -529,7 +533,7 @@
         return;
       }
       buildTasks(plan).then(function (tasks) {
-        var miss = tasks.filter(function (t) { return !st.have[t.path]; });
+        var miss = tasks.filter(function (t) { return !st.have[keyOf(t.path)]; });
         if (miss.length) {
           st.total = miss.length; st.done = 0; st.mode = 'run';
           start();
