@@ -8,15 +8,15 @@
 :root{--bg:#0b0b0d;--card:#141417;--line:rgba(212,175,55,.22);--gold:#d4af37;--gold2:#f0d67a;--ink:#ececef;--dim:#9a9aa2}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%}
-body{background:radial-gradient(1200px 600px at 50% -10%,#1a1a20,#0b0b0d 60%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Microsoft JhengHei",sans-serif;display:flex;flex-direction:column;min-height:100%;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1a1a20,#0b0b0d 60%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC","Microsoft JhengHei",sans-serif;display:flex;flex-direction:column;min-height:100%;overflow-x:hidden;overflow-y:auto;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
 a{color:var(--dim);text-decoration:none;font-size:13px}
-.top{display:flex;justify-content:space-between;align-items:center;opacity:.85}
-.courses{display:flex;gap:6px;overflow-x:auto;padding:8px 0 12px;-webkit-overflow-scrolling:touch}
-.courses a{flex:0 0 auto;padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--dim);background:var(--card)}
+.top{display:flex;justify-content:space-between;align-items:center;opacity:.85;flex:0 0 auto}
+.courses{display:flex;align-items:center;gap:6px;overflow-x:auto;overflow-y:hidden;padding:8px 0 12px;-webkit-overflow-scrolling:touch;flex:0 0 auto}
+.courses a{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:32px;line-height:1;white-space:nowrap;padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--dim);background:var(--card)}
 .courses a.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00;border-color:transparent;font-weight:700}
-h1{font-size:17px;font-weight:500;margin:14px 0 2px;letter-spacing:.02em}
-.sub{font-size:12.5px;color:var(--dim);margin:0 0 18px}
-.ring{position:relative;width:min(78vw,300px);aspect-ratio:1;margin:4px auto 10px}
+h1{font-size:17px;font-weight:500;margin:14px 0 2px;letter-spacing:.02em;flex:0 0 auto}
+.sub{font-size:12.5px;color:var(--dim);margin:0 0 18px;flex:0 0 auto}
+.ring{position:relative;width:min(78vw,300px);aspect-ratio:1;margin:4px auto 10px;flex:0 0 auto}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring .bg{fill:none;stroke:rgba(255,255,255,.07);stroke-width:6}
 .ring .fg{fill:none;stroke:var(--gold);stroke-width:6;stroke-linecap:round;transition:stroke-dashoffset .5s linear}
@@ -24,13 +24,13 @@ h1{font-size:17px;font-weight:500;margin:14px 0 2px;letter-spacing:.02em}
 #time{font-size:44px;font-weight:300;letter-spacing:.04em;font-variant-numeric:tabular-nums}
 #stage{font-size:13px;color:var(--gold2);margin-top:6px;letter-spacing:.06em}
 #hint{font-size:11.5px;color:var(--dim);margin-top:10px;padding:0 24px;line-height:1.5}
-.btns{display:flex;gap:10px;margin:8px 0 16px}
+.btns{display:flex;gap:10px;margin:8px 0 16px;flex:0 0 auto}
 button{flex:1;border:0;border-radius:14px;padding:15px 10px;font-size:15px;font-family:inherit;font-weight:500;letter-spacing:.04em}
 #play{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00;box-shadow:0 8px 24px rgba(212,175,55,.22)}
 #reset{flex:0 0 78px;background:var(--card);color:var(--dim);border:1px solid var(--line)}
 #bgmBtn{flex:0 0 auto;min-width:74px;padding:0 10px;background:var(--card);color:var(--dim);border:1px solid var(--line);font-size:13px}
 #bgmBtn.on{color:#231c00;background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:transparent}
-.stages{display:flex;flex-direction:column;gap:6px;overflow:auto;padding-bottom:8px}
+.stages{display:flex;flex-direction:column;gap:6px;overflow:auto;padding-bottom:8px;flex:1 1 auto;min-height:120px}
 .st{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:11px;background:var(--card);border:1px solid transparent;font-size:13px;color:var(--dim);transition:.25s}
 .st .t{font-variant-numeric:tabular-nums;font-size:11.5px;opacity:.7;min-width:42px}
 .st.on{border-color:var(--line);color:var(--ink);background:#1b1b20}
@@ -42,7 +42,7 @@ button{flex:1;border:0;border-radius:14px;padding:15px 10px;font-size:15px;font-
 .end .big{font-size:19px;color:var(--gold2);margin-bottom:10px}
 .end p{font-size:13.5px;color:var(--dim);line-height:1.7;max-width:320px}
 .end button{width:100%;max-width:300px;margin-top:18px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231c00}
-.note{font-size:11px;color:#6a6a72;text-align:center;line-height:1.6;margin-top:6px}
+.note{font-size:11px;color:#6a6a72;text-align:center;line-height:1.6;margin-top:6px;flex:0 0 auto}
 </style>
 </head>
 <body>
