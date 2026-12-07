@@ -298,25 +298,32 @@ body.has-mini{--kk-fab-base:calc(78px + 14px)}
   z-index:72 !important;
 }
 body.has-mini .kk-sync-btn{transform:none !important;opacity:1 !important}
-/* 場景引導 ✧：登入之上 */
-#kfe{
-  right:var(--kk-fab-right,12px) !important;
-  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) + env(safe-area-inset-bottom,0px)) !important;
-  z-index:74 !important;
-}
-#kfe-btn{width:var(--kk-fab-round) !important;height:var(--kk-fab-round) !important}
-/* 工具列 dock（搜尋／書籤／進度）：最上層，三掣改「橫排」避免超高 */
+/* 工具列 dock（搜尋／書籤／進度）：登入之上，三掣「橫排」 */
 #kk-dock{
   right:var(--kk-fab-right,12px) !important;
-  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) * 2 + var(--kk-fab-gap) + env(safe-area-inset-bottom,0px)) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + env(safe-area-inset-bottom,0px)) !important;
   flex-direction:row !important;
   gap:var(--kk-fab-gap) !important;
-  z-index:76 !important;
+  z-index:74 !important;
 }
 #kk-dock .kk-fab{width:var(--kk-fab-round) !important;height:var(--kk-fab-round) !important}
+/* 場景引導 ✧：放最頂！選單向上展開時上方全空，永遠唔會壓住任何掣
+   （2026-12-07 修：原本喺 dock 下面，選單一開即被 dock 蓋住「點化流程」） */
+#kfe{
+  right:var(--kk-fab-right,12px) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) + var(--kk-fab-gap) + env(safe-area-inset-bottom,0px)) !important;
+  z-index:76 !important;
+}
+#kfe-btn{width:var(--kk-fab-round) !important;height:var(--kk-fab-round) !important}
+/* 選單本身再抬一層，並限制高度可滾動（短螢幕安全） */
+#kfe-menu{
+  z-index:77 !important;
+  max-height:min(52vh,300px) !important;
+  overflow-y:auto !important;
+}
 #kk-panel{
   right:calc(var(--kk-fab-right,12px) + var(--kk-fab-round) * 3 + var(--kk-fab-gap) * 2 + 10px) !important;
-  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + var(--kk-fab-round) * 3 + var(--kk-fab-gap) * 2 + env(safe-area-inset-bottom,0px)) !important;
+  bottom:calc(var(--kk-fab-base) + (var(--kk-fab-h) + var(--kk-fab-gap)) * 2 + env(safe-area-inset-bottom,0px)) !important;
   width:min(420px,calc(100vw - 200px)) !important;
   max-height:min(62vh,540px) !important;
   z-index:78 !important;

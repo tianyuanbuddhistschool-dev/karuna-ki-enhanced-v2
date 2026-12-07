@@ -38,7 +38,16 @@
       + '<button id="kfe-btn" title="場景式語音引導" aria-label="場景式語音引導">✧</button>';
     document.body.appendChild(root);
     var btn = document.getElementById('kfe-btn'), menu = document.getElementById('kfe-menu');
-    btn.addEventListener('click', function (e) { e.stopPropagation(); menu.classList.toggle('open'); });
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var willOpen = !menu.classList.contains('open');
+      /* 互斥：開場景選單前，先關掉搜尋／書籤／進度面板，避免兩層互相遮擋 */
+      if (willOpen) {
+        var kp = document.getElementById('kk-panel');
+        if (kp) kp.classList.remove('open');
+      }
+      menu.classList.toggle('open');
+    });
     document.addEventListener('click', function (e) {
       if (!root.contains(e.target)) menu.classList.remove('open');
     });
