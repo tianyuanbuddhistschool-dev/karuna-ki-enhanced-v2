@@ -89,7 +89,7 @@ var BASE=(LESSON==='L1'?'':'');
 var MF=(LESSON==='L1'?'l1':LESSON.toLowerCase())+'.json';
 /* 音頻全部托管喺今次新建嘅獨立專案（同舊站完全無共用） */
 var AUDIO_ORIGIN='https://karuna-ki-vincent-audio-v2.pages.dev';
-var BGM_SRC='https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3';
+var BGM_SRC='https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3?v=2';
 var NEXT={L1:'L2 心源符號',L2:'L3 Zonar 解結',L3:'L4 Halu 破妄',L4:'L5 Rama 扎根',L5:'L6 掃描療癒',L6:'L7 二級四符',L7:'L8 遠距療癒',L8:'L9 調音唱誦',L9:'L10 大師級四符',L10:'L11 點化流程',L11:'L12 教與傳・倫理・個案',L12:null};
 var LESSON_NAMES={L1:'L1 · 立心與通道',L2:'L2 · 心源 Harth',L3:'L3 · 解結 Zonar',L4:'L4 · 破妄 Halu',L5:'L5 · 扎根 Rama',L6:'L6 · 掃描自我療癒',L7:'L7 · 二級四符',L8:'L8 · 遠距療癒',L9:'L9 · 調音與唱誦',L10:'L10 · 大師級四符',L11:'L11 · 點化流程',L12:'L12 · 教與傳・倫理・個案記錄'};
 document.title=LESSON+' · 慈悲靈氣引導';
@@ -97,7 +97,8 @@ document.querySelectorAll('#courses a').forEach(function(a){if(a.getAttribute('d
 
 var M={parts:[],total:1031},C=2*Math.PI*94,idx=0,elapsedBase=0,wake=null;
 var bgm=document.getElementById('bgm'),bgmBtn=document.getElementById('bgmBtn'),bgmOn=true;
-bgm.volume=1.0;
+/* BGM 檔已加大 6dB（輝哥要求），此頁有人聲配音，故 BGM 用 0.65 保持人聲清晰 */
+bgm.volume=0.65;
 function bgmPlay(){if(!bgmOn)return;var p=bgm.play();if(p&&p.catch)p.catch(function(){});}
 function bgmPause(){try{bgm.pause()}catch(e){}}
 function bgmStop(){bgmPause();try{bgm.currentTime=0}catch(e){}}

@@ -10,10 +10,10 @@
 
     var a = document.createElement('audio');
     a.id = 'kk-bgm';
-    a.src = 'https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3';
+    a.src = 'https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3?v=2';
     a.loop = true;
     a.preload = 'auto';
-    a.volume = 1.0;      /* 檔案本身已壓到 -30dB（人聲 -25dB 之下），呢處唔再衰減 */
+    a.volume = 1.0;      /* 檔案已加大 6dB（mean -18dB / peak -3.9dB），呢處唔再衰減 */
     a.setAttribute('playsinline', '');
     a.setAttribute('x-webkit-airplay', 'allow');
     a.setAttribute('disableRemotePlayback', '');        /* 避免被投屏搶走 */

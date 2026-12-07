@@ -35,8 +35,8 @@
   fetch(DATA_URL).then(function (r) { return r.json(); }).then(function (d) {
     S.steps = d.steps || [];
     S.audio = $('flow-audio'); S.bgm = $('flow-bgm');
-    S.bgm.src = d.bgm || 'https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3';
-    S.bgm.volume = 1.0;
+    S.bgm.src = d.bgm || 'https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3?v=2';
+    S.bgm.volume = 0.65;   /* BGM 檔已加大 6dB；此頁有人聲引導，BGM 保持 0.65 唔蓋住人聲 */
     document.title = (d.title || '語音引導') + ' · 場景式';
     $('flow-title').textContent = d.title || '語音引導';
     $('flow-meta').textContent = S.steps.length + ' 個步驟 · 約 ' + Math.round((d.total || 0) / 60) + ' 分鐘 · 粵語男聲';
