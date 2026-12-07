@@ -184,6 +184,36 @@
     }
   }
 
+  /* ★ 播完最後一段：保持「已暫停」嘅媒體會話，唔好清成 'none'。
+     原因（2026-12-07 實測）：Android 一見 playbackState='none' 就會收走媒體通知，
+     之後鎖屏／切去背景，系統就會回收成個 PWA —— 用戶見到「聽完之後個 app 消失咗」。
+     其他佛音／真言類 app 播完都係停喺「已暫停」，所以一直留在背景等用戶自己關。
+     呢度只 pause、保留音源同 metadata，通知會顯示「已暫停」，撳播放可以再聽。 */
+  function holdSession() {
+    state.token++;
+    if (state.audio) {
+      var a = state.audio;
+      try { a.onended = null; a.onerror = null; a.ontimeupdate = null; } catch (e) {}
+      try { a.pause(); } catch (e) {}
+      // 唔 removeAttribute('src')、唔 load()：保留音源，媒體會話才唔會消失
+    }
+    hideResume();
+    if ('mediaSession' in navigator) {
+      try { navigator.mediaSession.playbackState = 'paused'; } catch (e) {}
+      if (state.audio && isFinite(state.audio.duration) && state.audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: state.audio.duration,
+            playbackRate: state.speed || 1,
+            position: Math.min(state.audio.duration, Math.max(0, state.audio.currentTime || 0))
+          });
+        } catch (e) {}
+      }
+      // 播完後仍然可以撳通知上嘅「播放」由頭再聽
+      try { navigator.mediaSession.setActionHandler('play', function () { toggle(); }); } catch (e) {}
+    }
+  }
+
   function playCurrent() {
     if (!state.playing) return;
     var item = state.queue[state.index];
@@ -285,7 +315,7 @@
     next();
   }
   function finish() {
-    cancel(); clearActive();
+    holdSession(); clearActive();
     state.failStreak = 0;
     state.playing = false; state.paused = false; state.blocked = false;
     emit();
