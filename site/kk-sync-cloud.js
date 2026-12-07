@@ -59,6 +59,13 @@
     if (t) opt.headers.Authorization = 'Bearer ' + t;
     if (body !== undefined) opt.body = JSON.stringify(body);
     return fetch(API + path, opt).then(function (r) {
+      // 401／403 = 帳號已刪除、或在其他裝置被登出 → 即時清走死 token，
+      // 唔好一直帶住佢重試，介面重開時會正確顯示「☁ 未登入」。
+      if (r.status === 401 || r.status === 403) {
+        try { localStorage.removeItem(TK_KEY); } catch (e) {}
+        try { window.dispatchEvent(new Event('kk-auth-expired')); } catch (e) {}
+        throw new Error('HTTP ' + r.status);
+      }
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     });
