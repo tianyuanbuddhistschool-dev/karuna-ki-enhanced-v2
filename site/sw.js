@@ -1,11 +1,11 @@
-/* WIN神 無上靈氣 · Service Worker
+/* WIN神 無限靈氣 · Service Worker
    職責：
    1) 應用外殼快取（HTML / CSS / JS / 圖示）→ 離線都開得返
    2) 語音 MP3 永久快取（kk-audio-v1）→ 一經下載，離線照播
    注意：語音快取唔會隨版本更新被清除，唔會要你重複下載。 */
 'use strict';
 
-var VERSION = 'v8';
+var VERSION = 'v9';
 var SHELL = 'kk-shell-' + VERSION;
 var AUDIO = 'kk-audio-v1';
 var CONTENT = 'kk-content-v1';   // 文字內容（chunk / manifest / 語音清單）永久快取，跟版本無關
