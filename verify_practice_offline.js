@@ -1,5 +1,5 @@
 /* 隨身練習 · 離線能力實測（靜音 Chrome / CDP）
-   流程：在線開啟 → 等自動預取 81 檔 → 斷網 → 重新載入 → 播粵語 → 切越南語再播
+   流程：在線開啟 → 等自動預取當前語言 43 檔 → 斷網 → 重新載入 → 播粵語 → 播另一場景
    證明：地鐵／行山冇訊號都照樣播得到，而且唔會重複下載。 */
 const CDP = process.env.CDP || 'http://127.0.0.1:9261';
 const BASE = process.env.URL_BASE || 'https://staging.karuna-ki-enhanced-v2.pages.dev';
@@ -71,7 +71,7 @@ async function waitFor(fn, ms = 20000, step = 400) {
   }, 120000, 800);
   const info = done || await ev('window.KKP.info()');
   log(!!done, '預取完成', `have=${info.offHave}/${info.offTotal}`);
-  log(info.offHave >= 80, '四語音檔齊（>=80）', `have=${info.offHave}`);
+  log(info.offHave >= 43, '當前語言全部段落 + BGM 已備（>=43）', `have=${info.offHave}/${info.offTotal}`);
 
   const cached = await ev(`(async()=>{ const c=await caches.open('kk-audio-v1'); const ks=await c.keys();
     let real=0, html=0, total=0;
@@ -79,7 +79,7 @@ async function waitFor(fn, ms = 20000, step = 400) {
       const r=await c.match(k); const ct=(r&&r.headers.get('content-type'))||'';
       if(/text\\/html/i.test(ct)) html++; else real++; }
     return {total,real,html}; })()`);
-  log(cached && cached.real >= 80 && cached.html === 0, '快取內全為真音檔（無 HTML 假檔）',
+  log(cached && cached.real >= 43 && cached.html === 0, '快取內全為真音檔（無 HTML 假檔）',
     cached ? `real=${cached.real} html=${cached.html}` : 'null');
 
   const note = await ev(`document.getElementById('offNote').textContent`);
@@ -107,14 +107,14 @@ async function waitFor(fn, ms = 20000, step = 400) {
   log(!!playing, '斷網下粵語音檔真正播放', playing ? `t=${playing.auTime.toFixed(2)}s` : 'timeout');
   log(playing && /practice\/yue\//.test(playing.auSrc), '用粵語音檔', playing ? playing.auSrc.slice(-24) : '-');
 
-  // 斷網下切越南語再播（證明四語全部離線可用）
-  await ev(`window.KKP.setLang('vie')`);
-  await sleep(1500);
-  const vie = await waitFor(async () => {
+  // 斷網下播另一場景（證明唔止一段可用）
+  await ev(`window.KKP.stop()`); await sleep(700);
+  await ev(`window.KKP.start('firedragon')`);
+  const sec = await waitFor(async () => {
     const i = await ev('window.KKP.info()');
-    return i && /practice\/vie\//.test(i.auSrc) && i.auTime > 0.8 ? i : null;
+    return i && /practice\/yue\/f01\.mp3/.test(i.auSrc) && i.auTime > 0.8 ? i : null;
   }, 25000);
-  log(!!vie, '斷網下切越南語照播', vie ? `t=${vie.auTime.toFixed(2)}s` : 'timeout');
+  log(!!sec, '斷網下播火龍呼吸法照播（跨場景）', sec ? `t=${sec.auTime.toFixed(2)}s` : 'timeout');
 
   await ev(`window.KKP.stop()`);
   await sleep(600);

@@ -54,9 +54,23 @@
     if (pl) pl.textContent = LANG_SHORT[lang];
   }
 
+  var LEAD = {
+    yue: '行住、搭住車、揸住車，或者坐低練呼吸法。<br>全程語音引導，唔需要睇屏幕、唔需要按掣。',
+    zho: '行走、乘车、开车，或者坐着练呼吸法。<br>全程语音引导，不需要看屏幕、不需要按键。',
+    eng: 'Walk, ride, drive — or sit and breathe.<br>Fully voice-guided: no screen, no buttons.',
+    vie: 'Đi bộ, đi xe, lái xe — hoặc ngồi thở.<br>Hướng dẫn bằng giọng nói: không cần nhìn màn hình, không cần bấm.'
+  };
+
   function renderCards() {
     var html = '';
+    var lastGroup = null;
     D.scenes.forEach(function (s) {
+      var g = s.group || 'scene';
+      if (g !== lastGroup) {
+        var lbl = (D.groupLabels && D.groupLabels[g]) ? D.groupLabels[g][lang] : '';
+        if (lbl) html += '<div class="grp">' + esc(lbl) + '</div>';
+        lastGroup = g;
+      }
       var isCar = !!s.safety;
       var meta = isCar ? '⚠️ 安全版 · 循環播放'
         : ('約 ' + Math.round(estimate(s) / 60) + ' 分鐘 · 免觸控');
@@ -72,7 +86,7 @@
     Array.prototype.forEach.call(cardsEl.querySelectorAll('.card'), function (b) {
       b.addEventListener('click', function () { start(b.getAttribute('data-s')); });
     });
-    $('leadTxt').innerHTML = '行住、搭住車、揸住車，都可以練。<br>全程語音引導，唔需要睇屏幕、唔需要按掣。';
+    $('leadTxt').innerHTML = LEAD[lang] || LEAD.yue;
   }
 
   function esc(s) {
@@ -107,7 +121,7 @@
     pTitle.textContent = cur.title[lang];
 
     if (cur.safety) {
-      safetyBox.textContent = '⚠️ ' + cur.safety[lang];
+      safetyBox.textContent = cur.safety[lang];
       safetyBox.classList.remove('hidden');
     } else {
       safetyBox.classList.add('hidden');
@@ -243,14 +257,14 @@
     offEl.className = 'off-note' + (cls ? ' ' + cls : '');
   }
 
+  /* 只預取「當前語言」+ BGM（約 6MB）。切語言時會自動補該語言，
+     避免第一次就食 12MB 流量；用戶用一個語言就只下一個語言。 */
   function practiceUrls() {
     var urls = [], seen = {};
     D.scenes.forEach(function (s) {
       s.segments.forEach(function (seg) {
-        LANG_ORDER.forEach(function (l) {
-          var u = D.audioBase + '/practice/' + l + '/' + seg.id + '.mp3';
-          if (!seen[u]) { seen[u] = 1; urls.push(u); }
-        });
+        var u = D.audioBase + '/practice/' + lang + '/' + seg.id + '.mp3';
+        if (!seen[u]) { seen[u] = 1; urls.push(u); }
       });
     });
     if (D.bgm) urls.push(D.bgm);
@@ -277,7 +291,7 @@
         }
         if (i >= urls.length) {
           offRunning = false; offDoneOnce = true;
-          offMsg('已可離線使用 ✓ 斷網、地鐵、行山都照樣播。', 'ok');
+          offMsg('已可離線使用 ✓ ' + LANG_LABEL[lang] + ' 語音已備妥（切語言會自動補）。', 'ok');
           return;
         }
         var u = urls[i++];
@@ -308,6 +322,14 @@
 
   window.addEventListener('online', function () { setTimeout(prefetchOffline, 800); });
 
+  /* 切語言：若之前已預取，補回新語言嘅音檔（唔會白等） */
+  function restartPrefetchForLang() {
+    if (!offDoneOnce && !offRunning) return;
+    if (offAbort) { try { offAbort.abort(); } catch (e) {} offAbort = null; }
+    offRunning = false; offDoneOnce = false;
+    setTimeout(prefetchOffline, 800);
+  }
+
   function stopAll() {
     active = false;
     clearTimer();
@@ -337,10 +359,12 @@
       au.pause();
       clearTimer();
       pTitle.textContent = cur.title[lang];
-      if (cur.safety) safetyBox.textContent = '⚠️ ' + cur.safety[lang];
+      if (cur.safety) safetyBox.textContent = cur.safety[lang];
       playSeg();
+      restartPrefetchForLang();
     } else {
       renderCards();
+      restartPrefetchForLang();
     }
   }
   $('langBtn').addEventListener('click', cycleLang);
@@ -423,10 +447,20 @@
     start: start, stop: stopAll, toggle: togglePause,
     setLang: function (l) {
       if (LANG_ORDER.indexOf(l) < 0) return;
+      if (l === lang) { renderLang(); if (!active) renderCards(); return; }
       lang = l;
       try { localStorage.setItem(LS_LANG, lang); } catch (e) {}
       renderLang();
-      if (!active) renderCards();
+      if (!active) {
+        renderCards();
+        restartPrefetchForLang();
+        return;
+      }
+      if (cur) {
+        pTitle.textContent = cur.title[lang];
+        if (cur.safety) safetyBox.textContent = cur.safety[lang];
+      }
+      restartPrefetchForLang();
     }
   };
 })();

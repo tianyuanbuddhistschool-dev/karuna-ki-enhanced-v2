@@ -58,8 +58,8 @@ const log = (ok, name, extra) => { ok ? pass++ : fail++; console.log((ok ? 'PASS
     };
   })()`);
   log(!!(ui && ui.title.indexOf('隨身練習') >= 0), '頁面標題正確', ui && ui.title);
-  log(!!(ui && ui.cards === 3), '三個情境卡片', ui && ui.cards + ' 張');
-  log(!!(ui && ui.ids && ui.ids.join(',') === 'walk,ride,drive'), '卡片順序 walk/ride/drive', ui && ui.ids);
+  log(!!(ui && ui.cards === 5), '五張卡（3 情境 + 2 呼吸法）', ui && ui.cards + ' 張');
+  log(!!(ui && ui.ids && ui.ids.join(',') === 'walk,ride,drive,violet,firedragon'), '卡片順序 walk/ride/drive/violet/firedragon', ui && ui.ids);
   log(!!(ui && ui.carFlag), '揸車卡有安全標記');
   log(!!(ui && ui.langBtn === '粵語'), '語言掣預設粵語', ui && ui.langBtn);
   log(!!(ui && ui.ready), 'practice.json 已載入');
@@ -195,7 +195,7 @@ const log = (ok, name, extra) => { ok ? pass++ : fail++; console.log((ok ? 'PASS
     cards: document.querySelectorAll('#cards .card').length,
     overflowX: document.documentElement.scrollWidth > window.innerWidth + 1
   }))()`);
-  log(!!(desk && desk.cards === 3), '桌面版三卡正常');
+  log(!!(desk && desk.cards === 5), '桌面版五卡正常');
   log(!!(desk && !desk.overflowX), '桌面版無橫向溢出');
 
   console.log('---------------------------------------');

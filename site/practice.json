@@ -1,7 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "generated": "2026-12-07",
-  "voice": { "yue": "zh-HK-WanLungNeural", "zho": "zh-CN-YunxiNeural", "eng": "en-US-BrianNeural", "vie": "vi-VN-NamMinhNeural" },
+  "voice": {
+    "yue": "zh-HK-WanLungNeural",
+    "zho": "zh-CN-YunxiNeural",
+    "eng": "en-US-BrianNeural",
+    "vie": "vi-VN-NamMinhNeural"
+  },
   "bgm": "https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3?v=2",
   "audioBase": "https://karuna-ki-practice-audio.pages.dev",
   "scenes": [
@@ -10,7 +15,12 @@
       "icon": "🚶",
       "loop": false,
       "bgmDuck": 0.65,
-      "title": { "yue": "行住練", "zho": "行走练习", "eng": "Walking Practice", "vie": "Thực hành khi đi bộ" },
+      "title": {
+        "yue": "行住練",
+        "zho": "行走练习",
+        "eng": "Walking Practice",
+        "vie": "Thực hành khi đi bộ"
+      },
       "subtitle": {
         "yue": "配合腳步・開放覺知・眼睛張開",
         "zho": "配合脚步・开放觉知・眼睛张开",
@@ -19,49 +29,90 @@
       },
       "safety": null,
       "segments": [
-        { "id": "w01", "after": 5000, "text": {
-          "yue": "而家開始行住練。你可以繼續行，唔需要停低。眼睛保持張開，望住前面。",
-          "zho": "现在开始行走练习。你可以继续走，不需要停下来。眼睛保持张开，看着前方。",
-          "eng": "Let's begin the walking practice. You can keep walking, no need to stop. Keep your eyes open and look ahead.",
-          "vie": "Bây giờ bắt đầu bài thực hành khi đi bộ. Bạn có thể tiếp tục đi, không cần dừng lại. Giữ mắt mở và nhìn về phía trước." } },
-        { "id": "w02", "after": 10000, "text": {
-          "yue": "先將注意力放喺雙腳。感覺左腳落地，然後右腳落地。",
-          "zho": "首先，把注意力放在双脚。感觉左脚落地，然后右脚落地。",
-          "eng": "First, bring your attention to your feet. Feel the left foot land, then the right foot.",
-          "vie": "Trước tiên, đưa sự chú ý xuống bàn chân. Cảm nhận bàn chân trái chạm đất, rồi bàn chân phải." } },
-        { "id": "w03", "after": 45000, "text": {
-          "yue": "試下吸氣行四步，呼氣行四步。唔需要刻意，跟住你平時嘅速度就得。",
-          "zho": "试着吸气走四步，呼气走四步。不需要刻意，跟着你平时的速度就好。",
-          "eng": "Try breathing in for four steps, and out for four steps. No need to force it — just follow your natural pace.",
-          "vie": "Thử hít vào bốn bước, thở ra bốn bước. Không cần gắng sức, chỉ đi theo nhịp tự nhiên của bạn." } },
-        { "id": "w04", "after": 40000, "text": {
-          "yue": "如果心散咗，唔需要責怪自己。輕輕帶返去腳步，就係練習。",
-          "zho": "如果心散乱了，不需要责怪自己。轻轻带回脚步，这就是练习。",
-          "eng": "If your mind wanders, there's no need to blame yourself. Gently bring it back to your steps. That is the practice.",
-          "vie": "Nếu tâm trí lan man, không cần tự trách. Nhẹ nhàng đưa nó về với bước chân. Đó chính là thực hành." } },
-        { "id": "w05", "after": 50000, "text": {
-          "yue": "而家試下，每一步送一個祝福。左腳落地，願我平安。右腳落地，願身邊嘅人平安。",
-          "zho": "现在试着让每一步都送出一个祝福。左脚落地：愿我平安。右脚落地：愿身边的人平安。",
-          "eng": "Now try offering a blessing with each step. Left foot lands: may I be safe. Right foot lands: may those around me be safe.",
-          "vie": "Bây giờ thử gửi một lời chúc với mỗi bước chân. Chân trái chạm đất: cầu mong tôi được bình an. Chân phải chạm đất: cầu mong những người quanh tôi được bình an." } },
-        { "id": "w06", "after": 45000, "text": {
-          "yue": "繼續行，唔需要再聽指示。覺知腳步，覺知呼吸。風吹過，就覺知風。",
-          "zho": "继续走，不需要再听指示。觉知脚步，觉知呼吸。风吹过，就觉知风。",
-          "eng": "Keep walking. You don't need to follow instructions anymore. Be aware of your steps, be aware of your breath. When the wind passes, be aware of the wind.",
-          "vie": "Tiếp tục đi. Bạn không cần nghe hướng dẫn nữa. Nhận biết bước chân, nhận biết hơi thở. Gió thổi qua thì nhận biết gió." } },
-        { "id": "w07", "after": 0, "text": {
-          "yue": "好。你可以繼續行，將呢份覺知帶住。今日嘅練習，完畢。",
-          "zho": "好。你可以继续走，把这份觉知带着。今天的练习完毕。",
-          "eng": "Good. You can keep walking and carry this awareness with you. The practice is complete.",
-          "vie": "Tốt. Bạn có thể tiếp tục đi và mang theo sự tỉnh thức này. Bài thực hành đã xong." } }
-      ]
+        {
+          "id": "w01",
+          "after": 5000,
+          "text": {
+            "yue": "而家開始行住練。你可以繼續行，唔需要停低。眼睛保持張開，望住前面。",
+            "zho": "现在开始行走练习。你可以继续走，不需要停下来。眼睛保持张开，看着前方。",
+            "eng": "Let's begin the walking practice. You can keep walking, no need to stop. Keep your eyes open and look ahead.",
+            "vie": "Bây giờ bắt đầu bài thực hành khi đi bộ. Bạn có thể tiếp tục đi, không cần dừng lại. Giữ mắt mở và nhìn về phía trước."
+          }
+        },
+        {
+          "id": "w02",
+          "after": 10000,
+          "text": {
+            "yue": "先將注意力放喺雙腳。感覺左腳落地，然後右腳落地。",
+            "zho": "首先，把注意力放在双脚。感觉左脚落地，然后右脚落地。",
+            "eng": "First, bring your attention to your feet. Feel the left foot land, then the right foot.",
+            "vie": "Trước tiên, đưa sự chú ý xuống bàn chân. Cảm nhận bàn chân trái chạm đất, rồi bàn chân phải."
+          }
+        },
+        {
+          "id": "w03",
+          "after": 45000,
+          "text": {
+            "yue": "試下吸氣行四步，呼氣行四步。唔需要刻意，跟住你平時嘅速度就得。",
+            "zho": "试着吸气走四步，呼气走四步。不需要刻意，跟着你平时的速度就好。",
+            "eng": "Try breathing in for four steps, and out for four steps. No need to force it — just follow your natural pace.",
+            "vie": "Thử hít vào bốn bước, thở ra bốn bước. Không cần gắng sức, chỉ đi theo nhịp tự nhiên của bạn."
+          }
+        },
+        {
+          "id": "w04",
+          "after": 40000,
+          "text": {
+            "yue": "如果心散咗，唔需要責怪自己。輕輕帶返去腳步，就係練習。",
+            "zho": "如果心散乱了，不需要责怪自己。轻轻带回脚步，这就是练习。",
+            "eng": "If your mind wanders, there's no need to blame yourself. Gently bring it back to your steps. That is the practice.",
+            "vie": "Nếu tâm trí lan man, không cần tự trách. Nhẹ nhàng đưa nó về với bước chân. Đó chính là thực hành."
+          }
+        },
+        {
+          "id": "w05",
+          "after": 50000,
+          "text": {
+            "yue": "而家試下，每一步送一個祝福。左腳落地，願我平安。右腳落地，願身邊嘅人平安。",
+            "zho": "现在试着让每一步都送出一个祝福。左脚落地：愿我平安。右脚落地：愿身边的人平安。",
+            "eng": "Now try offering a blessing with each step. Left foot lands: may I be safe. Right foot lands: may those around me be safe.",
+            "vie": "Bây giờ thử gửi một lời chúc với mỗi bước chân. Chân trái chạm đất: cầu mong tôi được bình an. Chân phải chạm đất: cầu mong những người quanh tôi được bình an."
+          }
+        },
+        {
+          "id": "w06",
+          "after": 45000,
+          "text": {
+            "yue": "繼續行，唔需要再聽指示。覺知腳步，覺知呼吸。風吹過，就覺知風。",
+            "zho": "继续走，不需要再听指示。觉知脚步，觉知呼吸。风吹过，就觉知风。",
+            "eng": "Keep walking. You don't need to follow instructions anymore. Be aware of your steps, be aware of your breath. When the wind passes, be aware of the wind.",
+            "vie": "Tiếp tục đi. Bạn không cần nghe hướng dẫn nữa. Nhận biết bước chân, nhận biết hơi thở. Gió thổi qua thì nhận biết gió."
+          }
+        },
+        {
+          "id": "w07",
+          "after": 0,
+          "text": {
+            "yue": "好。你可以繼續行，將呢份覺知帶住。今日嘅練習，完畢。",
+            "zho": "好。你可以继续走，把这份觉知带着。今天的练习完毕。",
+            "eng": "Good. You can keep walking and carry this awareness with you. The practice is complete.",
+            "vie": "Tốt. Bạn có thể tiếp tục đi và mang theo sự tỉnh thức này. Bài thực hành đã xong."
+          }
+        }
+      ],
+      "group": "scene"
     },
     {
       "id": "ride",
       "icon": "🚌",
       "loop": false,
       "bgmDuck": 0.65,
-      "title": { "yue": "搭車練", "zho": "乘车练习", "eng": "Riding Practice", "vie": "Thực hành khi đi xe" },
+      "title": {
+        "yue": "搭車練",
+        "zho": "乘车练习",
+        "eng": "Riding Practice",
+        "vie": "Thực hành khi đi xe"
+      },
       "subtitle": {
         "yue": "唔需要動作・望窗外或閉眼都可以",
         "zho": "不需要动作・看窗外或闭眼都可以",
@@ -70,54 +121,100 @@
       },
       "safety": null,
       "segments": [
-        { "id": "r01", "after": 5000, "text": {
-          "yue": "而家開始搭車練。你可以坐好，雙手放鬆放喺大腿。眼可以望窗外，或者輕輕閉上。",
-          "zho": "现在开始乘车练习。你可以坐好，双手放松放在大腿上。眼睛可以看窗外，或者轻轻闭上。",
-          "eng": "Let's begin the riding practice. Sit comfortably, hands resting loosely on your thighs. You can look out the window, or gently close your eyes.",
-          "vie": "Bây giờ bắt đầu bài thực hành khi đi xe. Ngồi thoải mái, hai tay đặt lỏng trên đùi. Bạn có thể nhìn ra cửa sổ, hoặc nhẹ nhàng nhắm mắt." } },
-        { "id": "r02", "after": 12000, "text": {
-          "yue": "先感覺身體同座位接觸。肩膀放鬆，下巴微收。",
-          "zho": "首先感觉身体和座位的接触。肩膀放松，下巴微收。",
-          "eng": "First, feel your body touching the seat. Relax your shoulders, tuck your chin slightly.",
-          "vie": "Trước tiên, cảm nhận cơ thể đang tiếp xúc với ghế. Thả lỏng vai, hơi thu cằm." } },
-        { "id": "r03", "after": 30000, "text": {
-          "yue": "吸氣。呼氣。唔需要控制呼吸，只需要知道自己在呼吸。",
-          "zho": "吸气。呼气。不需要控制呼吸，只需要知道自己正在呼吸。",
-          "eng": "Breathe in. Breathe out. No need to control the breath — just know that you are breathing.",
-          "vie": "Hít vào. Thở ra. Không cần kiểm soát hơi thở, chỉ cần biết mình đang thở." } },
-        { "id": "r04", "after": 35000, "text": {
-          "yue": "車嘅搖晃，就當係提醒。每次搖一下，就返嚟呼吸一次。",
-          "zho": "车子的摇晃，就当作提醒。每摇一下，就回来呼吸一次。",
-          "eng": "Let the swaying of the vehicle be a reminder. Each time it sways, come back to one breath.",
-          "vie": "Hãy để sự lắc lư của xe nhắc bạn. Mỗi lần xe lắc, hãy quay về với một hơi thở." } },
-        { "id": "r05", "after": 45000, "text": {
-          "yue": "而家想一個你關心嘅人。將你嘅呼吸，送畀佢。",
-          "zho": "现在想一个你关心的人。把你的呼吸，送给他。",
-          "eng": "Now bring to mind someone you care about. Offer your breath to them.",
-          "vie": "Bây giờ nghĩ đến một người bạn quan tâm. Gửi hơi thở của bạn đến người đó." } },
-        { "id": "r06", "after": 40000, "text": {
-          "yue": "再想一個你唔係咁喜歡嘅人。如果做得到，都送一口氣畀佢。做唔到都冇問題，唔需要逼自己。",
-          "zho": "再想一个你不太喜欢的人。如果做得到，也送一口气给他。做不到也没关系，不需要勉强自己。",
-          "eng": "Now bring to mind someone you don't particularly like. If you can, offer one breath to them too. If you can't, that's fine. Don't force yourself.",
-          "vie": "Bây giờ nghĩ đến một người bạn không thích lắm. Nếu làm được, cũng gửi một hơi thở đến người đó. Không làm được cũng không sao, đừng ép mình." } },
-        { "id": "r07", "after": 25000, "text": {
-          "yue": "將注意力放返自己身上。雙手，雙腳，整個身體。",
-          "zho": "把注意力放回自己身上。双手，双脚，整个身体。",
-          "eng": "Bring your attention back to yourself. Your hands, your feet, your whole body.",
-          "vie": "Đưa sự chú ý trở về với chính mình. Hai tay, hai chân, toàn bộ cơ thể." } },
-        { "id": "r08", "after": 0, "text": {
-          "yue": "好。張開眼，準備落車。練習完畢。",
-          "zho": "好。张开眼睛，准备下车。练习完毕。",
-          "eng": "Good. Open your eyes and get ready to get off. The practice is complete.",
-          "vie": "Tốt. Mở mắt và chuẩn bị xuống xe. Bài thực hành đã xong." } }
-      ]
+        {
+          "id": "r01",
+          "after": 5000,
+          "text": {
+            "yue": "而家開始搭車練。你可以坐好，雙手放鬆放喺大腿。眼可以望窗外，或者輕輕閉上。",
+            "zho": "现在开始乘车练习。你可以坐好，双手放松放在大腿上。眼睛可以看窗外，或者轻轻闭上。",
+            "eng": "Let's begin the riding practice. Sit comfortably, hands resting loosely on your thighs. You can look out the window, or gently close your eyes.",
+            "vie": "Bây giờ bắt đầu bài thực hành khi đi xe. Ngồi thoải mái, hai tay đặt lỏng trên đùi. Bạn có thể nhìn ra cửa sổ, hoặc nhẹ nhàng nhắm mắt."
+          }
+        },
+        {
+          "id": "r02",
+          "after": 12000,
+          "text": {
+            "yue": "先感覺身體同座位接觸。肩膀放鬆，下巴微收。",
+            "zho": "首先感觉身体和座位的接触。肩膀放松，下巴微收。",
+            "eng": "First, feel your body touching the seat. Relax your shoulders, tuck your chin slightly.",
+            "vie": "Trước tiên, cảm nhận cơ thể đang tiếp xúc với ghế. Thả lỏng vai, hơi thu cằm."
+          }
+        },
+        {
+          "id": "r03",
+          "after": 30000,
+          "text": {
+            "yue": "吸氣。呼氣。唔需要控制呼吸，只需要知道自己在呼吸。",
+            "zho": "吸气。呼气。不需要控制呼吸，只需要知道自己正在呼吸。",
+            "eng": "Breathe in. Breathe out. No need to control the breath — just know that you are breathing.",
+            "vie": "Hít vào. Thở ra. Không cần kiểm soát hơi thở, chỉ cần biết mình đang thở."
+          }
+        },
+        {
+          "id": "r04",
+          "after": 35000,
+          "text": {
+            "yue": "車嘅搖晃，就當係提醒。每次搖一下，就返嚟呼吸一次。",
+            "zho": "车子的摇晃，就当作提醒。每摇一下，就回来呼吸一次。",
+            "eng": "Let the swaying of the vehicle be a reminder. Each time it sways, come back to one breath.",
+            "vie": "Hãy để sự lắc lư của xe nhắc bạn. Mỗi lần xe lắc, hãy quay về với một hơi thở."
+          }
+        },
+        {
+          "id": "r05",
+          "after": 45000,
+          "text": {
+            "yue": "而家想一個你關心嘅人。將你嘅呼吸，送畀佢。",
+            "zho": "现在想一个你关心的人。把你的呼吸，送给他。",
+            "eng": "Now bring to mind someone you care about. Offer your breath to them.",
+            "vie": "Bây giờ nghĩ đến một người bạn quan tâm. Gửi hơi thở của bạn đến người đó."
+          }
+        },
+        {
+          "id": "r06",
+          "after": 40000,
+          "text": {
+            "yue": "再想一個你唔係咁喜歡嘅人。如果做得到，都送一口氣畀佢。做唔到都冇問題，唔需要逼自己。",
+            "zho": "再想一个你不太喜欢的人。如果做得到，也送一口气给他。做不到也没关系，不需要勉强自己。",
+            "eng": "Now bring to mind someone you don't particularly like. If you can, offer one breath to them too. If you can't, that's fine. Don't force yourself.",
+            "vie": "Bây giờ nghĩ đến một người bạn không thích lắm. Nếu làm được, cũng gửi một hơi thở đến người đó. Không làm được cũng không sao, đừng ép mình."
+          }
+        },
+        {
+          "id": "r07",
+          "after": 25000,
+          "text": {
+            "yue": "將注意力放返自己身上。雙手，雙腳，整個身體。",
+            "zho": "把注意力放回自己身上。双手，双脚，整个身体。",
+            "eng": "Bring your attention back to yourself. Your hands, your feet, your whole body.",
+            "vie": "Đưa sự chú ý trở về với chính mình. Hai tay, hai chân, toàn bộ cơ thể."
+          }
+        },
+        {
+          "id": "r08",
+          "after": 0,
+          "text": {
+            "yue": "好。張開眼，準備落車。練習完畢。",
+            "zho": "好。张开眼睛，准备下车。练习完毕。",
+            "eng": "Good. Open your eyes and get ready to get off. The practice is complete.",
+            "vie": "Tốt. Mở mắt và chuẩn bị xuống xe. Bài thực hành đã xong."
+          }
+        }
+      ],
+      "group": "scene"
     },
     {
       "id": "drive",
       "icon": "🚗",
       "loop": true,
       "bgmDuck": 0.55,
-      "title": { "yue": "揸車練", "zho": "驾驶练习", "eng": "Driving Practice", "vie": "Thực hành khi lái xe" },
+      "title": {
+        "yue": "揸車練",
+        "zho": "驾驶练习",
+        "eng": "Driving Practice",
+        "vie": "Thực hành khi lái xe"
+      },
       "subtitle": {
         "yue": "安全版・只喺停燈或停車時用",
         "zho": "安全版・只在红灯或停车时使用",
@@ -131,32 +228,341 @@
         "vie": "An toàn là trên hết. Bài này không yêu cầu bạn nhắm mắt hay thư giãn. Không dùng điện thoại khi đang lái; chỉ nghe và niệm khi dừng đèn đỏ hoặc đã đỗ xe."
       },
       "segments": [
-        { "id": "d01", "after": 6000, "text": {
-          "yue": "呢個係揸車版。請你保持專注駕駛。以下三句，只喺停燈或者停車嗰陣用。行緊車嘅時候，唔需要跟。",
-          "zho": "这是驾驶版。请你保持专注驾驶。以下三句，只在红灯或停车时使用。行车当中，不需要跟着做。",
-          "eng": "This is the driving version. Please stay fully focused on driving. These three lines are only for when you are stopped at a light or parked. While the car is moving, you don't need to follow.",
-          "vie": "Đây là bản dành cho người lái xe. Hãy giữ tập trung hoàn toàn khi lái. Ba câu dưới đây chỉ dùng khi dừng đèn đỏ hoặc đã đỗ xe. Khi xe đang chạy, bạn không cần làm theo." } },
-        { "id": "d02", "after": 10000, "text": {
-          "yue": "第一句。手握軚盤，默念：願我平安到達。",
-          "zho": "第一句。握着方向盘，默念：愿我平安到达。",
-          "eng": "Line one. Hold the wheel and silently say: may I arrive safely.",
-          "vie": "Câu thứ nhất. Giữ vô lăng và thầm niệm: cầu mong tôi đến nơi bình an." } },
-        { "id": "d03", "after": 10000, "text": {
-          "yue": "第二句。望住前方，默念：願路上所有人都平安。",
-          "zho": "第二句。看着前方，默念：愿路上所有人都平安。",
-          "eng": "Line two. Look ahead and silently say: may everyone on the road be safe.",
-          "vie": "Câu thứ hai. Nhìn về phía trước và thầm niệm: cầu mong mọi người trên đường đều bình an." } },
-        { "id": "d04", "after": 10000, "text": {
-          "yue": "第三句。起步之前，深呼吸一次，默念：我準備好。",
-          "zho": "第三句。起步之前，深呼吸一次，默念：我准备好了。",
-          "eng": "Line three. Before pulling off, take one deep breath and silently say: I am ready.",
-          "vie": "Câu thứ ba. Trước khi khởi hành, hít một hơi thật sâu và thầm niệm: tôi đã sẵn sàng." } },
-        { "id": "d05", "after": 12000, "text": {
-          "yue": "重複呢三句就夠。唔需要閉眼，唔需要放鬆。安全第一。",
-          "zho": "重复这三句就够了。不需要闭眼，不需要放松。安全第一。",
-          "eng": "Repeating these three lines is enough. No need to close your eyes, no need to relax. Safety first.",
-          "vie": "Chỉ cần lặp lại ba câu này. Không cần nhắm mắt, không cần thư giãn. An toàn là trên hết." } }
+        {
+          "id": "d01",
+          "after": 6000,
+          "text": {
+            "yue": "呢個係揸車版。請你保持專注駕駛。以下三句，只喺停燈或者停車嗰陣用。行緊車嘅時候，唔需要跟。",
+            "zho": "这是驾驶版。请你保持专注驾驶。以下三句，只在红灯或停车时使用。行车当中，不需要跟着做。",
+            "eng": "This is the driving version. Please stay fully focused on driving. These three lines are only for when you are stopped at a light or parked. While the car is moving, you don't need to follow.",
+            "vie": "Đây là bản dành cho người lái xe. Hãy giữ tập trung hoàn toàn khi lái. Ba câu dưới đây chỉ dùng khi dừng đèn đỏ hoặc đã đỗ xe. Khi xe đang chạy, bạn không cần làm theo."
+          }
+        },
+        {
+          "id": "d02",
+          "after": 10000,
+          "text": {
+            "yue": "第一句。手握軚盤，默念：願我平安到達。",
+            "zho": "第一句。握着方向盘，默念：愿我平安到达。",
+            "eng": "Line one. Hold the wheel and silently say: may I arrive safely.",
+            "vie": "Câu thứ nhất. Giữ vô lăng và thầm niệm: cầu mong tôi đến nơi bình an."
+          }
+        },
+        {
+          "id": "d03",
+          "after": 10000,
+          "text": {
+            "yue": "第二句。望住前方，默念：願路上所有人都平安。",
+            "zho": "第二句。看着前方，默念：愿路上所有人都平安。",
+            "eng": "Line two. Look ahead and silently say: may everyone on the road be safe.",
+            "vie": "Câu thứ hai. Nhìn về phía trước và thầm niệm: cầu mong mọi người trên đường đều bình an."
+          }
+        },
+        {
+          "id": "d04",
+          "after": 10000,
+          "text": {
+            "yue": "第三句。起步之前，深呼吸一次，默念：我準備好。",
+            "zho": "第三句。起步之前，深呼吸一次，默念：我准备好了。",
+            "eng": "Line three. Before pulling off, take one deep breath and silently say: I am ready.",
+            "vie": "Câu thứ ba. Trước khi khởi hành, hít một hơi thật sâu và thầm niệm: tôi đã sẵn sàng."
+          }
+        },
+        {
+          "id": "d05",
+          "after": 12000,
+          "text": {
+            "yue": "重複呢三句就夠。唔需要閉眼，唔需要放鬆。安全第一。",
+            "zho": "重复这三句就够了。不需要闭眼，不需要放松。安全第一。",
+            "eng": "Repeating these three lines is enough. No need to close your eyes, no need to relax. Safety first.",
+            "vie": "Chỉ cần lặp lại ba câu này. Không cần nhắm mắt, không cần thư giãn. An toàn là trên hết."
+          }
+        }
+      ],
+      "group": "scene"
+    },
+    {
+      "id": "violet",
+      "group": "breath",
+      "icon": "💜",
+      "loop": false,
+      "bgmDuck": 0.45,
+      "title": {
+        "yue": "紫羅蘭呼吸法",
+        "zho": "紫罗兰呼吸法",
+        "eng": "Violet Flame Breath",
+        "vie": "Hơi thở Lửa Tím"
+      },
+      "subtitle": {
+        "yue": "淨化 · 轉化 · 保護氣場",
+        "zho": "净化 · 转化 · 保护气场",
+        "eng": "Cleanse · transform · protect your field",
+        "vie": "Thanh lọc · chuyển hóa · bảo vệ"
+      },
+      "safety": null,
+      "segments": [
+        {
+          "id": "v01",
+          "after": 3000,
+          "text": {
+            "yue": "先坐好。搵一個舒服嘅位置，坐直，雙手放喺膝頭，掌心向上。可以閉眼，或者半閉眼望住前面。",
+            "zho": "先坐好。找一个舒服的位置，坐直，双手放在膝盖上，掌心向上。可以闭眼，或者半闭眼看着前方。",
+            "eng": "Sit comfortably. Straighten your spine, rest your hands on your knees, palms up. Close your eyes, or keep them half open.",
+            "vie": "Ngồi cho thoải mái, giữ lưng thẳng, hai tay đặt trên đầu gối, lòng bàn tay hướng lên, nhắm mắt hoặc mở mắt một nửa."
+          }
+        },
+        {
+          "id": "v02",
+          "after": 10000,
+          "text": {
+            "yue": "做三次深長呼吸。吸氣…慢慢呼。再一次…呼。第三次…呼完之後，等身體自然放鬆。",
+            "zho": "做三次深长呼吸。吸气……慢慢呼。再一次……呼。第三次……呼完之后，让身体自然放松。",
+            "eng": "Take three slow, deep breaths. Inhale... and let it go. Again... release. One more... then let the body soften.",
+            "vie": "Hít thở sâu ba lần. Hít vào... thở ra chậm. Một lần nữa... thở ra. Lần cuối... rồi để cơ thể mềm ra."
+          }
+        },
+        {
+          "id": "v03",
+          "after": 6000,
+          "text": {
+            "yue": "而家，觀想自己坐喺大地上面。你嘅身體，俾大地穩穩咁托住，唔會跌落去。",
+            "zho": "现在，观想自己坐在大地上。你的身体被大地稳稳托住，不会掉下去。",
+            "eng": "Now picture yourself sitting on the earth. The ground holds you steady, you cannot fall.",
+            "vie": "Bây giờ, hãy hình dung bạn đang ngồi trên mặt đất. Mặt đất nâng đỡ bạn vững vàng."
+          }
+        },
+        {
+          "id": "v04",
+          "after": 10000,
+          "text": {
+            "yue": "觀想一股紫羅蘭色嘅火焰，由海底輪，即係會陰位置，慢慢升起。顏色好似紫水晶咁，安靜、溫柔、唔燙手。",
+            "zho": "观想一股紫罗兰色的火焰，从海底轮，也就是会阴的位置，慢慢升起。颜色像紫水晶一样，安静、温柔、不烫手。",
+            "eng": "Picture a violet flame rising slowly from your base chakra, at the perineum. Its colour is like amethyst — calm, gentle, not burning.",
+            "vie": "Hình dung một ngọn lửa màu tím từ từ dâng lên từ luân xa gốc, nơi hội âm. Màu như thạch anh tím — êm, dịu, không bỏng."
+          }
+        },
+        {
+          "id": "v05",
+          "after": 10000,
+          "text": {
+            "yue": "同時，頭頂上方亦有一股紫羅蘭火焰，好似螺旋咁，一圈一圈慢慢降下，落到你嘅頭頂。",
+            "zho": "同时，头顶上方也有一股紫罗兰火焰，像螺旋一样，一圈一圈慢慢降下，落到你的头顶。",
+            "eng": "At the same time, another violet flame spirals down from above your head, circle by circle, until it reaches your crown.",
+            "vie": "Cùng lúc, một ngọn lửa tím khác xoắn ốc từ trên đỉnh đầu, từng vòng một, chậm rãi hạ xuống đỉnh đầu bạn."
+          }
+        },
+        {
+          "id": "v06",
+          "after": 12000,
+          "text": {
+            "yue": "兩股火焰，喺心口匯合。紫色嘅光由心口向外擴散，慢慢包住成個身體，好似一個紫色嘅光球。",
+            "zho": "两股火焰在心口汇合。紫色的光从心口向外扩散，慢慢包住整个身体，像一个紫色的光球。",
+            "eng": "The two flames meet at your heart. Violet light spreads outward and slowly wraps around your whole body, like a sphere of purple light.",
+            "vie": "Hai ngọn lửa gặp nhau tại vùng tim. Ánh sáng tím lan ra, dần bao phủ toàn thân, như một quả cầu ánh sáng tím."
+          }
+        },
+        {
+          "id": "v07",
+          "after": 45000,
+          "text": {
+            "yue": "跟住呢個節奏呼吸：吸氣四拍，停兩拍，呼氣六拍。每一口氣，觀想紫色火焰更亮，照到身體每一個細胞。",
+            "zho": "跟着这个节奏呼吸：吸气四拍，停两拍，呼气六拍。每一口气，观想紫色火焰更亮，照到身体每一个细胞。",
+            "eng": "Breathe in this rhythm: inhale four counts, hold two, exhale six. With every breath the violet flame grows brighter, reaching every cell.",
+            "vie": "Thở theo nhịp này: hít vào bốn nhịp, giữ hai nhịp, thở ra sáu nhịp. Mỗi hơi thở, ngọn lửa tím sáng hơn, chạm đến từng tế bào."
+          }
+        },
+        {
+          "id": "v08",
+          "after": 30000,
+          "text": {
+            "yue": "如果有想清理嘅情緒、疲累、或者某個部位唔舒服，喺心裡面輕輕講出嚟，交俾紫羅蘭火焰轉化。唔需要用力，亦唔需要抓緊。",
+            "zho": "如果有想清理的情绪、疲累、或者某个部位不舒服，在心里轻轻说出来，交给紫罗兰火焰转化。不需要用力，也不需要抓紧。",
+            "eng": "If there is an emotion, tiredness, or a place in the body you want to clear, name it quietly inside and hand it to the violet flame. No effort, no gripping.",
+            "vie": "Nếu có cảm xúc, sự mệt mỏi, hay một vùng cơ thể bạn muốn thanh lọc, hãy nhẹ nhàng gọi tên trong lòng và trao cho ngọn lửa tím. Không cần gắng sức."
+          }
+        },
+        {
+          "id": "v09",
+          "after": 20000,
+          "text": {
+            "yue": "繼續呢個節奏，一分鐘左右。吸…停…呼…唔使急，火焰會自己做工。",
+            "zho": "继续这个节奏，大约一分钟。吸……停……呼……不用急，火焰会自己工作。",
+            "eng": "Continue for about a minute. Inhale... hold... exhale... No rush, the flame does the work.",
+            "vie": "Tiếp tục khoảng một phút. Hít... giữ... thở... Không vội, ngọn lửa tự làm việc."
+          }
+        },
+        {
+          "id": "v10",
+          "after": 5000,
+          "text": {
+            "yue": "慢慢將紫羅蘭火焰收回心口，再由頭頂散去。雙手搓暖，輕輕放喺面上。",
+            "zho": "慢慢把紫罗兰火焰收回心口，再从头顶散去。双手搓暖，轻轻放在脸上。",
+            "eng": "Slowly draw the violet flame back to your heart, then let it dissolve above your head. Rub your palms warm and rest them on your face.",
+            "vie": "Từ từ thu ngọn lửa tím về tim, rồi để nó tan trên đỉnh đầu. Xoa ấm hai lòng bàn tay và đặt nhẹ lên mặt."
+          }
+        },
+        {
+          "id": "v11",
+          "after": 3000,
+          "text": {
+            "yue": "張開眼。感謝自己，感謝今日呢幾分鐘。",
+            "zho": "张开眼睛。感谢自己，感谢今天这几分钟。",
+            "eng": "Open your eyes. Thank yourself for these few minutes.",
+            "vie": "Mở mắt. Cảm ơn chính mình vì vài phút này."
+          }
+        }
+      ]
+    },
+    {
+      "id": "firedragon",
+      "group": "breath",
+      "icon": "🐉",
+      "loop": false,
+      "bgmDuck": 0.4,
+      "title": {
+        "yue": "火龍呼吸法",
+        "zho": "火龙呼吸法",
+        "eng": "Fire Dragon Breath",
+        "vie": "Hơi thở Rồng Lửa"
+      },
+      "subtitle": {
+        "yue": "暖身 · 提神 · 喚醒丹田火",
+        "zho": "暖身 · 提神 · 唤醒丹田火",
+        "eng": "Warm up · energise · awaken the inner fire",
+        "vie": "Làm ấm · tỉnh táo · đánh thức lửa bên trong"
+      },
+      "safety": {
+        "yue": "⚠️ 高血壓、心臟病、懷孕、癲癇、近期做過手術、發燒期間，唔好做呢個練習。過程中頭暈、胸悶、眼前發黑，即刻停，坐低休息。",
+        "zho": "⚠️ 高血压、心脏病、怀孕、癫痫、近期做过手术、发烧期间，不要做这个练习。过程中头晕、胸闷、眼前发黑，立刻停止，坐下休息。",
+        "eng": "⚠️ Do not practise if you have high blood pressure, heart disease, are pregnant, have epilepsy, recent surgery, or a fever. Stop at once if you feel dizzy, tight-chested or your vision darkens.",
+        "vie": "⚠️ Không tập nếu bạn bị cao huyết áp, bệnh tim, đang mang thai, động kinh, vừa phẫu thuật hoặc đang sốt. Dừng ngay nếu chóng mặt, tức ngực hoặc hoa mắt."
+      },
+      "segments": [
+        {
+          "id": "f01",
+          "after": 3000,
+          "text": {
+            "yue": "坐直，雙手疊放喺肚臍下面。雙腳踏實，肩膊放鬆。呢個練習最好朝早做，或者需要提神嘅時候做；睡前唔好做。",
+            "zho": "坐直，双手叠放在肚脐下面。双脚踏实，肩膀放松。这个练习最好早上做，或者需要提神的时候做；睡前不要做。",
+            "eng": "Sit upright, hands stacked below the navel. Feet grounded, shoulders soft. Best in the morning or when you need energy — not before sleep.",
+            "vie": "Ngồi thẳng, hai tay chồng dưới rốn. Hai chân vững, vai thả lỏng. Tốt nhất vào buổi sáng hoặc khi cần tỉnh táo — không làm trước khi ngủ."
+          }
+        },
+        {
+          "id": "f02",
+          "after": 8000,
+          "text": {
+            "yue": "先做兩次自然嘅深呼吸，等身體靜落嚟。",
+            "zho": "先做两次自然的深呼吸，让身体静下来。",
+            "eng": "Take two natural deep breaths and let the body settle.",
+            "vie": "Hít thở sâu tự nhiên hai lần và để cơ thể lắng xuống."
+          }
+        },
+        {
+          "id": "f03",
+          "after": 9000,
+          "text": {
+            "yue": "觀想肚臍下三寸，有一粒細細嘅火種。紅金色，好似一根頭髮咁細，安靜咁燒住。",
+            "zho": "观想肚脐下三寸，有一粒小小的火种。红金色，像一根头发那么细，安静地燃烧着。",
+            "eng": "Picture a tiny ember about three fingers below the navel. Red-gold, thin as a hair, burning quietly.",
+            "vie": "Hình dung một đốm lửa nhỏ dưới rốn khoảng ba ngón tay. Đỏ-vàng, mảnh như sợi tóc, cháy lặng lẽ."
+          }
+        },
+        {
+          "id": "f04",
+          "after": 10000,
+          "text": {
+            "yue": "而家開始。用鼻吸氣，大約兩秒，感覺肚皮脹起，想像氧氣餵入火種。然後用鼻短促有力呼氣，大約一秒，肚皮自然收。",
+            "zho": "现在开始。用鼻子吸气，大约两秒，感觉肚皮鼓起，想像氧气喂进火种。然后用鼻子短促有力地呼气，大约一秒，肚皮自然收回。",
+            "eng": "Begin. Inhale through the nose for about two seconds, belly expanding — oxygen feeding the ember. Then a short, strong exhale through the nose, about one second, belly falling.",
+            "vie": "Bắt đầu. Hít vào bằng mũi khoảng hai giây, bụng phồng lên — dưỡng khí nuôi đốm lửa. Rồi thở ra ngắn và mạnh bằng mũi khoảng một giây, bụng xẹp xuống."
+          }
+        },
+        {
+          "id": "f05",
+          "after": 6000,
+          "text": {
+            "yue": "好似風箱咁，一吸一呼，節奏穩定。肩膊唔好郁，淨係肚皮同橫膈膜動。",
+            "zho": "像风箱一样，一吸一呼，节奏稳定。肩膀不要动，只有肚皮和横膈膜在动。",
+            "eng": "Like a bellows — one in, one out, steady rhythm. Shoulders still; only the belly and diaphragm move.",
+            "vie": "Như ống bễ: hít vào, thở ra, nhịp đều. Vai yên, chỉ bụng và cơ hoành chuyển động."
+          }
+        },
+        {
+          "id": "f06",
+          "after": 26000,
+          "text": {
+            "yue": "二十次。我唔數，你自己跟住節奏。吸…呼…吸…呼…",
+            "zho": "二十次。我不数，你自己跟着节奏。吸……呼……吸……呼……",
+            "eng": "Twenty rounds. I won't count — follow your own rhythm. In... out... in... out...",
+            "vie": "Hai mươi lần. Tôi không đếm — bạn theo nhịp của mình. Hít... thở... hít... thở..."
+          }
+        },
+        {
+          "id": "f07",
+          "after": 9000,
+          "text": {
+            "yue": "停一停。做三次深長呼吸，感受肚臍嘅暖意。",
+            "zho": "停一停。做三次深长呼吸，感受肚脐的暖意。",
+            "eng": "Pause. Take three slow deep breaths and feel the warmth at the navel.",
+            "vie": "Dừng lại. Hít thở sâu ba lần và cảm nhận hơi ấm nơi rốn."
+          }
+        },
+        {
+          "id": "f08",
+          "after": 24000,
+          "text": {
+            "yue": "第二回合，再一次二十次。火焰更亮，暖流由肚臍擴散到手、腳、背脊。",
+            "zho": "第二回合，再一次二十次。火焰更亮，暖流从肚脐扩散到手、脚、背脊。",
+            "eng": "Second round — twenty more. The flame brightens, warmth spreads from the navel to hands, feet and spine.",
+            "vie": "Vòng thứ hai — thêm hai mươi lần. Ngọn lửa sáng hơn, hơi ấm lan từ rốn ra tay, chân và sống lưng."
+          }
+        },
+        {
+          "id": "f09",
+          "after": 9000,
+          "text": {
+            "yue": "停。慢慢深呼吸，將火收回丹田。",
+            "zho": "停。慢慢深呼吸，把火收回丹田。",
+            "eng": "Stop. Breathe slowly and draw the fire back into your lower belly.",
+            "vie": "Dừng. Thở chậm và thu ngọn lửa về vùng bụng dưới."
+          }
+        },
+        {
+          "id": "f10",
+          "after": 5000,
+          "text": {
+            "yue": "靜坐一分鐘，感受身體嘅溫度同清醒。",
+            "zho": "静坐一分钟，感受身体的温度和清醒。",
+            "eng": "Sit quietly for a minute, sensing the warmth and clarity.",
+            "vie": "Ngồi yên một phút, cảm nhận hơi ấm và sự tỉnh táo."
+          }
+        },
+        {
+          "id": "f11",
+          "after": 3000,
+          "text": {
+            "yue": "完成。如果覺得頭暈，下次做少啲次數，或者停一日。身體唔舒服就一定停。",
+            "zho": "完成。如果觉得头晕，下次减少次数，或者停一天。身体不舒服就一定停。",
+            "eng": "Done. If you felt dizzy, do fewer rounds next time, or rest a day. Stop at once if you feel unwell.",
+            "vie": "Xong. Nếu thấy chóng mặt, lần sau làm ít hơn, hoặc nghỉ một ngày. Dừng ngay nếu thấy khó chịu."
+          }
+        }
       ]
     }
-  ]
+  ],
+  "groupLabels": {
+    "scene": {
+      "yue": "情境練習 · 隨時做",
+      "zho": "情境练习 · 随时做",
+      "eng": "Everyday practice",
+      "vie": "Thực hành hằng ngày"
+    },
+    "breath": {
+      "yue": "呼吸法 · 坐住練",
+      "zho": "呼吸法 · 坐着练",
+      "eng": "Breathwork · Seated",
+      "vie": "Hơi thở · Ngồi"
+    }
+  }
 }
