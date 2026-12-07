@@ -2,7 +2,7 @@
    覆蓋：分組顯示、卡片、粵語真播、安全提示、BGM duck、語言切換、時長、離線預取涵蓋 */
 const CDP = process.env.CDP || 'http://127.0.0.1:9280';
 const BASE = process.env.URL_BASE || 'https://staging.karuna-ki-enhanced-v2.pages.dev';
-const SC = '?sharecode=GYGKUIROG5';
+const SC = '?sharecode=GYGKUIROG5&v=6';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const log = (ok, n, x) => { ok ? pass++ : fail++; console.log((ok ? 'PASS' : 'FAIL') + ' | ' + n + (x ? ' | ' + x : '')); };

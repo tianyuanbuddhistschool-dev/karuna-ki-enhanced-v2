@@ -3,7 +3,7 @@
    證明：地鐵／行山冇訊號都照樣播得到，而且唔會重複下載。 */
 const CDP = process.env.CDP || 'http://127.0.0.1:9261';
 const BASE = process.env.URL_BASE || 'https://staging.karuna-ki-enhanced-v2.pages.dev';
-const SC = '?sharecode=GYGKUIROG5';
+const SC = '?sharecode=GYGKUIROG5&v=6';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const log = (ok, name, extra) => { ok ? pass++ : fail++; console.log((ok ? 'PASS' : 'FAIL') + ' | ' + name + (extra ? ' | ' + extra : '')); };

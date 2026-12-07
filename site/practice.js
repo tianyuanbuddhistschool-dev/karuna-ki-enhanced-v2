@@ -71,10 +71,13 @@
         if (lbl) html += '<div class="grp">' + esc(lbl) + '</div>';
         lastGroup = g;
       }
-      var isCar = !!s.safety;
+      var isCar = !!s.safety && s.loop === true;   /* 只有揸車版係循環播放 */
+      var hasWarn = !!s.safety && !isCar;          /* 呼吸法等有安全須知但唔循環 */
+      var mins = Math.round(estimate(s) / 60);
       var meta = isCar ? '⚠️ 安全版 · 循環播放'
-        : ('約 ' + Math.round(estimate(s) / 60) + ' 分鐘 · 免觸控');
-      html += '<button class="card' + (isCar ? ' safety-flag' : '') + '" data-s="' + s.id + '">' +
+        : hasWarn ? ('⚠️ 有安全須知 · 約 ' + mins + ' 分鐘')
+          : ('約 ' + mins + ' 分鐘 · 免觸控');
+      html += '<button class="card' + (isCar ? ' safety-flag' : (hasWarn ? ' warn-flag' : '')) + '" data-s="' + s.id + '">' +
         '<span class="ic">' + s.icon + '</span>' +
         '<span class="bd">' +
         '<span class="nm">' + esc(s.title[lang]) + '</span>' +
