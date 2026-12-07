@@ -32,6 +32,7 @@
     var root = document.createElement('div'); root.id = 'kfe';
     root.innerHTML = ''
       + '<div id="kfe-menu">'
+      + '<a href="' + P + 'practice.html?sharecode=GYGKUIROG5"><b>隨身練習</b><small>行住 · 搭車 · 揸車（安全版）</small></a>'
       + '<a href="' + P + 'flow.html?s=distance&amp;sharecode=GYGKUIROG5"><b>遠距療癒</b><small>先同意後傳送 · 15 步</small></a>'
       + '<a href="' + P + 'flow.html?s=attunement&amp;sharecode=GYGKUIROG5"><b>點化流程</b><small>一級 → 二級 → 大師級 · 17 步</small></a>'
       + '</div>'

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>隨身練習 · WIN神 無限靈氣</title>
+<meta name="theme-color" content="#07070a">
+<link rel="manifest" href="pwa.webmanifest">
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#07070a;--bg2:#0f0f16;--bg3:#16161f;
+  --gold:#d4af37;--gold2:#f5e6a8;--gold3:#8f7328;
+  --green:#7ee787;--dim:#9aa0a8;--dim2:#6b7280;
+  --line:rgba(212,175,55,.22);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;height:100%;overscroll-behavior:none}
+body{
+  background:radial-gradient(120% 80% at 50% 0%,#131320 0%,var(--bg) 60%);
+  color:var(--gold2);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  display:flex;flex-direction:column;min-height:100dvh;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.hidden{display:none!important}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+
+/* ---------- 選擇畫面 ---------- */
+#pick{padding:18px 16px 40px;max-width:640px;margin:0 auto;width:100%}
+.topbar{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.back{
+  display:inline-flex;align-items:center;gap:6px;color:var(--gold);
+  border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;flex:0 0 auto;
+  background:rgba(212,175,55,.06);
+}
+.back:active{background:rgba(212,175,55,.16)}
+.title-wrap{flex:1;text-align:center}
+.lang{
+  flex:0 0 auto;border:1px solid var(--line);border-radius:999px;padding:7px 12px;
+  font-size:13px;color:var(--gold);background:rgba(212,175,55,.06);
+}
+h1{margin:6px 0 4px;font-size:26px;letter-spacing:.06em;color:var(--gold);text-align:center;font-weight:700}
+.lead{margin:0 0 22px;text-align:center;color:var(--dim);font-size:14px;line-height:1.7}
+
+.card{
+  display:flex;align-items:center;gap:16px;width:100%;text-align:left;
+  background:linear-gradient(135deg,rgba(212,175,55,.10),rgba(255,255,255,.02));
+  border:1px solid var(--line);border-radius:18px;padding:18px 16px;margin-bottom:14px;
+  transition:transform .12s ease,border-color .12s ease;
+}
+.card:active{transform:scale(.985);border-color:rgba(212,175,55,.55)}
+.card .ic{font-size:34px;flex:0 0 44px;text-align:center;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.card .bd{flex:1;min-width:0}
+.card .nm{font-size:19px;color:var(--gold);font-weight:700;margin-bottom:4px;letter-spacing:.04em}
+.card .ds{font-size:13px;color:var(--dim);line-height:1.5}
+.card .meta{margin-top:7px;font-size:12px;color:var(--green);letter-spacing:.04em}
+.card.safety-flag{border-color:rgba(255,180,80,.38);background:linear-gradient(135deg,rgba(255,150,60,.10),rgba(255,255,255,.02))}
+.card.safety-flag .meta{color:#ffb454}
+.card .go{flex:0 0 auto;color:var(--gold3);font-size:22px}
+
+.foot-note{margin-top:26px;font-size:12px;color:var(--dim2);text-align:center;line-height:1.8}
+
+/* ---------- 播放畫面 ---------- */
+#play{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg);z-index:50}
+.pbar{
+  display:flex;align-items:center;gap:10px;padding:12px 14px;
+  padding-top:calc(12px + env(safe-area-inset-top));
+  border-bottom:1px solid rgba(212,175,55,.10);
+}
+.pbar .t{flex:1;min-width:0;font-size:14px;color:var(--gold);letter-spacing:.05em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pbtn{
+  width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
+  display:inline-flex;align-items:center;justify-content:center;font-size:16px;
+  color:var(--gold);background:rgba(212,175,55,.07);flex:0 0 auto;
+}
+.pbtn:active{background:rgba(212,175,55,.2)}
+.pbtn.lang-mini{width:auto;min-width:44px;padding:0 10px;border-radius:999px;font-size:12px;letter-spacing:.03em}
+
+.stage{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:20px 22px;text-align:center;gap:16px;overflow:auto;
+}
+.stage .big-ic{font-size:56px;opacity:.55;line-height:1}
+.stage .txt{
+  font-size:clamp(20px,5.6vw,27px);line-height:1.85;color:var(--gold2);
+  letter-spacing:.04em;max-width:560px;transition:opacity .5s ease;font-weight:500;
+}
+.stage.silence .txt{opacity:.34}
+.stage.silence .big-ic{opacity:.28}
+.breath{
+  width:74px;height:74px;border-radius:50%;border:1px solid rgba(212,175,55,.35);
+  margin-top:6px;opacity:0;transition:opacity .4s ease;
+}
+.stage.silence .breath{opacity:1;animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.72);opacity:.35}50%{transform:scale(1.05);opacity:.85}}
+
+.pfoot{padding:14px 18px calc(18px + env(safe-area-inset-bottom));border-top:1px solid rgba(212,175,55,.10)}
+.prog{height:3px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden;margin-bottom:10px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold3),var(--gold));transition:width .5s ease}
+.pinfo{display:flex;justify-content:space-between;font-size:12px;color:var(--dim2);letter-spacing:.04em}
+.safety{
+  margin-top:12px;border:1px solid rgba(255,180,80,.35);background:rgba(255,150,60,.1);
+  border-radius:12px;padding:11px 13px;font-size:13px;line-height:1.7;color:#ffcf95;
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 選擇情境 ============ -->
+<section id="pick">
+  <div class="topbar">
+    <a class="back" href="index.html?sharecode=GYGKUIROG5">‹ 返回</a>
+    <div class="title-wrap"></div>
+    <button class="lang" id="langBtn">粵語</button>
+  </div>
+
+  <h1>隨身練習</h1>
+  <p class="lead" id="leadTxt">行住、搭住車、揸住車，都可以練。<br>全程語音引導，唔需要睇屏幕、唔需要按掣。</p>
+
+  <div id="cards"></div>
+
+  <p class="foot-note" id="footNote">戴上耳機效果最好。開始後屏幕會保持亮着，可以鎖屏繼續聽。</p>
+</section>
+
+<!-- ============ 播放中 ============ -->
+<section id="play" class="hidden">
+  <div class="pbar">
+    <button class="pbtn lang-mini" id="pLang" aria-label="切換語言">粵</button>
+    <button class="pbtn" id="btnPause" aria-label="暫停">❚❚</button>
+    <div class="t" id="pTitle">—</div>
+    <button class="pbtn" id="btnStop" aria-label="結束">✕</button>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="big-ic" id="bigIc">🚶</div>
+    <div class="txt" id="pTxt">準備中…</div>
+    <div class="breath"></div>
+  </div>
+
+  <div class="pfoot">
+    <div class="prog"><i id="progBar"></i></div>
+    <div class="pinfo">
+      <span id="pStep">第 1 段</span>
+      <span id="pHint">免觸控 · 自動接落去</span>
+    </div>
+    <div class="safety hidden" id="safetyBox"></div>
+  </div>
+</section>
+
+<audio id="au" preload="auto"></audio>
+<audio id="bgm" loop preload="auto"></audio>
+<script src="practice.js"></script>
+</body>
+</html>

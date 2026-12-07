@@ -13,6 +13,9 @@ var CONTENT = 'kk-content-v1';   // 文字內容（chunk / manifest / 語音清�
 var SHELL_ASSETS = [
   './',
   './index.html',
+  './practice.html',
+  './practice.json',
+  './practice.js',
   './pwa.webmanifest',
   './assets/logo.png',
   './assets/icon-192.png',
@@ -41,6 +44,7 @@ self.addEventListener('activate', function (e) {
 
 function isAudio(url) {
   return url.href.indexOf('https://karuna-ki-bgm-audio.pages.dev/assets/bgm_source_3.mp3') >= 0 ||
+         url.href.indexOf('karuna-ki-practice-audio.pages.dev/practice/') >= 0 ||
          url.href.indexOf('karuna-ki-aimee-audio-v2.pages.dev/aimee/guided/') >= 0 ||
          url.href.indexOf('karuna-ki-vincent-audio-v2.pages.dev/vincent/guided/') >= 0 ||
          url.pathname.indexOf('/assets/bgm_963.mp3') >= 0 ||
