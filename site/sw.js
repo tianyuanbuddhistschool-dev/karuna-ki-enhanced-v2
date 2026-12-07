@@ -25,9 +25,15 @@ var SHELL_ASSETS = [
 ];
 
 self.addEventListener('install', function (e) {
-  // 唔喺 install 預抓大量檔案（gateway 個別請求可能卡住，會令 SW 永遠停在 installing）
-  // 外殼會喺第一次瀏覽時由 fetch handler 自動快取。
-  e.waitUntil(self.skipWaiting());
+  // 逐個預抓外殼（12 個細檔），單個失敗唔會累死整個 install
+  // → 第一日裝好就有完整外殼，之後斷網都一定開得返（唔會白屏）
+  e.waitUntil(
+    caches.open(SHELL).then(function (c) {
+      return Promise.all(SHELL_ASSETS.map(function (u) {
+        return c.add(new Request(u, { cache: 'reload' })).catch(function () { return null; });
+      }));
+    }).then(function () { return self.skipWaiting(); })
+  );
 });
 
 self.addEventListener('activate', function (e) {
@@ -131,8 +137,12 @@ self.addEventListener('fetch', function (e) {
         caches.open(SHELL).then(function (c) { c.put(req, copy).catch(function () {}); });
         return res;
       }).catch(function () {
-        return caches.match(req).then(function (hit) {
-          return hit || caches.match('./index.html');
+        // 忽略 query string（sharecode）找回同一頁，避免「同一頁但 key 唔同」而 miss
+        return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+          if (hit) return hit;
+          return caches.match('./index.html', { ignoreSearch: true }).then(function (h2) {
+            return h2 || caches.match('./', { ignoreSearch: true }) || Response.error();
+          });
         });
       })
     );

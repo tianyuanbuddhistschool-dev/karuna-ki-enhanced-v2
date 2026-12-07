@@ -42,7 +42,7 @@
   function boot() {
     fetch('practice.json', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
-      .then(function (j) { D = j; renderLang(); renderCards(); })
+      .then(function (j) { D = j; renderLang(); renderCards(); prefetchOffline(); })
       .catch(function (e) {
         cardsEl.innerHTML = '<p style="color:#9aa0a8;text-align:center;line-height:1.8">載入失敗，請檢查網絡後重新載入。<br><small>' + e.message + '</small></p>';
       });
@@ -98,6 +98,8 @@
     if (!cur) return;
 
     idx = 0; paused = false; active = true;
+    if (offRunning) offRunning = false;      /* 一開播即停預取，唔爭頻寬 */
+    if (offAbort) { try { offAbort.abort(); } catch (e) {} offAbort = null; }
     silenceLeft = 0;
     pickSec.classList.add('hidden');
     playSec.classList.remove('hidden');
@@ -229,6 +231,83 @@
     setState('paused');   /* ⚠️ 保持 paused，唔設 none */
   }
 
+  /* ---------------- 離線預取（搭地鐵／行山冇網絡都用得） ----------------
+     原則：先查 cache，命中即跳過 → 唔會重複下載（輝哥最介意嘅一件事）。
+     四語全部預備（約 5MB），切語言都唔使等。播放中會暫停，唔搶頻寬。 */
+  var offEl = $('offNote');
+  var offTotal = 0, offHave = 0, offRunning = false, offDoneOnce = false, offAbort = null;
+
+  function offMsg(txt, cls) {
+    if (!offEl) return;
+    offEl.textContent = txt;
+    offEl.className = 'off-note' + (cls ? ' ' + cls : '');
+  }
+
+  function practiceUrls() {
+    var urls = [], seen = {};
+    D.scenes.forEach(function (s) {
+      s.segments.forEach(function (seg) {
+        LANG_ORDER.forEach(function (l) {
+          var u = D.audioBase + '/practice/' + l + '/' + seg.id + '.mp3';
+          if (!seen[u]) { seen[u] = 1; urls.push(u); }
+        });
+      });
+    });
+    if (D.bgm) urls.push(D.bgm);
+    return urls;
+  }
+
+  function prefetchOffline() {
+    if (!D || !('caches' in window) || offRunning) return;
+    if (!navigator.onLine) {
+      offMsg('而家冇網絡 — 已準備嘅音檔照樣播得。', 'warn');
+      return;
+    }
+    var urls = practiceUrls();
+    offTotal = urls.length; offHave = 0; offRunning = true;
+    offMsg('準備離線音檔 0 / ' + offTotal + ' …');
+    caches.open('kk-audio-v1').then(function (c) {
+      var i = 0;
+      function next() {
+        if (!offRunning) return;
+        if (active) {                       /* 播放中暫停，唔同播放爭頻寬 */
+          offRunning = false;
+          offMsg('離線準備暫停（播放中），返選擇畫面會自動繼續。');
+          return;
+        }
+        if (i >= urls.length) {
+          offRunning = false; offDoneOnce = true;
+          offMsg('已可離線使用 ✓ 斷網、地鐵、行山都照樣播。', 'ok');
+          return;
+        }
+        var u = urls[i++];
+        c.match(u, { ignoreSearch: true }).then(function (hit) {
+          if (hit && !/text\/html/i.test(hit.headers.get('content-type') || '')) {
+            offHave++; return tick();       /* 已有 → 跳過，絕不重下 */
+          }
+          var ac = new AbortController();
+          offAbort = ac;
+          return fetch(u, { mode: 'no-cors', signal: ac.signal, priority: 'low' }).then(function (res) {
+            if (res && (res.status === 200 || res.type === 'opaque')) {
+              return c.put(u, res.clone()).then(function () { offHave++; }).catch(function () {});
+            }
+          }).catch(function () {}).then(function () { if (offAbort === ac) offAbort = null; });
+        }).catch(function () {}).then(tick);
+
+        function tick() {
+          if (!offRunning) return;
+          if (offHave % 10 === 0 || i >= urls.length) {
+            offMsg('準備離線音檔 ' + offHave + ' / ' + offTotal + ' …');
+          }
+          setTimeout(next, 25);
+        }
+      }
+      next();
+    }).catch(function () { offRunning = false; });
+  }
+
+  window.addEventListener('online', function () { setTimeout(prefetchOffline, 800); });
+
   function stopAll() {
     active = false;
     clearTimer();
@@ -242,6 +321,7 @@
     playSec.classList.add('hidden');
     pickSec.classList.remove('hidden');
     renderCards();
+    if (!offDoneOnce) setTimeout(prefetchOffline, 600);
   }
 
   btnPause.addEventListener('click', togglePause);
@@ -335,9 +415,11 @@
         auSrc: au.src || '', auTime: au.currentTime || 0, auPaused: au.paused, auEnded: au.ended,
         bgmVol: bgm.volume, bgmPaused: bgm.paused, bgmSrc: bgm.src || '',
         media: ('mediaSession' in navigator) ? navigator.mediaSession.playbackState : 'n/a',
-        silence: stage.classList.contains('silence')
+        silence: stage.classList.contains('silence'),
+        offTotal: offTotal, offHave: offHave, offRunning: offRunning, offDone: offDoneOnce
       };
     },
+    prefetch: prefetchOffline,
     start: start, stop: stopAll, toggle: togglePause,
     setLang: function (l) {
       if (LANG_ORDER.indexOf(l) < 0) return;
